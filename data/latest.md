@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 20:37 | P3 | Lifted, an Upwork Company™ | [Office Services Generalist](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017329806) | New York, NY, United States |
+| Dec 09 20:37 | P3 | Bertelsmann-Jobs | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/bertelsmann-jobs/744000166292449) | Morrisville, North Carolina (NC), United States |
+| Dec 09 20:31 | P2 | Navan | [Revenue Operations Analyst](https://navan.com/careers/openings?gh_jid=8468672) | New York, NY |
 | Dec 09 20:28 | P3 | RHO | [Revenue Operations Associate](https://jobs.ashbyhq.com/rho/81646f45-84c6-4b94-9ce1-303d67a3e232) | NYC |
 | Dec 09 20:16 | P3 | SmithRx | [Outbound Growth Associate](https://job-boards.greenhouse.io/smithrx/jobs/8976340002) | Remote |
 | Dec 09 20:16 | P3 | Orion Group | [Commercial Operations Specialist](https://job-boards.greenhouse.io/oriongroup/jobs/4734601006) | Superior, Colorado |
