@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 20:45 | P3 | Oxfam America | [Institutional Fundraising and Partnerships Intern](https://jobs.smartrecruiters.com/OxfamAmerica2/744000165845470) | Washington, DC, United States |
 | Dec 09 20:37 | P3 | Lifted, an Upwork Company™ | [Office Services Generalist](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017329806) | New York, NY, United States |
 | Dec 09 20:37 | P3 | Bertelsmann-Jobs | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/bertelsmann-jobs/744000166292449) | Morrisville, North Carolina (NC), United States |
 | Dec 09 20:31 | P2 | Navan | [Revenue Operations Analyst](https://navan.com/careers/openings?gh_jid=8468672) | New York, NY |
