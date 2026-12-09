@@ -7,7 +7,7 @@ name: watch
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "4,14,24,34,44,54 * * * *"   # off the round minutes: GitHub skips the busiest cron slots
   workflow_dispatch:
     inputs:
       modes:
