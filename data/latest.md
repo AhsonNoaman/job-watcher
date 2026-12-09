@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 20:06 | P3 | Bosch Group | [Logistics and Supply Chain intern](https://jobs.smartrecruiters.com/BoschGroup/744000166046894) | Fort Lauderdale, FL, United States |
+| Dec 09 20:06 | P3 | City of New York | [Special Projects Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333866) | New York City, NY, United States |
+| Dec 09 20:05 | P3 | Lightspark | [Growth Marketing Specialist](https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe) | Los Angeles HQ |
+| Dec 09 20:05 | P3 | Flowengineering | [Marketing Generalist](https://jobs.ashbyhq.com/flowengineering/577d4626-e54f-4052-adca-cbe1b8e83c3c) | San Francisco |
+| Dec 09 20:01 | P3 | Vesync | [Growth Media Specialist](https://jobs.lever.co/vesync/02fa9b9a-1bb6-441e-910c-4920120728ac) | Tustin, CA |
 | Dec 09 19:57 | P3 | Code Metal | [Deployment Strategist - PACOM](https://jobs.ashbyhq.com/code-metal/9b107380-14b9-41b1-93c8-445b24cf22ab) | Honolulu, HI |
 | Dec 09 19:57 | P3 | LLNL | [Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017312816) | Livermore, CA, United States |
 | Dec 09 19:52 | P2 | Bevi | [Associate Product Manager - Hardware](https://job-boards.greenhouse.io/bevicareers/jobs/4544828009) | Boston |
