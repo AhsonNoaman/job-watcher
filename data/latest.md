@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 22:32 | P3 | Code Metal | [Deployment Strategist - Army](https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2) | Washington DC Office / Remote |
 | Dec 09 22:27 | P3 | Orchard | [Brokerage Growth Associate](https://job-boards.greenhouse.io/orchard/jobs/8979983002) | Remote, United States |
 | Dec 09 21:26 | P3 | The Health Management Academy | [Research Analyst, Strategy Catalyst](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5507109008) | Arlington, VA |
 | Dec 09 21:00 | P3 | Transfr | [Revenue Operations Analyst](https://jobs.ashbyhq.com/Transfr/7d371eca-4bf1-499e-bf15-914c27476fa8) | Remote - United States |
