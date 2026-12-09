@@ -2,6 +2,22 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 19:44 | P3 | Turing Enterprise Inc. | [Remote Venture Capital Analyst](https://apply.workable.com/j/5953B08477) | New York, NY, US |
+| Dec 09 19:41 | P3 | Bfsaul | [Investment Analyst](https://jobs.lever.co/bfsaul/5e1cc85b-df39-49d4-a566-d449dde814af) | Bethesda, Maryland |
+| Dec 09 19:40 | P3 | Clēnera, LLC | [Supply Chain Intern](https://job-boards.greenhouse.io/clenera/jobs/5320504007) | Boise, Idaho, United States |
+| Dec 09 19:43 | P3 | Clera | [AI Forward Deployed Strategist](https://jobs.ashbyhq.com/Clera/06e9ec6e-55cf-4c53-b591-785c859fe96d) | New York |
+| Dec 09 19:40 | P3 | Dianthus Therapeutics | [Human Resource Generalist](https://job-boards.greenhouse.io/dianthustherapeutics/jobs/4761415005) | Remote |
+| Dec 09 19:44 | P3 | Ripple Effect | [NIAAA Business Operations Specialist](https://apply.workable.com/j/0427E5B65E) | Bethesda, MD, US |
+| Dec 09 19:40 | P3 | KBRA | [2027 Summer Intern - Corporate Credit Funds (Chicago)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971580002) | Chicago, Illinois |
+| Dec 09 19:43 | P2 | Clera | [Growth & Marketing Intern / New-Grad](https://jobs.ashbyhq.com/Clera/5bcfc047-a593-407d-8c3b-c63f07f85edc) | San Francisco |
+| Dec 09 19:43 | P2 | Clera | [GTM Intern](https://jobs.ashbyhq.com/Clera/9e1b00ac-d455-4711-9073-7d502daadd46) | San Francisco |
+| Dec 09 19:43 | P2 | Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/c1ebecce-7e6a-4b7e-83f1-ccdf9e381c46) | San Francisco |
+| Dec 09 19:40 | P2 | MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco |
+| Dec 09 19:41 | P2 | Sprucestreetcomp | [Winter 2026–2027 Campaign Finance and Operations Intern](https://jobs.lever.co/sprucestreetcomp/018f833b-9621-4fd3-a958-4f1e2fc91b5a) | Washington, DC |
+| Dec 09 19:43 | P2 | Mistral.Ai | [AI Deployment Strategist, Physics, Palo Alto](https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7) | Palo Alto |
+| Dec 09 19:40 | P1 | Lucid Motors | [Supply Chain Intern - Business Operations, Summer 2027](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) | Southfield, MI |
+| Dec 09 19:40 | P1 | Lucid Motors | [Intern, AI Strategy and Value Realization, Summer 2027](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | Newark, CA |
+| Dec 09 19:40 | P1 | Lucid Motors | [Intern, AI Strategy and Governance, Summer 2027](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | Newark, CA |
 | Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Finance & Investment Analyst](https://apply.workable.com/j/7CCE105E95) | New York, NY, US |
 | Dec 09 18:02 | P3 | UVA | [Federal Work-Study (FWS) Internship Program: Office Operations Internship (Student Wage)](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Federal-Work-Study--FWS--Internship-Program--Office-Operations-Internship--Student-Wage-_R0089610) | Charlottesville, VA |
 | Dec 09 18:02 | P3 | PDM Precast | [Transportation & Logistics Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716141) | Carlisle, IA |
