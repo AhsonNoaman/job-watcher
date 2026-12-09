@@ -197,6 +197,8 @@ exclude_hard:
   - '\([mfwdx]/[mfwdx](/[mfwdx])?\)'
   - '\b(werkstudent\w*|praktik\w*|stagiaire|alternance|pasant\w*|estagi\w*|becari\w*|tirocinio)\b'
   - '\b(unpaid|volunteer|commission[- ]only)\b'
+  - '\b(knitwear|apparel|fashion|textile|garment|footwear|cosmetics?|beauty|fragrance)\b'   # product development in fashion is not product management
+  - '\b(construction|civil|structural|manufacturing|mechanical|electrical|plant)\s+(project|program)\s+manage'
   - '\b(security clearance|ts/sci|top secret|secret clearance|polygraph)\b'
 exclude_soft:
   - '\bengineering\b'
