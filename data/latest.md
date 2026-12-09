@@ -2,6 +2,15 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 20:16 | P3 | SmithRx | [Outbound Growth Associate](https://job-boards.greenhouse.io/smithrx/jobs/8976340002) | Remote |
+| Dec 09 20:16 | P3 | Orion Group | [Commercial Operations Specialist](https://job-boards.greenhouse.io/oriongroup/jobs/4734601006) | Superior, Colorado |
+| Dec 09 20:21 | P3 | Red Wing Shoe Company | [Revenue Operations Coordinator](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166297080) | Red Wing, MN, United States |
+| Dec 09 20:21 | P3 | Jack Link's Protein Snacks | [Sales Strategy Coordinator](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000166283299) | Minneapolis, MN, United States |
+| Dec 09 20:16 | P3 | Connecteam | [Business Operations Specialist](https://connecteam.com/careers/6283678004?gh_jid=6283678004) | Colorado, United States |
+| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, General, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734142006) | San Diego, CA |
+| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | San Diego, CA |
+| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Business Transformation, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) | San Diego, CA |
+| Dec 09 20:16 | P2 | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
 | Dec 09 20:06 | P3 | Bosch Group | [Logistics and Supply Chain intern](https://jobs.smartrecruiters.com/BoschGroup/744000166046894) | Fort Lauderdale, FL, United States |
 | Dec 09 20:06 | P3 | City of New York | [Special Projects Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333866) | New York City, NY, United States |
 | Dec 09 20:05 | P3 | Lightspark | [Growth Marketing Specialist](https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe) | Los Angeles HQ |
