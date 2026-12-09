@@ -44,6 +44,9 @@ known company), P2 normal, P3 quiet digest.
 - `python tools/lists.py add greenhouse <token>`: add a board by hand. The `lists` workflow
   refreshes all lists from the public datasets on the 3rd of every month.
 - `python watch.py all --dry-run`: see what would alert, without sending or saving.
+- The loop: every run starts the next one ten minutes after it began (`actions: write` on the workflow's own token),
+  because GitHub's schedule is unreliable for a new repository; the cron is the backup. To stop it, disable the
+  `watch` workflow in the Actions tab; to restart, run it once by hand.
 - `python tests/test_watch.py`: the matching, de-duplication and pruning tests. Run it after editing
   `filters.yaml`; the `tests` workflow runs it on every push that touches the code or the rules.
 

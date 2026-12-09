@@ -13,9 +13,14 @@ on:
       modes:
         description: "auto | fast | feeds workday | daily | all"
         default: "auto"
+      chain:
+        description: "start the next run ten minutes after this one began (the loop; the schedule is only a backup)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write        # a run starts the next one (GitHub's own schedule is unreliable for a new repository)
 
 concurrency:
   group: watch
@@ -59,3 +64,13 @@ jobs:
           done
           echo "::warning::could not push the state after 4 tries"
           exit 1
+      - name: Start the next run (ten minutes after this one began; the schedule is only a backup)
+        if: always() && (github.event_name != 'workflow_dispatch' || inputs.chain != false)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ github.run_started_at }}
+        run: |
+          elapsed=$(( $(date +%s) - $(date -d "$STARTED" +%s) ))
+          wait=$(( 600 - elapsed - 20 )); [ "$wait" -gt 0 ] && sleep "$wait"
+          gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME:-main}" -f modes=auto -f chain=true \
+            && echo "next run requested" || echo "::warning::could not request the next run; the schedule or a manual run restarts the loop"
