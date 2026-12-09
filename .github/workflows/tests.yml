@@ -1,0 +1,27 @@
+name: tests
+
+# Runs the watcher's tests when its code or rules change. State commits made by
+# the watch runs touch only state/ and data/, so they never start this.
+
+on:
+  push:
+    paths: ["*.py", "tools/**", "tests/**", "filters.yaml", "tiers.yaml", "requirements.txt", ".github/workflows/tests.yml"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: python tests/test_watch.py
+      - run: python -m py_compile watch.py sources.py matcher.py notify.py tools/lists.py

@@ -1,0 +1,61 @@
+name: watch
+
+# One run every 10 minutes. Each run does the fast pass (tier-listed boards, boards that
+# matched before, a rotating slice of the rest) and, when they are due, the hourly feeds
+# and Workday slice and the daily clean-up. One lane means nothing ever cancels a pending
+# hourly or daily run.
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      modes:
+        description: "auto | fast | feeds workday | daily | all"
+        default: "auto"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Watch
+        env:
+          MODES: ${{ inputs.modes || 'auto' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          EXCLUDE_COMPANY: ${{ secrets.EXCLUDE_COMPANY }}
+          RESUME_REPO: ${{ secrets.RESUME_REPO }}
+          DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          TAILOR_MIN_PRIORITY: ${{ vars.TAILOR_MIN_PRIORITY || '2' }}
+        run: python watch.py $MODES --budget 480
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "job-watcher"
+          git config user.email "job-watcher@users.noreply.github.com"
+          git add -A state data companies
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "state: $(date -u +%FT%RZ)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase --autostash && git push -q && exit 0
+            sleep $((i * 10))
+          done
+          echo "::warning::could not push the state after 4 tries"
+          exit 1

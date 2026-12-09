@@ -1,0 +1,232 @@
+# What counts as a job worth a notification. Edit freely, then push.
+# Every pattern is a case-insensitive regular expression matched on the title.
+
+geo:
+  allow: [US, CA, REMOTE, UNKNOWN]   # UNKNOWN = the posting gave no usable location
+
+# "student" roles are the main target. "entry" is full-time work that does not
+# ask for years of experience; switch it off with entry_fulltime: false.
+entry_fulltime: true
+
+levels:
+  student:
+    - '\bintern(ship)?s?\b'
+    - '\bco-?op\b'
+    - '\b(summer|winter|fall|spring)\s+(20)?2[78]\b'
+    - '\bsummer (analyst|associate)\b'
+    - '\bnew[- ]?grad(uate)?s?\b'
+    - '\b(university|college|campus|recent)\s+(grad(uate)?s?|hire|recruit\w*)\b'
+    - '\bearly[- ]career\b'
+    - '\bapprentice(ship)?\b'
+    - '\brotational\b'
+    - '\bassociate product manager\b'
+    - '\bapm\b'
+    - '\bfellow(ship)?\b'
+    - '\bstudent\b'
+    - '\boff[- ]cycle\b'
+    - '\bclass of 202[78]\b'
+  not_student:              # titles that mean "not for an undergraduate"
+    - '\bmba\b'
+    - '\bph\.?d\b'
+    - '\bdoctoral\b'
+    - '\bpostdoc\w*\b'
+    - '\bmaster''?s\b'
+    - '\bjd\b'
+    - '\b(high school|secondary school)\b'
+  senior:                   # too senior for an entry-level alert
+    - '\b(senior|sr\.?|staff(?<!of staff)|principal|lead|director|head|vp|vice president|svp|evp|executive|partner|architect)\b'
+    - '\bmanager\b'
+    - '\bmgr\b'
+    - '\b(ii|iii|iv|v|2|3|4|5)$'
+    - '\b(ii|iii|iv)\b'
+    - '\bchief\b(?! of staff)'
+    - '\bexperienced\b'
+
+# core = what Ahson is hunting (loud). adjacent = plausible fits (quiet).
+# Set enabled: false on any family to silence it.
+families:
+  strategy_ops:
+    tier: core
+    patterns:
+      - '\bstrateg(y|ic)\b.*\b(operations?|ops|business|planning|analytics|initiatives|partnerships?|programs?)\b'
+      - '\b(operations?|ops|business)\b.*\bstrateg(y|ic)\b'
+      - '\bbiz\s?ops\b'
+      - '\bbusiness operations?\b'
+      - '\bstrat(egy)?\s?(&|and|\+)\s?ops\b'
+      - '\bchief of staff\b'
+      - '\bspecial projects\b'
+      - '\bfounder''?s?''? (associate|office)\b'
+      - '\boffice of the (ceo|coo|cto|president|founders?)\b'
+      - '\bcorporate (strategy|development)\b'
+      - '\bstrategy\b'
+      - '\b(market|city|regional|community|marketplace|commercial|launch|expansion|growth|product|deployment|merchant|partner|driver|courier|rider|seller|creator|sales|revenue|customer)\s+operations?\b'
+      - '\boperations?\s+(strategy|analyst|associate|intern|generalist|planning|excellence)\b'
+      - '\b(launcher|expansion|new markets?)\b'
+      - '\bgeneralist\b'
+  product:
+    tier: core
+    patterns:
+      - '\bproduct (manager|management|owner|strategy|operations?|ops|analyst|lead)\b'
+      - '\bassociate product manager\b'
+      - '\b(apm|rpm)\b'
+      - '\bproduct\b.*\bintern(ship)?\b'
+      - '\bintern(ship)?\b.*\bproduct\b'
+      - '\b(technical )?program manage(r|ment)\b'
+      - '\b(tpm|pmo)\b'
+      - '\bproject manage(r|ment)\b'
+  gtm:
+    tier: core
+    patterns:
+      - '\bgo[- ]to[- ]market\b'
+      - '\bgtm\b'
+      - '\b(revenue|sales|marketing|growth|partner|customer|cx|support)\s+(operations?|ops|strategy)\b'
+      - '\brev\s?ops\b'
+      - '\bgrowth\b'
+      - '\bcategory (manage(r|ment)|analyst|strategy)\b'
+      - '\bpricing\b'
+      - '\bmonetization\b'
+      - '\bdeployment strategist\b'
+      - '\bforward deployed (strategist|analyst|operations)\b'
+      - '\bsolutions? (strategist|analyst|consultant)\b'
+      - '\bcustomer (strategy|success strategy)\b'
+  risk:
+    tier: core
+    patterns:
+      - '\b(credit|market|operational|enterprise|model|liquidity|counterparty|financial)?\s*risk( management)?\b.*\b(intern(ship)?|summer analyst|co-?op|new grad|analyst program)\b'
+      - '^(?!.*\b(product|program|project) manag)(?=.*\b(intern(ship)?|summer analyst|co-?op)\b).*\brisk\b'   # not a PM internship in a risk team
+      - '\b(risk|fraud|credit|payments?|trust (&|and) safety|compliance|collections?)\s+(strategy|operations?|ops|analyst|analytics|product)\b'
+      - '\b(strategy|operations?|analyst)\b.*\b(risk|fraud|trust (&|and) safety)\b'
+      - '\bfinancial crimes?\b'
+  markets:
+    tier: core
+    patterns:
+      - '\b(global |capital |financial |equity |debt )?markets\b.*\b(intern(ship)?|summer analyst|co-?op|analyst program)\b'
+      - '^(?!.*\b(product|program|project) manag)(?=.*\b(intern(ship)?|summer analyst|co-?op)\b).*\b(global |capital |financial )?markets\b'
+      - '\b(fixed income|commodit(y|ies)|equities|fx|rates|derivatives|options?)?\s*trading\s+(intern(ship)?|summer analyst|co-?op)\b'
+      - '^(?!.*\b(product|program|project) manag)(?=.*\b(intern(ship)?|summer analyst)\b).*\btrading\b'
+      - '\btrading (operations?|ops|analyst|assistant|automation|support)\b'
+      - '\btrade (support|operations?)\b'
+      - '\bmarkets? operations?\b'
+      - '\b(exchange|brokerage|clearing|settlement|middle office|treasury|crypto|futures|prediction markets?)\s+(operations?|ops|analyst)\b'
+      - '\bsales (&|and) trading\b'
+      - '\bmarket (structure|maker|making) (operations?|analyst)\b'
+  consulting:
+    tier: core
+    patterns:
+      - '\b(associate consultant|consulting|consultant)\b.*\bintern(ship)?\b'
+      - '\bintern(ship)?\b.*\b(consulting|consultant)\b'
+      - '\b(strategy|management) consult(ing|ant)\b'
+      - '\bassociate consultant\b'
+  finance:
+    tier: adjacent
+    patterns:
+      - '\b(strategic finance|finance (&|and) strategy|f&s|fp&a|finance operations?|financial operations?|fin\s?ops|corporate finance|treasury|investor relations)\b'
+      - '\bfinance\b.*\bintern(ship)?\b'
+      - '\bintern(ship)?\b.*\bfinance\b'
+  venture:
+    tier: adjacent
+    patterns:
+      - '\b(venture|vc|investment|investing|investor|private equity|growth equity)\b.*\b(intern(ship)?|analyst|associate|fellow)\b'
+      - '\b(intern(ship)?|analyst|associate|fellow)\b.*\b(venture|ventures|investment team|investing)\b'
+      - '\bresearch analyst\b'
+  analytics:
+    tier: adjacent
+    patterns:
+      - '\b(business|strategy|strategic|operations|product|growth|commercial|marketplace|pricing)\s+analy(st|tics)\b'
+  product_marketing:
+    tier: adjacent
+    patterns:
+      - '\bproduct marketing\b'
+      - '\bpmm\b'
+  partnerships:
+    tier: adjacent
+    patterns:
+      - '\b(partnerships?|business development|biz\s?dev|alliances)\b'
+  supply_chain:
+    tier: adjacent
+    patterns:
+      - '\b(strategic sourcing|supply chain|procurement|logistics)\s+(strategy|operations?|analyst|intern\w*|planning)\b'
+      - '\b(supply chain|sourcing)\b.*\bintern(ship)?\b'
+  general_business:
+    tier: adjacent
+    student_only: true      # business-side student programs with vague titles
+    patterns:
+      - '\b(business|commercial|corporate|operations?)\s+(intern(ship)?|co-?op|rotational|associate program|analyst program|development program)\b'
+      - '\b(intern(ship)?|co-?op)\b[\s,:(\[-]*(business|commercial|corporate|operations?|undergrad\w*)\b'
+      - '\b(rotational|leadership development|management development|general management) (program|associate|analyst|intern\w*)\b'
+      - '\b(business|general management|undergraduate) (intern(ship)?|co-?op)\b'
+
+# Full-time (non-student) alerts only count in these families, and need an
+# entry-level word, so "Operations Associate" at a warehouse never pings.
+entry_families: [strategy_ops, product, gtm, risk, markets, consulting, venture]
+entry_must_match:
+  - '\b(strategy|strategic|biz\s?ops|business operations?|chief of staff|special projects|founder|deployment strategist|forward deployed|associate product manager|apm|product analyst|product operations?|rotational|venture|investment analyst|market operations?|trading operations?|risk strategy|risk analyst|trading analyst|markets analyst|go[- ]to[- ]market|gtm|revenue operations?|growth|launcher|expansion|generalist|commercial operations?)\b'
+entry_markers:
+  - '\b(associate|analyst|junior|jr\.?|entry[- ]level|coordinator|generalist|strategist|fellow|specialist)\b'
+entry_always:               # entry-level by nature, even without a word above
+  - '\bdeployment strategist\b'
+  - '\bforward deployed (strategist|analyst)\b'
+  - '\bspecial projects\b'
+  - '\bfounder''?s?''? (associate|office)\b'
+  - '\bgeneralist\b'
+
+# exclude_hard always removes a posting. exclude_soft removes it unless the
+# title is clearly product, program, strategy or business operations
+# ("Product Manager Intern, Machine Learning" survives).
+exclude_hard:
+  - '\b(engineer|developer|scientist|technician|programmer|machinist|mechanic|welder|electrician|operator|assembler|technologist)s?\b'
+  - '\b(swe|sde|devops|qa|quality assurance|it support|help ?desk|desktop support|sysadmin|system administrator)\b'
+  - '\b(quant(itative)?)\s+(research\w*|trad\w*|develop\w*|strateg\w*|analyst)\b'
+  - '\b(legal|law clerk|counsel|attorney|paralegal|litigation)\b'
+  - '\b(recruit(er|ing|ment)|talent acquisition|sourcer|people (ops|operations|partner|team)|human resources|hr)\b'
+  - '\bpeople\s+(generalist|analytics|strategy|experience|programs?|business partner|coordinator)\b'
+  - '\b(account(ant|ing)|audit(or)?|tax|payroll|bookkeep\w*|actuar\w*|underwrit\w*|claims)\b'
+  - '\b(nurs\w*|clinical|medical|physician|pharmac\w*|therap\w*|dental|veterinar\w*|patient|caregiver|lab(oratory)? (assistant|tech\w*))\b'
+  - '\b(teacher|tutor|instructor|professor|faculty|teaching assistant|camp counselor|lifeguard|coach)\b'
+  - '\b(driver|cashier|barista|cook|chef|server|bartender|host(ess)?|janitor|custodian|warehouse|picker|packer|stocker|retail (sales )?associate|store associate|crew member|housekeep\w*|landscap\w*|security (guard|officer))\b'
+  - '\b(graphic|visual|ux|ui|interaction|motion|industrial|interior|fashion|game|level|sound)\s+design\w*\b'
+  - '\b(product design(er)?|designer|illustrator|animator|video(grapher| editor)|photograph\w*|copywrit\w*|editor(ial)?|journalis\w*|writer|content (creator|writer)|social media|communications?|public relations|pr|events?|brand ambassador|influencer)\b'
+  - '\b(sales development|business development) representative\b'
+  - '\b(sdr|bdr|account executive|account manager|inside sales|outside sales|sales associate|sales representative|sales rep|territory)\b'
+  - '\b(customer (service|support|care|experience) (representative|agent|associate|specialist|advocate))\b'
+  - '\b(administrative assistant|executive assistant|receptionist|office (manager|assistant|coordinator)|data entry|clerk)\b'
+  - '\b(mortgage|loan officer|insurance agent|real estate agent|financial advisor|wealth advisor|personal banker|teller)\b'
+  - '\binvestment banking\b'
+  - '\b(cyber\s?security|infosec|security operations?|soc analyst|network operations?|noc|it operations?|information technology|data cent(er|re)|test (&|and) evaluation|aviation|pilot|field service|dispatch\w*)\b'
+  - '\b(field test|test|lab(oratory)?|site|store|restaurant|hotel|kitchen|facilit\w+|flight|ground|airport|terminal|rail|mining|drilling|farm|branch|clinic|bus)\s+operations?\b'
+  - '\([mfwdx]/[mfwdx](/[mfwdx])?\)'
+  - '\b(werkstudent\w*|praktik\w*|stagiaire|alternance|pasant\w*|estagi\w*|becari\w*|tirocinio)\b'
+  - '\b(unpaid|volunteer|commission[- ]only)\b'
+  - '\b(security clearance|ts/sci|top secret|secret clearance|polygraph)\b'
+exclude_soft:
+  - '\bengineering\b'
+  - '\b(software|firmware|hardware)\b'
+  - '\b(manufacturing|production|plant|quality|safety|construction|maintenance|facilities|environmental)\b'
+  - '\b(machine learning|deep learning|data science|data engineering|applied science|research science|ai research|ml)\b'
+soft_override:
+  - '\b(product|program|project) manage(r|ment)\b'
+  - '\b(apm|tpm)\b'
+  - '\b(strategy|strategic|business operations?|biz\s?ops|chief of staff|go[- ]to[- ]market|gtm)\b'
+
+# Companies never alerted. Add your current employer privately with the
+# EXCLUDE_COMPANY repository secret (a regular expression) instead of here.
+exclude_company:
+  - '\b(staffing|recruit(ing|ment)|talent (partners|solutions)|consultants? group)\b'
+
+term_bonus:
+  - '\b(20)?27\b'
+  - '\b(summer|winter|spring|fall)\b'
+  - '\bco-?op\b'
+# Postings for a term that has already started are dropped automatically
+# (worked out from today's date in matcher.py).
+
+score: {core: 50, adjacent: 30, student: 25, entry: 8, tier1: 30, tier2: 15, term: 10, fresh_hours: 6, fresh: 5}
+priority: {p1: 95, p2: 72}     # p1 = loud push, p2 = normal push, below = quiet
+
+notify:
+  max_age_days: 3        # newer than this = a normal alert
+  late_days: 45          # older than max_age but newer than this = quiet "older posting, newly seen"
+  first_run_days: 2      # the very first run only alerts what went up in the last N days
+  individual_limit: 25   # more than this in one run and the rest go out as digests
+  digest_size: 8
+  repeat_role_days: 14   # same company and title in another city within this window: no second alert

@@ -1,0 +1,100 @@
+# Companies that make an alert louder. Comma-separated; matched loosely (case,
+# punctuation and suffixes like Inc or Labs are ignored) against the company
+# name and its job-board token. Tier-listed boards are also checked every run.
+
+tier1: >
+  Stripe, Ramp, Figure, Figure AI, Palantir, Palantir Technologies, Coinbase, Robinhood, Uber, Uber Freight,
+  DoorDash, Lyft, Instacart, Airbnb, Datadog, Cloudflare, OpenAI, Anthropic, Scale AI, Databricks, Snowflake,
+  Notion, Figma, Brex, Plaid, Mercury, Rippling, Anduril, Anduril Industries, Waymo, Zipline, Tesla, NVIDIA,
+  Google, Meta, Microsoft, Apple, Amazon, TikTok, ByteDance, Shopify, Wealthsimple, 1Password, Pinterest, Roblox,
+  Epic Games, Salesforce, Intuit, Visa, Addepar, Zoox, Block, Square, Affirm, Chime, Bridge, Perplexity,
+  Perplexity AI, Cursor, Anysphere, Glean, Harvey, Sierra, Decagon, ElevenLabs, Replit, Vercel, Linear, Retool,
+  Airtable, Canva, Duolingo, Discord, Reddit, Snap, Spotify, Netflix, Etched, You.com, xAI, Mistral AI, Cohere,
+  Applied Intuition, Shield AI, Skydio, Flexport, Faire, Whatnot, Deel, Gusto, Carta, Vanta, Samsara, Verkada,
+  Toast, Clay, Lovable, Physical Intelligence, Skild AI, 1X, Neuralink, SpaceX, Docusign,
+  Kalshi, Polymarket, Kraken, Galaxy, Galaxy Digital, N1, LayerZero, LayerZero Labs, Circle, Chainalysis,
+  Anchorage Digital, Fireblocks, Paradigm, a16z, Andreessen Horowitz, Phantom, Uniswap Labs, Alchemy, OpenSea,
+  Ripple, Consensys, Solana Foundation, Aptos Labs, Mysten Labs, Monad Foundation, Eigen Labs, BitGo, Paxos, MoonPay,
+  Jane Street, Citadel, Citadel Securities, Susquehanna, SIG, Susquehanna International Group, Optiver, DRW,
+  IMC, IMC Trading, Hudson River Trading, Two Sigma, D. E. Shaw, DE Shaw, Jump Trading, Virtu, Virtu Financial,
+  Point72, Schonfeld, Tower Research Capital, Wintermute, Wintermute Trading, Five Rings, Akuna Capital,
+  Old Mission, Belvedere Trading, Garda Capital Partners, Walleye Capital, Millennium, Bridgewater Associates,
+  Bain, Bain & Company, BCG, Boston Consulting Group, McKinsey, McKinsey & Company, OC&C, Oliver Wyman, Kearney,
+  L.E.K. Consulting
+
+tier2: >
+  Adobe, Atlassian, Asana, Dropbox, Box, Slack, Zoom, Twilio, Okta, MongoDB, Elastic, GitHub, GitLab, Confluent,
+  Palo Alto Networks, CrowdStrike, Zscaler, ServiceNow, Workday, HubSpot, Klaviyo, Squarespace, Etsy, eBay, PayPal,
+  Mastercard, American Express, Capital One, SoFi, Wise, Revolut, Marqeta, Adyen, Checkout.com, Navan, Airwallex,
+  Melio, Modern Treasury, Unit, Alloy, Sardine, Persona, Socure, Unit21, Sift, Upstart, Betterment, Public, Altruist,
+  AngelList, Lattice, Ashby, Webflow, Framer, Miro, Calendly, Zapier, Intercom, Front, Gong, Apollo.io, Amplitude,
+  Mixpanel, dbt Labs, Fivetran, Hex, Weights & Biases, Hugging Face, Runway, Character.AI, Together AI,
+  Fireworks AI, Modal, Baseten, CoreWeave, Lambda, Crusoe, Cerebras, Groq, AMD, Intel, Qualcomm, Arm, Micron,
+  Applied Materials, Lucid Motors, Lucid Software, Rivian, Aurora, Nuro, Joby Aviation, Archer, Relativity Space,
+  Rocket Lab, Blue Origin, Hadrian, Saronic, Epirus, Varda, Impulse Space, Oura, Whoop, Peloton, Strava, Nike,
+  Lululemon, Warby Parker, Sweetgreen, Wayfair, Chewy, Zillow, Redfin, Opendoor, Expedia, Hopper, Turo, Lime,
+  Grubhub, Gopuff, Thumbtack, Nextdoor, Yelp, Bumble, Match Group, Tinder, Hinge, Twitch, Disney, NBCUniversal,
+  Sony, Electronic Arts, Riot Games, Unity, Niantic, DraftKings, FanDuel, Fanatics, Underdog, PrizePicks, Sleeper,
+  IBM, Oracle, SAP, Cisco, Dell, HP, Samsung, LinkedIn, Coursera, Quizlet, Grammarly, Handshake, RBC, TD, BMO,
+  Scotiabank, CIBC, Manulife, Sun Life, Telus, Rogers, Thomson Reuters, Lightspeed, Hootsuite, Clio, Ada, Wattpad,
+  Loblaw, Aritzia, Koho, Neo Financial, Float, Borrowell, Questrade, Interac, Nuvei, Dapper Labs, Morgan Stanley,
+  Goldman Sachs, JPMorgan, JPMorgan Chase, Bank of America, Citi, Wells Fargo, BlackRock, Blackstone, KKR, Apollo,
+  Carlyle, Fidelity, Vanguard, Charles Schwab, Interactive Brokers, Nasdaq, CME Group, Cboe, DTCC, Bloomberg,
+  S&P Global, Moody's, MSCI, FactSet, PitchBook, Deloitte, EY, PwC, KPMG, Accenture, Strategy&, EY-Parthenon,
+  Roland Berger, Alvarez & Marsal, FTI Consulting, Analysis Group, Cornerstone Research, ZS, Simon-Kucher,
+  United Airlines, Delta, Air Canada, Boeing, General Motors, Ford, Tempus, Flatiron Health, Oscar Health,
+  Hims & Hers, Ro, Cedar, Zocdoc, Spring Health, Abridge, OpenEvidence
+
+# Workday tenants (the first part of a companies/workday.txt line) that belong to a listed
+# company. The tenant token is what the API shows; the name is what alerts, tiering and the
+# resume use. Add a line whenever a Workday company you care about alerts under its token.
+workday_names:
+  ms: Morgan Stanley
+  fmr: Fidelity
+  citi: Citi
+  blackrock: BlackRock
+  blackstone: Blackstone
+  bmo: BMO
+  cibc: CIBC
+  rbc: RBC
+  td: TD
+  sunlife: Sun Life
+  manulife: Manulife
+  capitalone: Capital One
+  mastercard: Mastercard
+  visa: Visa
+  paypal: PayPal
+  nasdaq: Nasdaq
+  cboe: Cboe
+  cmegroup: CME Group
+  factset: FactSet
+  vanguard: Vanguard
+  thomsonreuters: Thomson Reuters
+  pwc: PwC
+  accenture: Accenture
+  salesforce: Salesforce
+  workday: Workday
+  adobe: Adobe
+  nvidia: NVIDIA
+  intel: Intel
+  qualcomm: Qualcomm
+  micron: Micron
+  amat: Applied Materials
+  cisco: Cisco
+  dell: Dell
+  hp: HP
+  crowdstrike: CrowdStrike
+  etsy: Etsy
+  netflix: Netflix
+  disney: Disney
+  nike: Nike
+  boeing: Boeing
+  google: Google
+
+
+# Boards whose token looks like a tier company but is not it: never tiered, never hot.
+tier_exclude:
+  - "aptos|wd108|aptos"          # Aptos Inc. (retail software), not Aptos Labs
+  - "aptos|wd108|revionics"
+  - "block-labs"                 # not Block
+  - "aptosfoundation"            # the foundation's board, not the Labs board
