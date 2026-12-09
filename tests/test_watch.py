@@ -192,6 +192,33 @@ def test_due_modes():
     assert W.due_modes({"last_feeds": now - 4000, "last_daily": now}) == ["fast", "feeds", "workday"]
 
 
+def test_dispatch_sweep():
+    """With a token, a run with hits dispatches them; an hourly run without hits dispatches an empty sweep."""
+    import os
+    env = _Env()
+    sent = []
+    class R:  # noqa: D401
+        status_code = 204
+    saved = (W.requests.post, dict(os.environ))
+    try:
+        W.requests.post = lambda url, **kw: sent.append(kw["json"]["client_payload"]) or R()
+        os.environ.update(RESUME_REPO="x/resume-engine", DISPATCH_TOKEN="t")
+        w = env.watcher()
+        w._ran = ["fast"]
+        w._dispatch([])
+        assert sent == [], "a fast run with nothing new wakes nobody"
+        w._ran = ["fast", "feeds"]
+        w._dispatch([])
+        assert len(sent) == 1 and sent[0]["jobs"] == [] and sent[0]["sweep"] is True
+        w.consider([job("gh:9", "Strategy Intern")], "fast:greenhouse")
+        w._dispatch(w.hits)
+        assert sent[1]["jobs"][0]["key"] == "gh:9" and sent[1]["sweep"] is False
+    finally:
+        W.requests.post = saved[0]
+        os.environ.clear(); os.environ.update(saved[1])
+        env.close()
+
+
 def main():
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     failed = 0

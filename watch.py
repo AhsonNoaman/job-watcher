@@ -383,7 +383,7 @@ class Watcher:
             self._save()
             if hits:
                 self._log_hits(hits)
-                self._dispatch(hits)
+            self._dispatch(hits)   # with hits: the matches; without, once an hour: a sweep (GitHub's own schedules are unreliable)
             self._prune_dead()
             self._save()
         print(f"[done] hits={len(hits)} (P1={sum(h['decision']['priority'] == 1 for h in normal)}, "
@@ -426,7 +426,8 @@ class Watcher:
             return
         floor = int(os.environ.get("TAILOR_MIN_PRIORITY", "2"))
         picks = [h for h in hits if wants_resume(h["decision"], h["job"], h["found"], floor)][:DISPATCH_MAX]
-        if not picks:
+        sweep = not picks and "feeds" in self._ran   # once an hour, wake it with nothing new: it sweeps its own queue
+        if not picks and not sweep:
             return
         jobs = [{**{k: h["job"].get(k) for k in ("key", "ats", "board", "company", "title", "location",
                                                  "country", "url", "posted")},
@@ -434,7 +435,7 @@ class Watcher:
                                                       "tier", "geo", "score")}}
                 for h in picks]
         payload = {"jobs": jobs, "watcher": os.environ.get("GITHUB_REPOSITORY", ""),
-                   "run": os.environ.get("GITHUB_RUN_ID", "")}
+                   "run": os.environ.get("GITHUB_RUN_ID", ""), "sweep": sweep}
         status = "error"
         try:
             r = requests.post(
