@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 19:57 | P3 | Code Metal | [Deployment Strategist - PACOM](https://jobs.ashbyhq.com/code-metal/9b107380-14b9-41b1-93c8-445b24cf22ab) | Honolulu, HI |
+| Dec 09 19:57 | P3 | LLNL | [Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017312816) | Livermore, CA, United States |
+| Dec 09 19:52 | P2 | Bevi | [Associate Product Manager - Hardware](https://job-boards.greenhouse.io/bevicareers/jobs/4544828009) | Boston |
 | Dec 09 19:44 | P3 | Turing Enterprise Inc. | [Remote Venture Capital Analyst](https://apply.workable.com/j/5953B08477) | New York, NY, US |
 | Dec 09 19:41 | P3 | Bfsaul | [Investment Analyst](https://jobs.lever.co/bfsaul/5e1cc85b-df39-49d4-a566-d449dde814af) | Bethesda, Maryland |
 | Dec 09 19:40 | P3 | Clēnera, LLC | [Supply Chain Intern](https://job-boards.greenhouse.io/clenera/jobs/5320504007) | Boise, Idaho, United States |
