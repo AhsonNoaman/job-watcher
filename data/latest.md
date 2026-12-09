@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 21:00 | P3 | Transfr | [Revenue Operations Analyst](https://jobs.ashbyhq.com/Transfr/7d371eca-4bf1-499e-bf15-914c27476fa8) | Remote - United States |
+| Dec 09 21:00 | P3 | Pragmatike | [GTM Associate (Pacific Time)](https://jobs.ashbyhq.com/pragmatike/228e6892-245c-4c7c-ac93-5871ab4f129a) | San Francisco |
+| Dec 09 20:55 | P3 | Datavant | [Strategy & Operations Analyst](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5461731008) | Remote - United States |
+| Dec 09 21:00 | P2 | SOSi | [DoD Skillbridge Deputy Program Manager](https://jobs.smartrecruiters.com/SOSi1/3743990017336236) | Reston, VA, United States |
 | Dec 09 20:50 | P3 | Bjakcareer | [Business Operations Associate](https://jobs.ashbyhq.com/bjakcareer/591e0e27-2ade-46f1-896e-d199b6564040) | United States |
 | Dec 09 20:45 | P3 | Oxfam America | [Institutional Fundraising and Partnerships Intern](https://jobs.smartrecruiters.com/OxfamAmerica2/744000165845470) | Washington, DC, United States |
 | Dec 09 20:37 | P3 | Lifted, an Upwork Company™ | [Office Services Generalist](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017329806) | New York, NY, United States |
