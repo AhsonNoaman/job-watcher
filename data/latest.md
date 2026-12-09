@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 09 20:28 | P3 | RHO | [Revenue Operations Associate](https://jobs.ashbyhq.com/rho/81646f45-84c6-4b94-9ce1-303d67a3e232) | NYC |
 | Dec 09 20:16 | P3 | SmithRx | [Outbound Growth Associate](https://job-boards.greenhouse.io/smithrx/jobs/8976340002) | Remote |
 | Dec 09 20:16 | P3 | Orion Group | [Commercial Operations Specialist](https://job-boards.greenhouse.io/oriongroup/jobs/4734601006) | Superior, Colorado |
 | Dec 09 20:21 | P3 | Red Wing Shoe Company | [Revenue Operations Coordinator](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166297080) | Red Wing, MN, United States |
