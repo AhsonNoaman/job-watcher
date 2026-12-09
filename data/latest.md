@@ -1,0 +1,55 @@
+# Latest matches
+
+| Found (UTC) | P | Company | Role | Location |
+|---|---|---|---|---|
+| Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Finance & Investment Analyst](https://apply.workable.com/j/7CCE105E95) | New York, NY, US |
+| Dec 09 18:02 | P3 | UVA | [Federal Work-Study (FWS) Internship Program: Office Operations Internship (Student Wage)](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Federal-Work-Study--FWS--Internship-Program--Office-Operations-Internship--Student-Wage-_R0089610) | Charlottesville, VA |
+| Dec 09 18:02 | P3 | PDM Precast | [Transportation & Logistics Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716141) | Carlisle, IA |
+| Dec 09 18:02 | P3 | Claytonhomes | [Servicing Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Servicing-Operations-Internship_JR136500) | Maryville, TN |
+| Dec 09 18:02 | P3 | Claytonhomes | [Loan Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Loan-Operations-Internship_JR136444) | Maryville, TN |
+| Dec 09 18:02 | P3 | Claytonhomes | [Business Analytics Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) | Maryville, TN |
+| Dec 09 18:02 | P3 | Brkthru | [Business Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716024) | Hybrid (1x per week onsite) in Southfield, MI |
+| Dec 09 18:00 | P3 | Keysight Technologies | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us) | Santa Rosa, CA |
+| Dec 09 17:57 | P3 | Tactile Medical | [Product Marketing Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) | Minneapolis, Minnesota |
+| Dec 09 17:57 | P3 | Planet | [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) | San Francisco, CA |
+| Dec 09 17:57 | P3 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Partnerships Game Day Activation Intern](https://job-boards.greenhouse.io/fccincinnati/jobs/8228469003) | Cincinnati, OH |
+| Dec 09 18:02 | P3 | Vitalchemicalsusa | [Business Operations Coordinator](https://vitalchemicalsusa.bamboohr.com/careers/217) | Cupertino, California |
+| Dec 09 18:02 | P3 | Southwest Iowa Renewable Energy, LLC | [Strategy & Business Development Analyst](https://recruiting.paylocity.com/recruiting/Jobs/Details/4715536) | Council Bluffs, IA |
+| Dec 09 18:02 | P3 | NSHE | [Business Operations Specialist, College of Urban Affairs [R0154197]](https://nshe.wd1.myworkdayjobs.com/unlv-external/job/UNLV1-Main-Campus-Las-Vegas/Business-Operations-Specialist--College-of-Urban-Affairs--R0154197-_R0154197) | UNLV1-Main Campus, Las Vegas |
+| Dec 09 18:02 | P3 | Nascar | [Coordinator, International Business Operations](https://nascar.wd1.myworkdayjobs.com/nascar/job/Charlotte-NC/Coordinator--International-Business-Operations_JR14458) | Charlotte, NC |
+| Dec 09 18:02 | P3 | Guidehouse | [Strategy & Change Management Specialist](https://guidehouse.wd1.myworkdayjobs.com/external/job/US---VA-McLean/Strategy---Change-Management-Specialist_44181-1) | US - VA, McLean |
+| Dec 09 18:02 | P3 | Carepros | [People and Culture Generalist](https://carepros.bamboohr.com/careers/840) | Edmonton, Alberta |
+| Dec 09 18:02 | P3 | BDX | [Contracts & Commercial Operations Analyst](https://bdx.wd1.myworkdayjobs.com/external_career_site_canada/job/CAN-Mississauga---Derry-Road-West/Marketing-Operations-Analyst_R-560197) | CAN Mississauga - Derry Road West |
+| Dec 09 18:02 | P3 | Advisorgroup | [Risk Analyst I](https://advisorgroup.wd1.myworkdayjobs.com/career_profile/job/Scottsdale-AZ/Risk-Analyst-I_R0005360-2) | 5 Locations |
+| Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Growth Equity Analyst](https://apply.workable.com/j/CEDFAA45A1) | New York, NY, US |
+| Dec 09 18:00 | P3 | Prointegrate | [Generalist](https://apply.workable.com/j/B160497ECF) | US |
+| Dec 09 18:00 | P3 | FHLBank Chicago | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL |
+| Dec 09 18:00 | P3 | Weekday AI | [Generalist](https://apply.workable.com/weekday-1/j/47790038EA/apply) | Remote in USA |
+| Dec 09 17:57 | P3 | Arcteryx.Com | [People & Culture Generalist - Supply Chain](https://jobs.lever.co/arcteryx.com/6225e137-c171-497f-9d37-968b69a8ce40) | New Westminster, British Columbia / North Vancouve |
+| Dec 09 18:00 | P3 | A2Z Sync | [Revenue Operations Analyst](https://apply.workable.com/j/10D038AB6D) | US |
+| Dec 09 18:00 | P3 | AMCA | [Growth Generalist](https://jobs.ashbyhq.com/amca/b8d2f3be-7ae1-44c1-921e-11b02597005d) | El Segundo, CA |
+| Dec 09 17:57 | P3 | American Institutes for Research | [Growth Strategy Specialist](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505916008) | US-Remote |
+| Dec 09 18:02 | P3 | Affiniuscapital | [June 2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/june-2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
+| Dec 09 18:00 | P3 | Shamrock Foods Company | [Business Analytics Intern - Commercial Sales](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) | Phoenix, AZ |
+| Dec 09 18:00 | P3 | Madison International Realty | [Business Analytics Intern](https://madisonint.bamboohr.com/careers/21/) | NYC |
+| Dec 09 18:02 | P3 | Factset | [Apprentice Research Analyst](https://factset.wd108.myworkdayjobs.com/factsetcareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Apprentice-Research-Analyst_R33983) | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9, |
+| Dec 09 18:02 | P2 | Vitalchemicalsusa | [Construction Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio |
+| Dec 09 18:02 | P2 | Thgrp | [Field Operations Intern](https://thgrp.wd12.myworkdayjobs.com/heritageconstructionmaterials/job/Columbus-IN/Field-Operations-Intern_R-1908) | Columbus, IN |
+| Dec 09 18:02 | P2 | Openlane | [Operations Intern](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/US---IN---Carmel-OPENLANE/Operations-Intern_R-255420) | US - IN - Carmel (OPENLANE) |
+| Dec 09 18:02 | P2 | Jacksonhealthcare | [Sales Operations Intern](https://jacksonhealthcare.wd1.myworkdayjobs.com/careers-jacksonhealthcare/job/Alpharetta-Georgia/Sales-Operations-Intern_JR109509-1) | Alpharetta-Georgia |
+| Dec 09 18:02 | P2 | Copart | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116) | Dallas, TX - Headquarters |
+| Dec 09 18:02 | P2 | Claytonhomes | [Risk Management Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Risk-Management-Internship_JR136501) | Maryville, TN |
+| Dec 09 18:02 | P2 | USC | [Project Manager, IT - Engemann Admin Student Health - Full Time 8 Hour Days (Exempt) (Non-Union)](https://usc.wd5.myworkdayjobs.com/externalkeckusccareers/job/Los-Angeles-CA---University-Park-Campus/Project-Manager--IT---Engemann-Admin-Student-Health---Full-Time-8-Hour-Days--Exempt---Non-Union-_REQ20183491-2) | Los Angeles, CA - University Park Campus |
+| Dec 09 18:00 | P2 | RAVE Aerospace LLC | [Intern - Hardware Technical Project Management](https://apply.workable.com/j/94E5006A83) | Brea, CA, US |
+| Dec 09 18:00 | P2 | Booz Allen | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA |
+| Dec 09 18:02 | P2 | Clarios | [Operations Intern - St Joseph, MO DAP (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Missouri-Saint-Joseph/Operations-Intern---St-Joseph--MO-DAP--Summer-2027-_WD51527) | United States, Missouri, Saint Joseph |
+| Dec 09 18:00 | P2 | Sallie Mae | [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) | Newark, DE |
+| Dec 09 18:00 | P2 | FieldPulse | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |
+| Dec 09 18:00 | P2 | T-Mobile | [Product Owner Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) | Bellevue, WA / Overland Park, KS |
+| Dec 09 18:00 | P2 | Viking Forest Products | [Business Analytics Intern - Trading Operations](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |
+| Dec 09 18:00 | P2 | RAVE Aerospace | [Product Management Intern](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Brea, CA |
+| Dec 09 18:00 | P2 | Smartsheet | [Product Management Intern - AI Experiences Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Bellevue, WA |
+| Dec 09 17:57 | P2 | KHAITE | [Product Development, Knitwear Intern, Spring 2027](https://job-boards.greenhouse.io/khaite/jobs/5505828008) | New York, NY |
+| Dec 09 17:57 | P2 | SpaceX | [Business Operations Analyst (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8974927002?gh_jid=8974927002) | Austin, TX |
+| Dec 09 17:57 | P2 | Cfsenergy | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
+| Dec 09 17:57 | P1 | Anduril Industries | [Operations Associate, Corporate Technology (Rotational Program)](https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007) | Costa Mesa, California, United States |
