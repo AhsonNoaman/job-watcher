@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 03:42 | P2 | Saputo | [Intern, Project Management](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Laurent-QC/Intern--Project-Management_JR68940-1) | Saint-Laurent, QC |
 | Dec 10 03:05 | P3 | Shopback | [Creator Partnerships Intern](https://jobs.lever.co/shopback-2/2a3be9ea-2a0a-447c-80be-34321bb74ccd) | Texas, United States |
 | Dec 10 02:34 | P3 | Conagrabrands | [Media Trading Analyst](https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/Chicago-Illinois/Media-Trading-Analyst_Req-041467) | Chicago, Illinois |
 | Dec 10 02:34 | P3 | Marvell | [Business Analyst Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1) | Burlington, VT |
