@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 10:35 | P3 | NC | [Camp Fun and Logistics Internship](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Camp-Fun-and-Logistics-Internship_JR-129610) | Wake County, NC |
+| Dec 10 10:35 | P2 | NC | [DNCR Risk and Resilience Assessment Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676) | Wake County, NC |
+| Dec 10 10:35 | P2 | NC | [Museum Operations Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Museum-Operations-Intern_JR-129783) |  |
 | Dec 10 08:17 | P3 | Jbhunt | [Operations Internship, January 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Richmond-VA---Emerywood-Pkwy/Operations-Internship--January-2027_00655347) | Richmond, VA - Emerywood Pkwy |
 | Dec 10 07:08 | P3 | Oshkoshcorporation | [Global Procurement & Supply Chain Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Global-Procurement---Supply-Chain-Intern_R50270) | Oshkosh, Wisconsin, United States |
 | Dec 10 07:08 | P3 | Acehardware | [Supply Chain Process Intern (Summer 2027)](https://acehardware.wd1.myworkdayjobs.com/external/job/CA---Visalia/Supply-Chain-Process-Intern--Summer-2027-_REQ-35205) | CA - Visalia |
