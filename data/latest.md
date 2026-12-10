@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 06:00 | P2 | Spscommerce | [Associate Product Manager](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) | US AR Rogers Office |
 | Dec 10 04:51 | P3 | Arcis | [Ascend with Arcis Rotational Associate](https://arcis.wd12.myworkdayjobs.com/extna/job/Arcis-Golf---Corporate-Office---Dallas-TX/Ascend-with-Arcis-Rotational-Associate_R17782-1) | Arcis Golf - Corporate Office - Dallas, TX |
 | Dec 10 03:42 | P2 | Saputo | [Intern, Project Management](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Laurent-QC/Intern--Project-Management_JR68940-1) | Saint-Laurent, QC |
 | Dec 10 03:05 | P3 | Shopback | [Creator Partnerships Intern](https://jobs.lever.co/shopback-2/2a3be9ea-2a0a-447c-80be-34321bb74ccd) | Texas, United States |
