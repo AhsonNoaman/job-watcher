@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 07:08 | P3 | Oshkoshcorporation | [Global Procurement & Supply Chain Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Global-Procurement---Supply-Chain-Intern_R50270) | Oshkosh, Wisconsin, United States |
+| Dec 10 07:08 | P3 | Acehardware | [Supply Chain Process Intern (Summer 2027)](https://acehardware.wd1.myworkdayjobs.com/external/job/CA---Visalia/Supply-Chain-Process-Intern--Summer-2027-_REQ-35205) | CA - Visalia |
+| Dec 10 07:08 | P2 | Racetrac | [Category Management Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Category-Management-Intern_R10021051) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 10 06:00 | P2 | Spscommerce | [Associate Product Manager](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) | US AR Rogers Office |
 | Dec 10 04:51 | P3 | Arcis | [Ascend with Arcis Rotational Associate](https://arcis.wd12.myworkdayjobs.com/extna/job/Arcis-Golf---Corporate-Office---Dallas-TX/Ascend-with-Arcis-Rotational-Associate_R17782-1) | Arcis Golf - Corporate Office - Dallas, TX |
 | Dec 10 03:42 | P2 | Saputo | [Intern, Project Management](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Laurent-QC/Intern--Project-Management_JR68940-1) | Saint-Laurent, QC |
