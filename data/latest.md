@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 02:34 | P3 | Conagrabrands | [Media Trading Analyst](https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/Chicago-Illinois/Media-Trading-Analyst_Req-041467) | Chicago, Illinois |
+| Dec 10 02:34 | P3 | Marvell | [Business Analyst Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1) | Burlington, VT |
+| Dec 10 02:34 | P2 | Menasha | [Pricing Data Governance Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1) | Neenah, Wisconsin |
 | Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst (Mid-level) - AML Modeling](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst--Mid-level----AML-Modeling_R0120931) | 6 Locations |
 | Dec 10 01:26 | P3 | USAA | [Bank Credit Risk Analyst I - Retail Banking](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Bank-Credit-Risk-Analyst-I---Retail-Banking_R0122102) | 6 Locations |
 | Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst I – Strategic Finance Analyst](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Strategic-Finance-Analyst_R0122980) | 4 Locations |
