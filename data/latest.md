@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 14:45 | P3 | NC | [Assisted Living Surveyor/Generalist](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Assisted-Living-Surveyor-Generalist_JR-130327) | Wake County, NC |
 | Dec 10 14:04 | P2 | HP | [Strategy Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Strategy-Intern_UNI4673-1) | Spring, Texas, United States of America |
 | Dec 10 10:35 | P3 | NC | [Camp Fun and Logistics Internship](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Camp-Fun-and-Logistics-Internship_JR-129610) | Wake County, NC |
 | Dec 10 10:35 | P2 | NC | [DNCR Risk and Resilience Assessment Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676) | Wake County, NC |
