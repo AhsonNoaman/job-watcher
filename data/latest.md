@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst (Mid-level) - AML Modeling](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst--Mid-level----AML-Modeling_R0120931) | 6 Locations |
+| Dec 10 01:26 | P3 | USAA | [Bank Credit Risk Analyst I - Retail Banking](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Bank-Credit-Risk-Analyst-I---Retail-Banking_R0122102) | 6 Locations |
+| Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst I – Strategic Finance Analyst](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Strategic-Finance-Analyst_R0122980) | 4 Locations |
+| Dec 10 01:24 | P2 | Constellation Brands | [Sales Enablement Product Management Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858) | Rochester, NY / Chicago, IL / San Antonio, TX |
+| Dec 10 01:24 | P2 | Smartsheet | [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue, WA |
 | Dec 10 00:39 | P2 | Opusclip | [Chief of Staff Intern](https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c) | Mountain View |
 | Dec 10 00:14 | P3 | Baird | [Finance Data & Analytics Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) | Milwaukee, WI |
 | Dec 09 22:32 | P3 | Code Metal | [Deployment Strategist - Army](https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2) | Washington DC Office / Remote |
