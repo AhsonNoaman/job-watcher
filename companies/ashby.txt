@@ -735,7 +735,6 @@ credal
 creditgenie
 credo.ai
 creem
-crispgrowth
 critical-energy
 criticalloop
 crogl
@@ -1716,7 +1715,6 @@ lighttable
 lilt-corporate
 lilt-production
 limbic
-limble
 lime
 limelight-steel
 limetax
@@ -2236,7 +2234,6 @@ pano-ai
 panoptyc
 pantograph
 parable
-parabola-io
 paradigm
 paradigmai
 paradox
@@ -2800,7 +2797,6 @@ sfcompute
 sfg20
 sgnlai
 shade-inc
-shapes
 shapr3d
 shepherd
 shield

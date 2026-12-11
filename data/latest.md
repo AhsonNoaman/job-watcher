@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 01:47 | P3 | Judgmentlabs | [Founding GTM Associate](https://jobs.ashbyhq.com/judgmentlabs/07df660d-4aec-41d8-9e3d-d00b0d262d6c) | San Francisco |
+| Dec 11 01:42 | P3 | Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |
+| Dec 11 01:42 | P3 | Lithic | [Business Operations Associate, Privacy.com](https://job-boards.greenhouse.io/lithic/jobs/6288887004) | New York, New York, United States |
 | Dec 11 01:39 | P3 | Wfscorp | [Finance Intern](https://wfscorp.wd5.myworkdayjobs.com/wfscareers/job/HOUSTON-TX-Remote/Finance-Intern_R23231) | HOUSTON, TX (Remote) |
 | Dec 11 01:39 | P3 | Werner | [Supply Chain Management Intern](https://werner.wd501.myworkdayjobs.com/werner/job/Portland-TN/Transportation-Management-Intern_JR23733) | Portland, TN |
 | Dec 11 01:39 | P3 | Werner | [Business Development/Account Management Intern](https://werner.wd501.myworkdayjobs.com/werner/job/Logistics-Tampa/Account-Management-Intern_JR23718) | Logistics Tampa |
