@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 17:56 | P3 | Privia Health | [Sales Strategy & Analytics Analyst](https://jobs.smartrecruiters.com/PriviaHealth/744000166711031) | Remote, USA, United States |
 | Dec 11 17:04 | P3 | Walker Sands | [GTM Strategist](https://walkersands.com/careers?gh_jid=8476886) | Remote |
 | Dec 11 16:59 | P2 | Elevance Health | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Atlanta, GA |
 | Dec 11 16:14 | P3 | Gerresheimer | [Business Analyst Intern - Digital Transformation and AI](https://jobs.smartrecruiters.com/Gerresheimer/744000166691199) | Peachtree City, Georgia, United States |
