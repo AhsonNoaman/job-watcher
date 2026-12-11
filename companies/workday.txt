@@ -858,7 +858,6 @@ bgfoods|wd1|bg_foods_careers
 bgfoods|wd1|equest
 bhs|wd1|careers
 biamp|wd12|biamp
-bigcommerce|wd12|bigcommerce
 bigcommerce|wd12|commerce
 biibhr|wd3|external
 bilh|wd1|external
