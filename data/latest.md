@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 23:16 | P3 | Leadbank | [Strategic Partnership Specialist](https://jobs.ashbyhq.com/leadbank/568a3a23-3c06-4508-a405-565207601f6f) | New York, NY; San Francisco, CA; Sunnyvale, CA (Hy |
 | Dec 11 23:01 | P3 | Indigo Books & Music | [Marketing Specialist - Special Projects (12 Month Contract)](https://jobs.smartrecruiters.com/IndigoBooksMusic/744000166741409) | Toronto, ON, Canada |
 | Dec 11 22:48 | P3 | JazzX AI | [GTM Associate](https://job-boards.greenhouse.io/jazzx-ai/jobs/5509320008) | Remote, US |
 | Dec 11 22:48 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX West](https://www.carvana.com/careers/apply?gh_jid=8477789) | Tolleson, AZ |
@@ -201,4 +202,3 @@
 | Dec 09 18:00 | P2 | Smartsheet | [Product Management Intern - AI Experiences Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Bellevue, WA |
 | Dec 09 17:57 | P2 | KHAITE | [Product Development, Knitwear Intern, Spring 2027](https://job-boards.greenhouse.io/khaite/jobs/5505828008) | New York, NY |
 | Dec 09 17:57 | P2 | SpaceX | [Business Operations Analyst (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8974927002?gh_jid=8974927002) | Austin, TX |
-| Dec 09 17:57 | P2 | Cfsenergy | [Intern - Business Strategy - Summer 2027](https://jobs.lever.co/cfsenergy/493f191c-7e8b-4b07-b8f7-400baa7a793c) | Devens, MA |
