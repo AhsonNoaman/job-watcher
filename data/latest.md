@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 21:41 | P3 | Valsoft Corporation | [Integration Analyst Intern - Finance Systems (Co-op)](https://apply.workable.com/j/658D76B5D5) | Montreal, QC, CA |
 | Dec 11 21:30 | P3 | Integrabeauty | [Growth Marketing Media Strategist (On-Site)](https://jobs.lever.co/integrabeauty/52a908ce-5d06-4917-bb70-5ada8c5efde0) | Dania Beach, Florida |
 | Dec 11 20:25 | P2 | KIN | [Strategy & Operations Associate (Rotational)](https://jobs.ashbyhq.com/kin/06840aac-4926-49c0-a388-22d886d8d236) | Remote |
 | Dec 11 19:41 | P3 | Diamondfoundry | [EHS Generalist](https://jobs.lever.co/diamondfoundry/413a2195-5ada-4b6e-a9a8-d605f727745a) | Bay Area, California |
