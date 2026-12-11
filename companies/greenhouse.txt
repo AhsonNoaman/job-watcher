@@ -72,7 +72,6 @@ abinbev
 abiologics
 able
 ably30
-abnormalsecurity
 abricareinc
 abrightbeginnings
 absherconstruction
@@ -558,7 +557,6 @@ attotude
 atwellgroup
 atwellinternships
 auchevalnashville
-auctane
 audaxgroup
 audaxprivatedebt
 audaxprivateequity
@@ -598,7 +596,6 @@ avantus
 avathon
 avatrgmbh
 avebykormancommunities
-avela
 avepoint
 avetta
 aviary
@@ -1964,7 +1961,6 @@ evydtech
 exabeam
 exactera
 exactsales
-exadelinc
 exame
 examplecorpsandbox
 excel
@@ -2502,7 +2498,6 @@ haigroup
 haizelabs
 halcyon
 hangar13
-hankooktireamericacorp
 hanover
 hanwhadatacenters
 hanwhaenergyusa
@@ -2907,7 +2902,6 @@ jensenhughes
 jetbrains
 jetinsight
 jetsonhome
-jetzero
 jfrestaurants
 jjde
 jjdk
@@ -3375,7 +3369,6 @@ marinomanagementllc
 mark43
 marketaxesscorporation
 marketechinternationalcorporationusa
-markets
 markforged
 markmorrisdancegroup
 marksman
@@ -3383,7 +3376,6 @@ markspainrealestate
 markspainrealestate-corp
 maro
 marqueeig1
-marqvision
 marro
 marscousg
 marshallwace
@@ -3721,7 +3713,6 @@ neo4j
 neocol
 neocybernetica
 neonaerospace
-neosecurityinc
 neptunemedical
 neptunenorth
 nerostechnologies

@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 01:58 | P3 | Barbarian | [Growth and Marketing Coordinator](https://job-boards.greenhouse.io/barbarian/jobs/8457105) | New York |
+| Dec 11 01:56 | P2 | Saputo | [Intern, Sales Operations and Analyst](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Port-Coquitlam-BC/_JR68961) | Port Coquitlam, BC |
 | Dec 11 01:50 | P3 | Zeneducate | [Junior Revenue Operations Associate](https://jobs.lever.co/zeneducate/78856ed1-f479-4d6a-b63b-e6edefb2d8ce) | Vancouver |
 | Dec 11 01:47 | P3 | Judgmentlabs | [Founding GTM Associate](https://jobs.ashbyhq.com/judgmentlabs/07df660d-4aec-41d8-9e3d-d00b0d262d6c) | San Francisco |
 | Dec 11 01:42 | P3 | Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |
