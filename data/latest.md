@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 20:25 | P2 | KIN | [Strategy & Operations Associate (Rotational)](https://jobs.ashbyhq.com/kin/06840aac-4926-49c0-a388-22d886d8d236) | Remote |
 | Dec 11 19:41 | P3 | Diamondfoundry | [EHS Generalist](https://jobs.lever.co/diamondfoundry/413a2195-5ada-4b6e-a9a8-d605f727745a) | Bay Area, California |
 | Dec 11 19:32 | P2 | ATOMS Careers page | [Operations Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980717002) | San Francisco, CA |
 | Dec 11 19:25 | P3 | Go Cloudforce | [Revenue Operations Specialist](https://jobs.lever.co/go-cloudforce/411b868b-a524-4338-9d99-f8593f731e68) | National Harbor, Maryland |
