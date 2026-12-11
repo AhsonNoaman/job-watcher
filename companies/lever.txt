@@ -1273,7 +1273,6 @@ purchasingplatform
 purple-technology
 purplelandmgmt
 pushpress
-pushsecurity
 q-ctrl
 qbio
 qloo

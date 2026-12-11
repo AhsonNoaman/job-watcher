@@ -2,6 +2,50 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 01:39 | P3 | Wfscorp | [Finance Intern](https://wfscorp.wd5.myworkdayjobs.com/wfscareers/job/HOUSTON-TX-Remote/Finance-Intern_R23231) | HOUSTON, TX (Remote) |
+| Dec 11 01:39 | P3 | Werner | [Supply Chain Management Intern](https://werner.wd501.myworkdayjobs.com/werner/job/Portland-TN/Transportation-Management-Intern_JR23733) | Portland, TN |
+| Dec 11 01:39 | P3 | Werner | [Business Development/Account Management Intern](https://werner.wd501.myworkdayjobs.com/werner/job/Logistics-Tampa/Account-Management-Intern_JR23718) | Logistics Tampa |
+| Dec 11 01:39 | P3 | MDLZ | [Corporate Finance Intern](https://mdlz.wd3.myworkdayjobs.com/external/job/East-Hanover-New-Jersey-United-States/Corporate-Finance-Intern_R-175404-1) | East Hanover, New Jersey, United States |
+| Dec 11 01:34 | P3 | Major League Baseball | [Intern, Operations](https://www.mlb.com/careers/jobs/league?gh_jid=8470643) | Vero Beach, Florida |
+| Dec 11 01:39 | P3 | Cranecompany | [Procurement Specialist - Strategy](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Burbank-California/Procurement-Specialist---Strategy_JR102908) | Burbank, California |
+| Dec 11 01:39 | P3 | Cochlear | [Market Development & Growth Specialist](https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/US-Lone-Tree/Market-Development---Growth-Specialist_R-624356) | US Lone Tree |
+| Dec 11 01:39 | P3 | Bgcokanagan | [Restorative Justice Worker (Special Projects)](https://bgcokanagan.bamboohr.com/careers/1166) | Kelowna, British Columbia |
+| Dec 11 01:32 | P3 | Menasha | [Supply Chain Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1) | Neenah, Wisconsin |
+| Dec 11 01:32 | P3 | Menasha | [Finance Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Finance-Intern_R16484) | Neenah, Wisconsin |
+| Dec 11 01:39 | P3 | Nature | [LAR Public Fundraising Strategy and Business Development Specialist](https://nature.wd108.myworkdayjobs.com/externalcareers/job/Remote-Argentina/LAR-Public-Fundraising-Strategy-and-Business-Development-Specialist_JR104551) | 8 Locations |
+| Dec 11 01:39 | P3 | Albanymed | [OBGYN Generalist Attending, Albany](https://albanymed.wd5.myworkdayjobs.com/albany_med/job/391-Myrtle-Avenue-Albany-NY-12208/OBGYN-Generalist-Attending--Albany_71671) | 391 Myrtle Avenue Albany, NY 12208 |
+| Dec 11 01:32 | P3 | Spscommerce | [Revenue Operations Analyst](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Revenue-Operations-Analyst_R-001469) | US AR Rogers Office |
+| Dec 11 01:39 | P3 | Allegion | [Summer Intern - Product Marketing - Mobile Credentials and Partner Solutions](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Golden-CO/Summer-Intern---Product-Marketing---Mobile-Credentials-and-Partner-Solutions_JR37542) | 2 Locations |
+| Dec 11 01:36 | P3 | Royal Bank of Canada | [Technology & Operations Co-op - Technical Systems Analyst](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) | Toronto, ON, Canada |
+| Dec 11 01:36 | P3 | Mackenzie Investments | [Global Macro Research Analyst Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Ontario, Canada |
+| Dec 11 01:39 | P3 | Cornerstonefader | [FADER Intern – Brand Partnerships (Spring 2027)](https://cornerstonefader.bamboohr.com/careers/28) | Brooklyn, New York |
+| Dec 11 01:39 | P3 | CBOE | [Equities Rotational Internship Program](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903) | New York, NY |
+| Dec 11 01:32 | P3 | Menasha | [Logistics Intern 2027](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Logistics-Intern-2027_R16489) | 2 Locations |
+| Dec 11 01:39 | P2 | Whisker | [AI Strategy & Implementation Intern, Office of the CEO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4721693) | Auburn Hills, MI |
+| Dec 11 01:39 | P2 | Twelvenyc | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York |
+| Dec 11 01:39 | P2 | Travelpro Products, Inc. | [Associate Product Manager- Consumer Products](https://recruiting.paylocity.com/recruiting/Jobs/Details/4581068) | BOCA RATON, FL |
+| Dec 11 01:39 | P2 | The Saint Paul Chamber Orchestra Society | [Orchestra Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722451) | St. Paul, MN |
+| Dec 11 01:39 | P2 | MDLZ | [Logistics Operations Intern](https://mdlz.wd3.myworkdayjobs.com/external/job/Logistics-Branch---Fort-Worth-USA/Customer-Service-and-Logistics-Intern-_R-175412) | 2 Locations |
+| Dec 11 01:39 | P2 | Maersk | [APM Terminals NextGen Tech - Technology & Innovation Talent Program](https://maersk.wd3.myworkdayjobs.com/apmt_careers/job/BRIJA01---Ipojuca---Estaleiro-Atlntico-Sul---Complexo-Industrial-Porturio-Gov-Eraldo-Gueiros-Suape---Ipojuca---PE/APM-Terminals-NextGen-Tech---Technology---Innovation-Talent-Program_R205201-1) | 2 Locations |
+| Dec 11 01:39 | P2 | Iheartmedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758) | New York, NY (55th St) |
+| Dec 11 01:39 | P2 | Iheartmedia | [B2B Marketing Operations Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/B2B-Marketing-Operations-Intern_Req39827-3) | New York, NY (55th St) |
+| Dec 11 01:39 | P2 | Athene | [Operations Analyst Intern](https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Operations-Analyst-Intern_R255241) | West Des Moines, Iowa |
+| Dec 11 01:39 | P2 | Aspirion | [Associate Product Manager](https://recruiting.paylocity.com/recruiting/Jobs/Details/4713960) | Columbus, GA |
+| Dec 11 01:39 | P2 | Alliancedata | [Intern - Enterprise Risk Management](https://alliancedata.wd5.myworkdayjobs.com/breadfinancial_us/job/Columbus-OH/Intern---Enterprise-Risk-Management_R1013426) | Columbus, OH |
+| Dec 11 01:39 | P2 | Acomb Ostendorf and Associates LLC | [Project Management Intern-MO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722760) | Branson, MO |
+| Dec 11 01:39 | P2 | Edgeworth Economics LLC | [Economic Consultant Intern (hybrid - paid)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4724636) | Washington, DC |
+| Dec 11 01:39 | P2 | Clunegc | [Risk Management Intern](https://clunegc.wd12.myworkdayjobs.com/clunegc/job/Chicago-IL/Risk-Management-Intern_JR101630) | Chicago, IL |
+| Dec 11 01:32 | P2 | Menasha | [Operation Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Operation-Intern_R16655) | Alsip, Illinois |
+| Dec 11 01:39 | P2 | WGL | [AltaGas - 2027 Intern, Chief of Staff Office](https://wgl.wd5.myworkdayjobs.com/altagas/job/Calgary-AB/AltaGas---2027-Intern--Chief-of-Staff-Office_R7497) | Calgary, AB |
+| Dec 11 01:39 | P2 | Globalhr | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY B |
+| Dec 11 01:39 | P2 | Brkthru | [AI & Technology Strategy Intern - Spring 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4472930) | Not specified |
+| Dec 11 01:37 | P2 | Royal Electric | [Project Management Internship - Summer 2027](https://apply.workable.com/j/4820CC995B) | Denver, CO, US |
+| Dec 11 01:36 | P2 | UMB | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City, MO |
+| Dec 11 01:36 | P2 | Royal Bank of Canada | [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) | Toronto, ON, Canada / Halifax Regional Municipalit |
+| Dec 11 01:36 | P2 | Zebra Technologies | [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Holtsville, NY |
+| Dec 11 01:39 | P1 | Sunlife | [Student, Office of the President (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685) | Toronto, Ontario |
+| Dec 11 01:32 | P1 | Lucid Motors | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA |
+| Dec 11 01:36 | P1 | Galaxy | [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) | NYC |
 | Dec 10 15:14 | P2 | Charles IT | [Office Operations Intern](https://apply.workable.com/j/4FDD4BA6DD) | Middletown, CT, US |
 | Dec 10 14:45 | P3 | NC | [Assisted Living Surveyor/Generalist](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Assisted-Living-Surveyor-Generalist_JR-130327) | Wake County, NC |
 | Dec 10 14:04 | P2 | HP | [Strategy Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Strategy-Intern_UNI4673-1) | Spring, Texas, United States of America |
