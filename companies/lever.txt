@@ -25,7 +25,6 @@ additionwealth
 adhoclabs
 adidevelopments
 adora
-adtech
 advancedagrilytics
 adventus
 adverum
@@ -1080,8 +1079,6 @@ nolapublicschools
 nomihealth
 nominal
 noodle
-nordsec
-normalyze
 novaspace
 novir
 novosfiber
@@ -1300,7 +1297,6 @@ rangeenergy
 ranger
 rapidai
 rapidmicrobio
-raptv
 raya
 rbanw
 reachpower
@@ -1376,7 +1372,6 @@ safe
 safetyculture-2
 safran-ai
 saga-xyz
-sage-growth
 sait
 salesmsg
 salvohealth
@@ -1491,7 +1486,6 @@ sprymethods
 sprypointservices
 spyke-games
 sqaservices
-sta
 stackedsp
 stackhawk
 standtogether
@@ -1519,7 +1513,6 @@ superside
 superstate
 supportkind
 sure
-surfshark
 surglogs
 swapcard
 swiftconnect

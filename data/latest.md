@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 01:50 | P3 | Zeneducate | [Junior Revenue Operations Associate](https://jobs.lever.co/zeneducate/78856ed1-f479-4d6a-b63b-e6edefb2d8ce) | Vancouver |
 | Dec 11 01:47 | P3 | Judgmentlabs | [Founding GTM Associate](https://jobs.ashbyhq.com/judgmentlabs/07df660d-4aec-41d8-9e3d-d00b0d262d6c) | San Francisco |
 | Dec 11 01:42 | P3 | Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |
 | Dec 11 01:42 | P3 | Lithic | [Business Operations Associate, Privacy.com](https://job-boards.greenhouse.io/lithic/jobs/6288887004) | New York, New York, United States |
