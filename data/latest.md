@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 19:32 | P2 | ATOMS Careers page | [Operations Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980717002) | San Francisco, CA |
 | Dec 11 19:25 | P3 | Go Cloudforce | [Revenue Operations Specialist](https://jobs.lever.co/go-cloudforce/411b868b-a524-4338-9d99-f8593f731e68) | National Harbor, Maryland |
 | Dec 11 19:19 | P3 | talentpluto | [Founder's Associate](https://apply.workable.com/j/EBA18F7B54) | New York, NY, US |
 | Dec 11 19:16 | P2 | Atoms | [Operations Intern](https://job-boards.greenhouse.io/atoms/jobs/8980716002) | San Francisco, CA |
