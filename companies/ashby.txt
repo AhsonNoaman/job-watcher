@@ -1253,7 +1253,6 @@ govsignals
 govwell
 gptzero
 grabagun
-gradient
 gradient-labs
 gradientrobotics
 grai
