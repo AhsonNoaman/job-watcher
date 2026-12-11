@@ -1516,7 +1516,6 @@ iverify
 ivo-inc
 iwoca.co.uk
 iyo
-jack-jill-external-ats
 jameda
 jampack-ai
 jamssoftware

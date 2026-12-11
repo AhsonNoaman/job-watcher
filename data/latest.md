@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 02:49 | P3 | hermeneutic research | [Crypto Trading Operations Associate](https://apply.workable.com/j/023E57D07F) | US |
+| Dec 11 02:49 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/DFA9BBC554) | Scottsdale, AZ, US |
+| Dec 11 02:48 | P2 | Goodie Ai | [Growth Marketing Intern](https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a) | New York City |
 | Dec 11 02:11 | P3 | bet365 | [Product Analyst](https://jobs.smartrecruiters.com/Bet3651/744000166478426) | Denver, Colorado, United States |
 | Dec 11 02:11 | P3 | Vocca | [Founding AI Deployment Strategist - US Market - $100-150k OTE + Equity](https://jobs.ashbyhq.com/vocca/ec7643d2-4a94-4371-b72c-4597f0be44c4) | New York |
 | Dec 11 02:06 | P3 | Privacy | [Business Operations Associate](https://job-boards.greenhouse.io/privacy/jobs/6288884004) | New York |
