@@ -2192,7 +2192,6 @@ orita
 orum
 oscilar
 osmo
-ostium
 ostrom
 oumi
 ourritual
@@ -3391,7 +3390,6 @@ voladynamics
 voldex
 voleon
 volition-capital
-volka
 volley-automation
 volta
 voltai.careers
