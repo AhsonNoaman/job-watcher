@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 16:02 | P3 | Distro | [Revenue Operations Specialist (FMMT)](https://jobs.lever.co/distro/1e6857c2-f726-43c3-b8df-d709ea2bc6a0) | Duluth, Georgia |
 | Dec 11 15:57 | P2 | Cohere | [Revenue Operations Analyst, Reporting & Insights](https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29) | Toronto / Canada / United States |
 | Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Med Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166674149) | Chicago, IL, United States |
 | Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Psychology Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166676280) | Chicago, IL, United States |
