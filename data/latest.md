@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 04:02 | P3 | Directsupply | [Business Development Sales Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Business-Development-Sales-Intern_REQ-2026-2658-1) | Milwaukee, WI |
 | Dec 11 02:49 | P3 | hermeneutic research | [Crypto Trading Operations Associate](https://apply.workable.com/j/023E57D07F) | US |
 | Dec 11 02:49 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/DFA9BBC554) | Scottsdale, AZ, US |
 | Dec 11 02:48 | P2 | Goodie Ai | [Growth Marketing Intern](https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a) | New York City |
