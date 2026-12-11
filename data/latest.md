@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 19:19 | P3 | talentpluto | [Founder's Associate](https://apply.workable.com/j/EBA18F7B54) | New York, NY, US |
+| Dec 11 19:16 | P2 | Atoms | [Operations Intern](https://job-boards.greenhouse.io/atoms/jobs/8980716002) | San Francisco, CA |
 | Dec 11 19:06 | P3 | QAD, Inc. | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/QADInc/744000166713810) | Atlanta, , United States |
 | Dec 11 17:56 | P3 | Privia Health | [Sales Strategy & Analytics Analyst](https://jobs.smartrecruiters.com/PriviaHealth/744000166711031) | Remote, USA, United States |
 | Dec 11 17:04 | P3 | Walker Sands | [GTM Strategist](https://walkersands.com/careers?gh_jid=8476886) | Remote |
