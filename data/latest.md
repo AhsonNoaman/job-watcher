@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 15:57 | P2 | Cohere | [Revenue Operations Analyst, Reporting & Insights](https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29) | Toronto / Canada / United States |
 | Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Med Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166674149) | Chicago, IL, United States |
 | Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Psychology Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166676280) | Chicago, IL, United States |
 | Dec 11 12:13 | P3 | Allianz | [Business Analyst Intern](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) | Richmond, VA |
