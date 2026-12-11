@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 02:11 | P3 | bet365 | [Product Analyst](https://jobs.smartrecruiters.com/Bet3651/744000166478426) | Denver, Colorado, United States |
+| Dec 11 02:11 | P3 | Vocca | [Founding AI Deployment Strategist - US Market - $100-150k OTE + Equity](https://jobs.ashbyhq.com/vocca/ec7643d2-4a94-4371-b72c-4597f0be44c4) | New York |
+| Dec 11 02:06 | P3 | Privacy | [Business Operations Associate](https://job-boards.greenhouse.io/privacy/jobs/6288884004) | New York |
 | Dec 11 01:58 | P3 | Barbarian | [Growth and Marketing Coordinator](https://job-boards.greenhouse.io/barbarian/jobs/8457105) | New York |
 | Dec 11 01:56 | P2 | Saputo | [Intern, Sales Operations and Analyst](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Port-Coquitlam-BC/_JR68961) | Port Coquitlam, BC |
 | Dec 11 01:50 | P3 | Zeneducate | [Junior Revenue Operations Associate](https://jobs.lever.co/zeneducate/78856ed1-f479-4d6a-b63b-e6edefb2d8ce) | Vancouver |

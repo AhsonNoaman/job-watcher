@@ -584,7 +584,6 @@ checkout.com
 chestnut
 chief
 chilipiper
-choco
 Chromatic
 cinder
 circuithub
@@ -1688,7 +1687,6 @@ lemon-io
 lemon-markets
 lemonade
 lemrock
-lendable
 Lens
 leona
 leovegasgroup
