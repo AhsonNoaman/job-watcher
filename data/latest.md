@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 11 16:59 | P2 | Elevance Health | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Atlanta, GA |
 | Dec 11 16:14 | P3 | Gerresheimer | [Business Analyst Intern - Digital Transformation and AI](https://jobs.smartrecruiters.com/Gerresheimer/744000166691199) | Peachtree City, Georgia, United States |
 | Dec 11 16:02 | P3 | Distro | [Revenue Operations Specialist (FMMT)](https://jobs.lever.co/distro/1e6857c2-f726-43c3-b8df-d709ea2bc6a0) | Duluth, Georgia |
 | Dec 11 15:57 | P2 | Cohere | [Revenue Operations Analyst, Reporting & Insights](https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29) | Toronto / Canada / United States |
