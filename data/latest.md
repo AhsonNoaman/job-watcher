@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 08:10 | P2 | Tiffany & Co. | [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | NYC |
 | Dec 12 07:01 | P2 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) | Sunnyvale, CA |
 | Dec 12 04:08 | P3 | United Talent Agency | [Analyst, Talent Strategy](https://jobs.ashbyhq.com/united-talent-agency/611b6163-022d-4f08-a540-3e32922a4c0c) | Los Angeles Office |
 | Dec 12 01:08 | P3 | Royal Bank of Canada | [Data Analyst Intern - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Toronto, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P2 | Vitalchemicalsusa | [Construction Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio |
 | Dec 09 18:02 | P2 | Thgrp | [Field Operations Intern](https://thgrp.wd12.myworkdayjobs.com/heritageconstructionmaterials/job/Columbus-IN/Field-Operations-Intern_R-1908) | Columbus, IN |
 | Dec 09 18:02 | P2 | Openlane | [Operations Intern](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/US---IN---Carmel-OPENLANE/Operations-Intern_R-255420) | US - IN - Carmel (OPENLANE) |
-| Dec 09 18:02 | P2 | Jacksonhealthcare | [Sales Operations Intern](https://jacksonhealthcare.wd1.myworkdayjobs.com/careers-jacksonhealthcare/job/Alpharetta-Georgia/Sales-Operations-Intern_JR109509-1) | Alpharetta-Georgia |
