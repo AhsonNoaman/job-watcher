@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 09:19 | P3 | Tiffany & Co. | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | NYC |
 | Dec 12 09:06 | P3 | Prosper Ai | [GTM Strategy & Operations Associate](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d) | New York City / Barcelona / Madrid |
 | Dec 12 08:10 | P2 | Tiffany & Co. | [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | NYC |
 | Dec 12 07:01 | P2 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) | Sunnyvale, CA |
@@ -201,4 +202,3 @@
 | Dec 09 18:00 | P3 | Madison International Realty | [Business Analytics Intern](https://madisonint.bamboohr.com/careers/21/) | NYC |
 | Dec 09 18:02 | P3 | Factset | [Apprentice Research Analyst](https://factset.wd108.myworkdayjobs.com/factsetcareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Apprentice-Research-Analyst_R33983) | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9, |
 | Dec 09 18:02 | P2 | Vitalchemicalsusa | [Construction Project Management Intern](https://vitalchemicalsusa.bamboohr.com/careers/219) | Bowling Green, Ohio |
-| Dec 09 18:02 | P2 | Thgrp | [Field Operations Intern](https://thgrp.wd12.myworkdayjobs.com/heritageconstructionmaterials/job/Columbus-IN/Field-Operations-Intern_R-1908) | Columbus, IN |
