@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 20:58 | P3 | Pimacounty | [Court Case Management Generalist - Ajo Justice Court](https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/Tucson-AZ/Court-Case-Management-Generalist---Ajo-Justice-Court_JR105010) | Tucson, AZ |
 | Dec 12 17:24 | P3 | Alphabe Insight Inc | [Marketing Strategy Coordinator](https://jobs.smartrecruiters.com/alphabeinsightinc/744000166790849) | San Antonio, TX, United States |
 | Dec 12 15:10 | P3 | TVC | [Gastroenterologist - Generalist](https://tvc.wd1.myworkdayjobs.com/tvc_medical_affairs/job/Vancouver-WA/Gastroenterologist---Generalist_REQ0014586-1) | Vancouver, WA |
 | Dec 12 09:19 | P3 | Tiffany & Co. | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | NYC |
@@ -201,4 +202,3 @@
 | Dec 09 17:57 | P3 | American Institutes for Research | [Growth Strategy Specialist](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505916008) | US-Remote |
 | Dec 09 18:02 | P3 | Affiniuscapital | [June 2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/june-2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
 | Dec 09 18:00 | P3 | Shamrock Foods Company | [Business Analytics Intern - Commercial Sales](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) | Phoenix, AZ |
-| Dec 09 18:00 | P3 | Madison International Realty | [Business Analytics Intern](https://madisonint.bamboohr.com/careers/21/) | NYC |
