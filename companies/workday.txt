@@ -1528,7 +1528,6 @@ corteva|wd5|corteva
 corteva|wd5|ctp
 costar|wd1|costarcareers
 costar|wd1|costarcareerseurope
-costjohnsfl|wd12|sjcboardofcountycommisionners
 costjohnsfl|wd12|sjcboardofcountycommissioners
 cotality|wd115|global
 cotality|wd5|acq
