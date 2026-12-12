@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 00:16 | P3 | Intellistack | [AI GTM Operations Specialist](https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae) | Remote/United States |
 | Dec 12 00:03 | P3 | AES | [Associate, Growth Strategy (Tech)](https://aes.wd1.myworkdayjobs.com/aes_us/job/US-Arlington-VA/Associate--Growth-Strategy--Tech-_R1065780) | US, Arlington, VA |
 | Dec 12 00:01 | P2 | Barry-Wehmiller | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |
 | Dec 12 00:01 | P1 | TikTok | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | San Jose, CA |
@@ -201,4 +202,3 @@
 | Dec 09 18:00 | P2 | Sallie Mae | [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) | Newark, DE |
 | Dec 09 18:00 | P2 | FieldPulse | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |
 | Dec 09 18:00 | P2 | T-Mobile | [Product Owner Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) | Bellevue, WA / Overland Park, KS |
-| Dec 09 18:00 | P2 | Viking Forest Products | [Business Analytics Intern - Trading Operations](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |
