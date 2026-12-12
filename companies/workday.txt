@@ -5505,7 +5505,6 @@ sonyglobal|wd1|sonyglobalcareers
 sonyglobal|wd1|sonyjapancareers
 son|wd108|nebraskastatecareers
 son|wd1|nebraskastatecareers
-sorren|wd12|externalus
 soterahealth|wd501|external
 soti|wd3|careers
 soti|wd3|soti-next-gen
