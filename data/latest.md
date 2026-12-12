@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 01:08 | P3 | Royal Bank of Canada | [Data Analyst Intern - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Toronto, ON, Canada |
+| Dec 12 01:08 | P2 | Royal Bank of Canada | [Product Manager Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Toronto, ON, Canada |
+| Dec 12 01:08 | P2 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Mississauga, ON, Canada |
 | Dec 12 00:34 | P1 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |
 | Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754892) | Edinburg, TX, United States |
 | Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754717) | Weslaco, TX, United States |
@@ -199,6 +202,3 @@
 | Dec 09 18:02 | P2 | Jacksonhealthcare | [Sales Operations Intern](https://jacksonhealthcare.wd1.myworkdayjobs.com/careers-jacksonhealthcare/job/Alpharetta-Georgia/Sales-Operations-Intern_JR109509-1) | Alpharetta-Georgia |
 | Dec 09 18:02 | P2 | Copart | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116) | Dallas, TX - Headquarters |
 | Dec 09 18:02 | P2 | Claytonhomes | [Risk Management Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Risk-Management-Internship_JR136501) | Maryville, TN |
-| Dec 09 18:02 | P2 | USC | [Project Manager, IT - Engemann Admin Student Health - Full Time 8 Hour Days (Exempt) (Non-Union)](https://usc.wd5.myworkdayjobs.com/externalkeckusccareers/job/Los-Angeles-CA---University-Park-Campus/Project-Manager--IT---Engemann-Admin-Student-Health---Full-Time-8-Hour-Days--Exempt---Non-Union-_REQ20183491-2) | Los Angeles, CA - University Park Campus |
-| Dec 09 18:00 | P2 | RAVE Aerospace LLC | [Intern - Hardware Technical Project Management](https://apply.workable.com/j/94E5006A83) | Brea, CA, US |
-| Dec 09 18:00 | P2 | Booz Allen | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA |
