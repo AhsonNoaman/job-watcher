@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 00:34 | P1 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |
 | Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754892) | Edinburg, TX, United States |
 | Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754717) | Weslaco, TX, United States |
 | Dec 12 00:31 | P3 | The Wonderful Company | [NEW GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755079) | College Station, TX, United States |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P2 | USC | [Project Manager, IT - Engemann Admin Student Health - Full Time 8 Hour Days (Exempt) (Non-Union)](https://usc.wd5.myworkdayjobs.com/externalkeckusccareers/job/Los-Angeles-CA---University-Park-Campus/Project-Manager--IT---Engemann-Admin-Student-Health---Full-Time-8-Hour-Days--Exempt---Non-Union-_REQ20183491-2) | Los Angeles, CA - University Park Campus |
 | Dec 09 18:00 | P2 | RAVE Aerospace LLC | [Intern - Hardware Technical Project Management](https://apply.workable.com/j/94E5006A83) | Brea, CA, US |
 | Dec 09 18:00 | P2 | Booz Allen | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA |
-| Dec 09 18:02 | P2 | Clarios | [Operations Intern - St Joseph, MO DAP (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Missouri-Saint-Joseph/Operations-Intern---St-Joseph--MO-DAP--Summer-2027-_WD51527) | United States, Missouri, Saint Joseph |

@@ -2264,7 +2264,6 @@ pawp
 pax-historia
 paxos
 PaxosLabs
-payabli
 payflip
 payrails
 Payscale
@@ -2766,7 +2765,6 @@ sensmore
 sensor-tower
 sensorfact
 sent
-sentient
 sentilink
 sentra
 Sentradel
