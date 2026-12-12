@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 04:08 | P3 | United Talent Agency | [Analyst, Talent Strategy](https://jobs.ashbyhq.com/united-talent-agency/611b6163-022d-4f08-a540-3e32922a4c0c) | Los Angeles Office |
 | Dec 12 01:08 | P3 | Royal Bank of Canada | [Data Analyst Intern - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Toronto, ON, Canada |
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Product Manager Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Toronto, ON, Canada |
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Mississauga, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P2 | Openlane | [Operations Intern](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/US---IN---Carmel-OPENLANE/Operations-Intern_R-255420) | US - IN - Carmel (OPENLANE) |
 | Dec 09 18:02 | P2 | Jacksonhealthcare | [Sales Operations Intern](https://jacksonhealthcare.wd1.myworkdayjobs.com/careers-jacksonhealthcare/job/Alpharetta-Georgia/Sales-Operations-Intern_JR109509-1) | Alpharetta-Georgia |
 | Dec 09 18:02 | P2 | Copart | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113116) | Dallas, TX - Headquarters |
-| Dec 09 18:02 | P2 | Claytonhomes | [Risk Management Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Risk-Management-Internship_JR136501) | Maryville, TN |
