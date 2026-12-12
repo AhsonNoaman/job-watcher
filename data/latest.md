@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754892) | Edinburg, TX, United States |
+| Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754717) | Weslaco, TX, United States |
+| Dec 12 00:31 | P3 | The Wonderful Company | [NEW GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755079) | College Station, TX, United States |
 | Dec 12 00:16 | P3 | Intellistack | [AI GTM Operations Specialist](https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae) | Remote/United States |
 | Dec 12 00:03 | P3 | AES | [Associate, Growth Strategy (Tech)](https://aes.wd1.myworkdayjobs.com/aes_us/job/US-Arlington-VA/Associate--Growth-Strategy--Tech-_R1065780) | US, Arlington, VA |
 | Dec 12 00:01 | P2 | Barry-Wehmiller | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |
@@ -199,6 +202,3 @@
 | Dec 09 18:00 | P2 | RAVE Aerospace LLC | [Intern - Hardware Technical Project Management](https://apply.workable.com/j/94E5006A83) | Brea, CA, US |
 | Dec 09 18:00 | P2 | Booz Allen | [Corporate Growth AI & Data Intelligence Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | McLean, VA |
 | Dec 09 18:02 | P2 | Clarios | [Operations Intern - St Joseph, MO DAP (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Missouri-Saint-Joseph/Operations-Intern---St-Joseph--MO-DAP--Summer-2027-_WD51527) | United States, Missouri, Saint Joseph |
-| Dec 09 18:00 | P2 | Sallie Mae | [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) | Newark, DE |
-| Dec 09 18:00 | P2 | FieldPulse | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |
-| Dec 09 18:00 | P2 | T-Mobile | [Product Owner Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) | Bellevue, WA / Overland Park, KS |
