@@ -229,3 +229,22 @@ def test_edits_and_given_up_rows(tmp_path):
                                     "the engine gave up after 3 tries: apply by hand\n")
     todo = bot.answer("todo", None, {}, board, now=NOW)[0]
     assert "Zeta" in todo and "gave up" in todo
+
+
+def test_a_confirm_that_applied_but_lost_its_reply_still_answers_once(tmp_path):
+    """Telegram applied the confirm but the response was lost: the command is answered exactly once."""
+    now = time.time()
+    tg = FakeTG([msg(1, "/p1", now=now)])
+    real = tg.call
+    lost = [1]
+    def call(method, http_timeout=40, **p):
+        res = real(method, http_timeout, **p)
+        if method == "getUpdates" and p.get("offset") == 2 and lost:
+            lost.pop()
+            return {"ok": False, "description": "ReadTimeout", "network": True}   # applied on the server, reply lost
+        return res
+    tg.call = call
+    stats = _run(tg, tmp_path, 3.0)
+    assert stats["answered"] == 1 and len(tg.sent) == 1 and tg.updates == []
+    tg2 = FakeTG(tg.updates)
+    assert _run(tg2, tmp_path, 1.5)["answered"] == 0

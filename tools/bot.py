@@ -415,6 +415,7 @@ def reply(tg: Telegram, board: Board, text: str, hits_path: Path = HITS) -> int:
 def listen(tg: Telegram, stop_file: str | None, max_seconds: int, hits_path: Path = HITS) -> Counter:
     tg.call("setMyCommands", commands=[{"command": c, "description": d} for c, d in MENU])
     board, lis = Board(tg), Listener(tg.chat)
+    pending: list[str] = []   # answers held back by a failed confirm: sent after the next poll that carries the offset
     end = time.time() + max_seconds
     while time.time() < end and not (stop_file and os.path.exists(stop_file)):
         if board.engine_waiting():           # the engine is reading the queue for a code: leave it alone
@@ -429,6 +430,14 @@ def listen(tg: Telegram, stop_file: str | None, max_seconds: int, hits_path: Pat
             lis.stats["conflict" if res.get("error_code") == 409 else "error"] += 1
             time.sleep(2 if res.get("error_code") == 409 else 5)
             continue
+        if pending:   # this poll carried lis.offset, so the messages behind those answers are confirmed now
+            for text in pending:
+                try:
+                    reply(tg, board, text, hits_path)
+                    lis.stats["answered"] += 1
+                except Exception:  # noqa: BLE001
+                    lis.stats["error"] += 1
+            pending = []
         ups = res.get("result") or []
         if not ups:
             continue
@@ -440,8 +449,11 @@ def listen(tg: Telegram, stop_file: str | None, max_seconds: int, hits_path: Pat
         todo = lis.process(ups, time.time())
         if lis.offset != before:             # confirm first: a run that stops mid-answer never repeats it
             c = tg.call("getUpdates", http_timeout=20, offset=lis.offset, timeout=0)
-            if not c.get("ok"):              # not confirmed: read the batch again, answer it only once confirmed
-                lis.offset = before
+            if not c.get("ok"):
+                # Maybe confirmed, maybe not (a lost response looks the same as a refusal): keep the new offset and
+                # answer once the next poll, which carries it, succeeds. If the run stops first, nothing is sent:
+                # a lost answer can be asked again, a repeated one cannot be taken back.
+                pending.extend(todo)
                 lis.stats["conflict" if c.get("error_code") == 409 else "error"] += 1
                 time.sleep(2)
                 continue
