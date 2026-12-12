@@ -36,6 +36,16 @@ under two weeks old) go to the resume repo in two ways: a `repository_dispatch` 
 Notification levels: P1 loud (a tier-1 company, or a core role posted in the last 6 hours at a
 known company), P2 normal, P3 quiet digest.
 
+## Asking the bot
+
+`tools/bot.py` answers `/p1`, `/p2`, `/recent`, `/applied`, `/todo`, `/stats` and `/help` in Telegram. Each
+run starts it in the background (step "Bot") and stops it before the next run begins, so it listens nearly all
+the time. Statuses come from the `applications.csv` the resume engine pins in the chat. It answers only
+`TELEGRAM_CHAT_ID`, confirms each message before answering it (so no run answers twice), pauses while the board
+says the resume engine is waiting for a verification code (the engine reads the same queue), and logs only how
+long it ran and its error count, because this repository's logs are public. Try an answer locally with
+`python tools/bot.py ask "/p1"`.
+
 ## Tuning
 
 - `filters.yaml`: what counts as a match, the exclusions, how loud each kind is.

@@ -404,7 +404,9 @@ class Watcher:
             j["extra"] = {k: v for k, v in (j.get("extra") or {}).items() if k != "description"}
             lines.append(json.dumps({"job": j, "decision": h["decision"], "found": h["found"]}, separators=(",", ":")))
         lines = lines[-HITS_KEEP:]
-        log.write_text("\n".join(lines) + "\n")
+        tmp = log.with_suffix(".tmp")   # whole or not at all: the Telegram bot reads this file while a run writes it
+        tmp.write_text("\n".join(lines) + "\n")
+        tmp.replace(log)
         rows = ["# Latest matches", "", "| Found (UTC) | P | Company | Role | Location |", "|---|---|---|---|---|"]
         for raw in reversed(lines[-200:]):
             h = json.loads(raw)

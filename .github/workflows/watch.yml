@@ -37,6 +37,16 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
+      - name: Bot (answers your Telegram messages, /p1 /p2 /applied /todo, in the background while this run works)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then echo "no Telegram bot: not listening"; exit 0; fi
+          # its log stays in the runner's temp folder (this repository's logs are public); the last step prints a count line
+          nohup python tools/bot.py listen --stop-file "$RUNNER_TEMP/bot.stop" --max-seconds 800 > "$RUNNER_TEMP/bot.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/bot.pid"
+          echo "listening"
       - name: Watch
         env:
           MODES: ${{ inputs.modes || 'auto' }}
@@ -74,3 +84,12 @@ jobs:
           wait=$(( 600 - elapsed - 20 )); [ "$wait" -gt 0 ] && sleep "$wait"
           gh workflow run watch.yml --repo "$GITHUB_REPOSITORY" --ref "${GITHUB_REF_NAME:-main}" -f modes=auto -f chain=true \
             && echo "next run requested" || echo "::warning::could not request the next run; the schedule or a manual run restarts the loop"
+      - name: Stop the bot (the next run starts it again; the concurrency group keeps two from ever overlapping)
+        if: always()
+        run: |
+          [ -f "$RUNNER_TEMP/bot.pid" ] || exit 0
+          touch "$RUNNER_TEMP/bot.stop"
+          pid=$(cat "$RUNNER_TEMP/bot.pid")
+          for i in $(seq 1 45); do kill -0 "$pid" 2>/dev/null || break; sleep 1; done
+          kill "$pid" 2>/dev/null || true
+          grep '^bot: ' "$RUNNER_TEMP/bot.log" | tail -n 1 | grep . || echo "bot: no summary"

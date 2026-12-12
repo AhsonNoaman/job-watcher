@@ -24,4 +24,5 @@ jobs:
           cache: pip
       - run: pip install -q -r requirements.txt
       - run: python tests/test_watch.py
-      - run: python -m py_compile watch.py sources.py matcher.py notify.py tools/lists.py
+      - run: pip install -q pytest && python -m pytest -q tests/test_bot.py
+      - run: python -m py_compile watch.py sources.py matcher.py notify.py tools/lists.py tools/bot.py
