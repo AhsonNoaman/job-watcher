@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 12 00:03 | P3 | AES | [Associate, Growth Strategy (Tech)](https://aes.wd1.myworkdayjobs.com/aes_us/job/US-Arlington-VA/Associate--Growth-Strategy--Tech-_R1065780) | US, Arlington, VA |
+| Dec 12 00:01 | P2 | Barry-Wehmiller | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |
+| Dec 12 00:01 | P1 | TikTok | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | San Jose, CA |
 | Dec 11 23:47 | P3 | Simpleclosure | [Business Operations Coordinator](https://jobs.ashbyhq.com/simpleclosure/28e6395b-7be4-4d9a-92b7-73368a903d92) | Hybrid in Los Angeles / Hybrid in New York City |
 | Dec 11 23:16 | P3 | Leadbank | [Strategic Partnership Specialist](https://jobs.ashbyhq.com/leadbank/568a3a23-3c06-4508-a405-565207601f6f) | New York, NY; San Francisco, CA; Sunnyvale, CA (Hy |
 | Dec 11 23:01 | P3 | Indigo Books & Music | [Marketing Specialist - Special Projects (12 Month Contract)](https://jobs.smartrecruiters.com/IndigoBooksMusic/744000166741409) | Toronto, ON, Canada |
@@ -199,6 +202,3 @@
 | Dec 09 18:00 | P2 | FieldPulse | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX |
 | Dec 09 18:00 | P2 | T-Mobile | [Product Owner Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) | Bellevue, WA / Overland Park, KS |
 | Dec 09 18:00 | P2 | Viking Forest Products | [Business Analytics Intern - Trading Operations](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | Eden Prairie, MN |
-| Dec 09 18:00 | P2 | RAVE Aerospace | [Product Management Intern](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Brea, CA |
-| Dec 09 18:00 | P2 | Smartsheet | [Product Management Intern - AI Experiences Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Bellevue, WA |
-| Dec 09 17:57 | P2 | KHAITE | [Product Development, Knitwear Intern, Spring 2027](https://job-boards.greenhouse.io/khaite/jobs/5505828008) | New York, NY |
