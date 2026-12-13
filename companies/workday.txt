@@ -2843,7 +2843,6 @@ groundworks|wd1|ibacareers
 groundworks|wd1|ifscareers
 groundworks|wd1|tarheel
 group1001wd|wd5|careers
-groupefdj|wd103|fdj
 groupon|wd5|jobs
 grpr|wd3|palace_jobs
 grpr|wd3|parques_reunidos
