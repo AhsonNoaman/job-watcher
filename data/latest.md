@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
 | Dec 13 16:49 | P3 | EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) | New York City |
 | Dec 13 06:06 | P3 | Solcoa | [Special Projects](https://jobs.ashbyhq.com/solcoa/0c16ed9f-ea82-454b-9d5f-eecaf0b4b0d3) | Alameda, California |
 | Dec 13 01:35 | P3 | Originbank | [Financial Crimes Risk Analyst](https://originbank.wd1.myworkdayjobs.com/careers/job/West-Monroe-LA/Financial-Crimes-Risk-Analyst_R-2511) | 6 Locations |
@@ -201,4 +202,3 @@
 | Dec 09 18:00 | P3 | FHLBank Chicago | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL |
 | Dec 09 18:00 | P3 | Weekday AI | [Generalist](https://apply.workable.com/weekday-1/j/47790038EA/apply) | Remote in USA |
 | Dec 09 17:57 | P3 | Arcteryx.Com | [People & Culture Generalist - Supply Chain](https://jobs.lever.co/arcteryx.com/6225e137-c171-497f-9d37-968b69a8ce40) | New Westminster, British Columbia / North Vancouve |
-| Dec 09 18:00 | P3 | A2Z Sync | [Revenue Operations Analyst](https://apply.workable.com/j/10D038AB6D) | US |
