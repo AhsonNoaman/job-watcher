@@ -1033,7 +1033,6 @@ brownadvisory|wd1|brown-interns
 brownhealth|wd12|external_careers
 brown|wd5|job
 brown|wd5|staff-careers-brown
-brown|wd5|staff-careersbrown
 browserstack|wd3|external
 brucepower|wd3|brucepower
 brucepower|wd3|brucepowerindigenousemploymentprogramwebsite
