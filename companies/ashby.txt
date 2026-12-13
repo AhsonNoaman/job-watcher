@@ -1309,7 +1309,6 @@ halter
 hamilton-ai
 hammerhead-ai
 hammes
-hamster
 hamstergarage
 handshake
 handspring

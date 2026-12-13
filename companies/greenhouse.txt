@@ -1255,8 +1255,6 @@ closure-tech
 cloud9
 cloudbeds
 cloudbedsthirdpartyboard
-cloudchamberen
-cloudchamberfr
 cloudflare
 cloudsek
 cloudten
@@ -1698,7 +1696,6 @@ drdansanimalhospital
 dreamliveprospermgmt
 dreemhealth
 dremio
-drivewealth
 drivewhip
 drizquierdocharterschools
 drobockyorthodontics
