@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
+| Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
 | Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
 | Dec 13 16:49 | P3 | EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) | New York City |
 | Dec 13 06:06 | P3 | Solcoa | [Special Projects](https://jobs.ashbyhq.com/solcoa/0c16ed9f-ea82-454b-9d5f-eecaf0b4b0d3) | Alameda, California |
@@ -200,5 +202,3 @@
 | Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Growth Equity Analyst](https://apply.workable.com/j/CEDFAA45A1) | New York, NY, US |
 | Dec 09 18:00 | P3 | Prointegrate | [Generalist](https://apply.workable.com/j/B160497ECF) | US |
 | Dec 09 18:00 | P3 | FHLBank Chicago | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL |
-| Dec 09 18:00 | P3 | Weekday AI | [Generalist](https://apply.workable.com/weekday-1/j/47790038EA/apply) | Remote in USA |
-| Dec 09 17:57 | P3 | Arcteryx.Com | [People & Culture Generalist - Supply Chain](https://jobs.lever.co/arcteryx.com/6225e137-c171-497f-9d37-968b69a8ce40) | New Westminster, British Columbia / North Vancouve |
