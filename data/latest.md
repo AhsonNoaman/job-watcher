@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 13 01:35 | P3 | Originbank | [Financial Crimes Risk Analyst](https://originbank.wd1.myworkdayjobs.com/careers/job/West-Monroe-LA/Financial-Crimes-Risk-Analyst_R-2511) | 6 Locations |
 | Dec 12 23:15 | P3 | Centene | [School Liaison Product Operations Specialist](https://centene.wd5.myworkdayjobs.com/centene_external/job/Tallahassee-Florida32303/Product-Operations-Specialist--School-Liaison-_1674534) | 2 Locations |
 | Dec 12 20:58 | P3 | Pimacounty | [Court Case Management Generalist - Ajo Justice Court](https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/Tucson-AZ/Court-Case-Management-Generalist---Ajo-Justice-Court_JR105010) | Tucson, AZ |
 | Dec 12 17:24 | P3 | Alphabe Insight Inc | [Marketing Strategy Coordinator](https://jobs.smartrecruiters.com/alphabeinsightinc/744000166790849) | San Antonio, TX, United States |
@@ -201,4 +202,3 @@
 | Dec 09 18:00 | P3 | A2Z Sync | [Revenue Operations Analyst](https://apply.workable.com/j/10D038AB6D) | US |
 | Dec 09 18:00 | P3 | AMCA | [Growth Generalist](https://jobs.ashbyhq.com/amca/b8d2f3be-7ae1-44c1-921e-11b02597005d) | El Segundo, CA |
 | Dec 09 17:57 | P3 | American Institutes for Research | [Growth Strategy Specialist](https://job-boards.greenhouse.io/americaninstitutesforresearch/jobs/5505916008) | US-Remote |
-| Dec 09 18:02 | P3 | Affiniuscapital | [June 2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/june-2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
