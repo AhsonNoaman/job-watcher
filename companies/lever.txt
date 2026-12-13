@@ -3,7 +3,6 @@
 1inch
 21hhs
 360learning
-3pillarglobal
 4front
 5amventures
 90seconds
@@ -678,7 +677,6 @@ gr0
 grailbio
 grand
 grapesworldwide
-gravie
 gravisrobotics
 graylog
 great-gray-group
@@ -1331,7 +1329,6 @@ retro
 revealtech
 revefi
 revenueanalytics
-revhealth
 revinate
 reviverx
 rezolutebio
