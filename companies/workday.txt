@@ -3346,7 +3346,6 @@ irhythmtech|wd5|irhythm
 irobot|wd5|irobot
 ironmountain|wd5|iron-mountain-jobs
 irsc|wd5|external
-irvingoil|wd3|iol_careers_all-positions
 irvingoil|wd3|iol_careers_primary
 irvingoil|wd3|iol_retailsite
 irvingoil|wd3|iolcareers-refining-terminals
