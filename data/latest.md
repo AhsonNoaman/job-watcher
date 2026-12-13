@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 13 22:47 | P3 | Ampersand | [Founder's Associate](https://jobs.ashbyhq.com/Ampersand/ce2a3514-1481-482e-88cd-4788294fc809) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
 | Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P3 | Advisorgroup | [Risk Analyst I](https://advisorgroup.wd1.myworkdayjobs.com/career_profile/job/Scottsdale-AZ/Risk-Analyst-I_R0005360-2) | 5 Locations |
 | Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Growth Equity Analyst](https://apply.workable.com/j/CEDFAA45A1) | New York, NY, US |
 | Dec 09 18:00 | P3 | Prointegrate | [Generalist](https://apply.workable.com/j/B160497ECF) | US |
-| Dec 09 18:00 | P3 | FHLBank Chicago | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL |
