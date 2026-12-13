@@ -48,7 +48,6 @@ abcsupply|wd1|acmcareers
 abcsupply|wd1|canadaabcsupplycareers
 abcsupply|wd1|lwsupplycareers
 abcsupply|wd1|mulehidecareers
-abcsupply|wd1|tcicareers
 abeilleassurances|wd3|aema_groupe
 abeilleassurances|wd3|external
 abglobal|wd1|abcampuscareers
