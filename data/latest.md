@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 14:13 | P3 | Galaxy | [2027 FP&A Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004) | New York |
 | Dec 14 12:52 | P3 | Jobgether | [Revenue Operations Analyst, Reporting & Insights](https://jobs.lever.co/jobgether/3fa7cdaa-80ad-4979-8613-729696862d42) | US |
 | Dec 14 09:07 | P2 | Vocca | [Founder Associate to the CEO - Internship - New York ($4K/month)](https://jobs.ashbyhq.com/vocca/487bc33d-6129-47c0-ac35-5e4c4ed13cd7) | New York |
 | Dec 14 09:05 | P3 | Weekday AI | [Go-to-Market Specialist (GTM)](https://apply.workable.com/j/9CD4051B61) | US |
@@ -201,4 +202,3 @@
 | Dec 09 17:57 | P3 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Partnerships Game Day Activation Intern](https://job-boards.greenhouse.io/fccincinnati/jobs/8228469003) | Cincinnati, OH |
 | Dec 09 18:02 | P3 | Vitalchemicalsusa | [Business Operations Coordinator](https://vitalchemicalsusa.bamboohr.com/careers/217) | Cupertino, California |
 | Dec 09 18:02 | P3 | Southwest Iowa Renewable Energy, LLC | [Strategy & Business Development Analyst](https://recruiting.paylocity.com/recruiting/Jobs/Details/4715536) | Council Bluffs, IA |
-| Dec 09 18:02 | P3 | NSHE | [Business Operations Specialist, College of Urban Affairs [R0154197]](https://nshe.wd1.myworkdayjobs.com/unlv-external/job/UNLV1-Main-Campus-Las-Vegas/Business-Operations-Specialist--College-of-Urban-Affairs--R0154197-_R0154197) | UNLV1-Main Campus, Las Vegas |
