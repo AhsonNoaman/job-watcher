@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 15:41 | P3 | Centene | [Operational Risk Analyst](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Operational-Risk-Analyst_1661673-1) | Remote-MO |
 | Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
 | Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
 | Dec 14 15:07 | P2 | Apex Clean Energy | [Assistant Project Manager (APM)](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166950749) | Charlottesville, VA, United States |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P3 | Claytonhomes | [Loan Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Loan-Operations-Internship_JR136444) | Maryville, TN |
 | Dec 09 18:02 | P3 | Claytonhomes | [Business Analytics Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) | Maryville, TN |
 | Dec 09 18:02 | P3 | Brkthru | [Business Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716024) | Hybrid (1x per week onsite) in Southfield, MI |
-| Dec 09 18:00 | P3 | Keysight Technologies | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us) | Santa Rosa, CA |
