@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 15:56 | P3 | MUFG Investor Services | [Associate, Client Trading Operations](https://jobs.smartrecruiters.com/MUFGInvestorServices/744000166972589) | Vancouver, BC, Canada |
+| Dec 14 15:51 | P3 | Iterative Health | [Growth Marketing Associate](https://job-boards.greenhouse.io/iterativehealth/jobs/4735440006) | New York City, NY or Cambridge, MA |
 | Dec 14 15:41 | P3 | Centene | [Operational Risk Analyst](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Operational-Risk-Analyst_1661673-1) | Remote-MO |
 | Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
 | Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
@@ -200,5 +202,3 @@
 | Dec 09 18:02 | P3 | PDM Precast | [Transportation & Logistics Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716141) | Carlisle, IA |
 | Dec 09 18:02 | P3 | Claytonhomes | [Servicing Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Servicing-Operations-Internship_JR136500) | Maryville, TN |
 | Dec 09 18:02 | P3 | Claytonhomes | [Loan Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Loan-Operations-Internship_JR136444) | Maryville, TN |
-| Dec 09 18:02 | P3 | Claytonhomes | [Business Analytics Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) | Maryville, TN |
-| Dec 09 18:02 | P3 | Brkthru | [Business Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716024) | Hybrid (1x per week onsite) in Southfield, MI |
