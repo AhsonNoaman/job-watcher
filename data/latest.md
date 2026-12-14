@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 12:52 | P3 | Jobgether | [Revenue Operations Analyst, Reporting & Insights](https://jobs.lever.co/jobgether/3fa7cdaa-80ad-4979-8613-729696862d42) | US |
 | Dec 14 09:07 | P2 | Vocca | [Founder Associate to the CEO - Internship - New York ($4K/month)](https://jobs.ashbyhq.com/vocca/487bc33d-6129-47c0-ac35-5e4c4ed13cd7) | New York |
 | Dec 14 09:05 | P3 | Weekday AI | [Go-to-Market Specialist (GTM)](https://apply.workable.com/j/9CD4051B61) | US |
 | Dec 14 09:04 | P3 | Royal Bank of Canada | [Technical Operations Co-op - PCO National Office](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) | Montreal, QC, Canada / Toronto, ON, Canada / Missi |
@@ -201,4 +202,3 @@
 | Dec 09 18:02 | P3 | Vitalchemicalsusa | [Business Operations Coordinator](https://vitalchemicalsusa.bamboohr.com/careers/217) | Cupertino, California |
 | Dec 09 18:02 | P3 | Southwest Iowa Renewable Energy, LLC | [Strategy & Business Development Analyst](https://recruiting.paylocity.com/recruiting/Jobs/Details/4715536) | Council Bluffs, IA |
 | Dec 09 18:02 | P3 | NSHE | [Business Operations Specialist, College of Urban Affairs [R0154197]](https://nshe.wd1.myworkdayjobs.com/unlv-external/job/UNLV1-Main-Campus-Las-Vegas/Business-Operations-Specialist--College-of-Urban-Affairs--R0154197-_R0154197) | UNLV1-Main Campus, Las Vegas |
-| Dec 09 18:02 | P3 | Nascar | [Coordinator, International Business Operations](https://nascar.wd1.myworkdayjobs.com/nascar/job/Charlotte-NC/Coordinator--International-Business-Operations_JR14458) | Charlotte, NC |
