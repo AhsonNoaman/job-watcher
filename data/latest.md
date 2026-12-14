@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 18:26 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX East](https://www.carvana.com/careers/apply?gh_jid=8485626) | Chandler, AZ |
 | Dec 14 18:14 | P2 | Climate Corps | [Development & Strategic Growth Fellow](https://job-boards.greenhouse.io/cc/jobs/5507738008) | 2705 E Burnside St, Portland, OR 97214 (Remote, Lo |
 | Dec 14 18:09 | P3 | Bobyard | [Product Analyst](https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980) | San Francisco |
 | Dec 14 17:54 | P3 | Oshkoshcorporation | [Finance Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699) | Oshkosh, Wisconsin, United States |
@@ -201,4 +202,3 @@
 | Dec 09 19:43 | P3 | Clera | [AI Forward Deployed Strategist](https://jobs.ashbyhq.com/Clera/06e9ec6e-55cf-4c53-b591-785c859fe96d) | New York |
 | Dec 09 19:40 | P3 | Dianthus Therapeutics | [Human Resource Generalist](https://job-boards.greenhouse.io/dianthustherapeutics/jobs/4761415005) | Remote |
 | Dec 09 19:44 | P3 | Ripple Effect | [NIAAA Business Operations Specialist](https://apply.workable.com/j/0427E5B65E) | Bethesda, MD, US |
-| Dec 09 19:40 | P3 | KBRA | [2027 Summer Intern - Corporate Credit Funds (Chicago)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971580002) | Chicago, Illinois |
