@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 21:36 | P3 | Baxter | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, Illinois |
+| Dec 14 21:36 | P3 | Publicmedia | [Project Finance Internship-Spring 2027](https://publicmedia.wd1.myworkdayjobs.com/private/job/Boston/Project-Finance-Internship-Spring-2027_R003433) | Boston |
 | Dec 14 21:08 | P2 | TRI | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |
 | Dec 14 20:30 | P3 | Airliquidehr | [Data Product Analyst](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411) | Radnor, PA (Airgas HO) |
 | Dec 14 20:30 | P2 | Abbott | [Associate Product Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2) | United States > Madison : 1 Exact Lane |
@@ -200,5 +202,3 @@
 | Dec 09 20:06 | P3 | Bosch Group | [Logistics and Supply Chain intern](https://jobs.smartrecruiters.com/BoschGroup/744000166046894) | Fort Lauderdale, FL, United States |
 | Dec 09 20:06 | P3 | City of New York | [Special Projects Planner](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333866) | New York City, NY, United States |
 | Dec 09 20:05 | P3 | Lightspark | [Growth Marketing Specialist](https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe) | Los Angeles HQ |
-| Dec 09 20:05 | P3 | Flowengineering | [Marketing Generalist](https://jobs.ashbyhq.com/flowengineering/577d4626-e54f-4052-adca-cbe1b8e83c3c) | San Francisco |
-| Dec 09 20:01 | P3 | Vesync | [Growth Media Specialist](https://jobs.lever.co/vesync/02fa9b9a-1bb6-441e-910c-4920120728ac) | Tustin, CA |

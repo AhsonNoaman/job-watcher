@@ -586,7 +586,6 @@ athenago|wd108|athena
 athenahealth|wd1|external
 atheneum|wd103|atheneum
 athene|wd5|apollo_careers
-athene|wd5|apollononpubliccareersite
 athene|wd5|athene_careers
 athensservices|wd1|athens_services
 athensservices|wd1|drivers
