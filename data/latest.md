@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 20:30 | P3 | Airliquidehr | [Data Product Analyst](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411) | Radnor, PA (Airgas HO) |
+| Dec 14 20:30 | P2 | Abbott | [Associate Product Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2) | United States > Madison : 1 Exact Lane |
+| Dec 14 20:26 | P2 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
 | Dec 14 19:20 | P3 | Indianapolis Colts | [Business Analytics Intern](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis, IN |
 | Dec 14 19:21 | P3 | Charles IT | [Revenue Operations Associate](https://apply.workable.com/j/4A833CA068) | Middletown, CT, US |
 | Dec 14 19:20 | P3 | Vontier | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC |
@@ -199,6 +202,3 @@
 | Dec 09 20:05 | P3 | Flowengineering | [Marketing Generalist](https://jobs.ashbyhq.com/flowengineering/577d4626-e54f-4052-adca-cbe1b8e83c3c) | San Francisco |
 | Dec 09 20:01 | P3 | Vesync | [Growth Media Specialist](https://jobs.lever.co/vesync/02fa9b9a-1bb6-441e-910c-4920120728ac) | Tustin, CA |
 | Dec 09 19:57 | P3 | Code Metal | [Deployment Strategist - PACOM](https://jobs.ashbyhq.com/code-metal/9b107380-14b9-41b1-93c8-445b24cf22ab) | Honolulu, HI |
-| Dec 09 19:57 | P3 | LLNL | [Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017312816) | Livermore, CA, United States |
-| Dec 09 19:52 | P2 | Bevi | [Associate Product Manager - Hardware](https://job-boards.greenhouse.io/bevicareers/jobs/4544828009) | Boston |
-| Dec 09 19:44 | P3 | Turing Enterprise Inc. | [Remote Venture Capital Analyst](https://apply.workable.com/j/5953B08477) | New York, NY, US |
