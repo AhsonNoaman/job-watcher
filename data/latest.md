@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 21:08 | P2 | TRI | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |
 | Dec 14 20:30 | P3 | Airliquidehr | [Data Product Analyst](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411) | Radnor, PA (Airgas HO) |
 | Dec 14 20:30 | P2 | Abbott | [Associate Product Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2) | United States > Madison : 1 Exact Lane |
 | Dec 14 20:26 | P2 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
@@ -201,4 +202,3 @@
 | Dec 09 20:05 | P3 | Lightspark | [Growth Marketing Specialist](https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe) | Los Angeles HQ |
 | Dec 09 20:05 | P3 | Flowengineering | [Marketing Generalist](https://jobs.ashbyhq.com/flowengineering/577d4626-e54f-4052-adca-cbe1b8e83c3c) | San Francisco |
 | Dec 09 20:01 | P3 | Vesync | [Growth Media Specialist](https://jobs.lever.co/vesync/02fa9b9a-1bb6-441e-910c-4920120728ac) | Tustin, CA |
-| Dec 09 19:57 | P3 | Code Metal | [Deployment Strategist - PACOM](https://jobs.ashbyhq.com/code-metal/9b107380-14b9-41b1-93c8-445b24cf22ab) | Honolulu, HI |
