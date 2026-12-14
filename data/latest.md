@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Remote / Guadalajara, Mexico / Mexico City, Mexico |
+| Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Canada](https://jobs.ashbyhq.com/axion/ffdbbb24-5aad-4a95-ac29-ec8ebc73e939) | Remote / Toronto, Canada / Montreal, Canada |
 | Dec 14 16:02 | P3 | Massachusetts Life Sciences Center | [Intern, Educational Partnerships and Workforce Investments Programs](https://apply.workable.com/j/289FA69208) | Waltham, MA, US |
 | Dec 14 16:01 | P2 | Royal Bank of Canada | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Toronto, ON, Canada |
 | Dec 14 15:56 | P3 | MUFG Investor Services | [Associate, Client Trading Operations](https://jobs.smartrecruiters.com/MUFGInvestorServices/744000166972589) | Vancouver, BC, Canada |
@@ -200,5 +202,3 @@
 | Dec 09 19:40 | P1 | Lucid Motors | [Intern, AI Strategy and Value Realization, Summer 2027](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | Newark, CA |
 | Dec 09 19:40 | P1 | Lucid Motors | [Intern, AI Strategy and Governance, Summer 2027](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | Newark, CA |
 | Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Finance & Investment Analyst](https://apply.workable.com/j/7CCE105E95) | New York, NY, US |
-| Dec 09 18:02 | P3 | UVA | [Federal Work-Study (FWS) Internship Program: Office Operations Internship (Student Wage)](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Federal-Work-Study--FWS--Internship-Program--Office-Operations-Internship--Student-Wage-_R0089610) | Charlottesville, VA |
-| Dec 09 18:02 | P3 | PDM Precast | [Transportation & Logistics Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716141) | Carlisle, IA |
