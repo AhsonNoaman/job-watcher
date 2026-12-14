@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 18:43 | P2 | HP | [Imaging and Print Business Internship](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States/Imaging-and-Print-Business-Internship_3168144) | Corvallis, Oregon, United States |
 | Dec 14 18:38 | P2 | ProCogia | [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Vancouver, BC (on-site) |
 | Dec 14 18:26 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX East](https://www.carvana.com/careers/apply?gh_jid=8485626) | Chandler, AZ |
 | Dec 14 18:14 | P2 | Climate Corps | [Development & Strategic Growth Fellow](https://job-boards.greenhouse.io/cc/jobs/5507738008) | 2705 E Burnside St, Portland, OR 97214 (Remote, Lo |
@@ -201,4 +202,3 @@
 | Dec 09 19:41 | P3 | Bfsaul | [Investment Analyst](https://jobs.lever.co/bfsaul/5e1cc85b-df39-49d4-a566-d449dde814af) | Bethesda, Maryland |
 | Dec 09 19:40 | P3 | Clēnera, LLC | [Supply Chain Intern](https://job-boards.greenhouse.io/clenera/jobs/5320504007) | Boise, Idaho, United States |
 | Dec 09 19:43 | P3 | Clera | [AI Forward Deployed Strategist](https://jobs.ashbyhq.com/Clera/06e9ec6e-55cf-4c53-b591-785c859fe96d) | New York |
-| Dec 09 19:40 | P3 | Dianthus Therapeutics | [Human Resource Generalist](https://job-boards.greenhouse.io/dianthustherapeutics/jobs/4761415005) | Remote |
