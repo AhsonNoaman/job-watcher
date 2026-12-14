@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 16:02 | P3 | Massachusetts Life Sciences Center | [Intern, Educational Partnerships and Workforce Investments Programs](https://apply.workable.com/j/289FA69208) | Waltham, MA, US |
+| Dec 14 16:01 | P2 | Royal Bank of Canada | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Toronto, ON, Canada |
 | Dec 14 15:56 | P3 | MUFG Investor Services | [Associate, Client Trading Operations](https://jobs.smartrecruiters.com/MUFGInvestorServices/744000166972589) | Vancouver, BC, Canada |
 | Dec 14 15:51 | P3 | Iterative Health | [Growth Marketing Associate](https://job-boards.greenhouse.io/iterativehealth/jobs/4735440006) | New York City, NY or Cambridge, MA |
 | Dec 14 15:41 | P3 | Centene | [Operational Risk Analyst](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Operational-Risk-Analyst_1661673-1) | Remote-MO |
@@ -200,5 +202,3 @@
 | Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Finance & Investment Analyst](https://apply.workable.com/j/7CCE105E95) | New York, NY, US |
 | Dec 09 18:02 | P3 | UVA | [Federal Work-Study (FWS) Internship Program: Office Operations Internship (Student Wage)](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Federal-Work-Study--FWS--Internship-Program--Office-Operations-Internship--Student-Wage-_R0089610) | Charlottesville, VA |
 | Dec 09 18:02 | P3 | PDM Precast | [Transportation & Logistics Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716141) | Carlisle, IA |
-| Dec 09 18:02 | P3 | Claytonhomes | [Servicing Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Servicing-Operations-Internship_JR136500) | Maryville, TN |
-| Dec 09 18:02 | P3 | Claytonhomes | [Loan Operations Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Loan-Operations-Internship_JR136444) | Maryville, TN |
