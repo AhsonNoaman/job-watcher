@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 23:47 | P2 | Xtract One | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada |
 | Dec 14 23:29 | P3 | Lab37 | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/lab37/jobs/8979350002) | Los Angeles, CA |
 | Dec 14 23:00 | P3 | ATOMS Careers page | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8986090002) | Los Angeles, CA |
 | Dec 14 22:43 | P2 | Salesforce | [GTM Strategy and Operations Associate Analyst](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698) | Indiana - Indianapolis |
@@ -201,4 +202,3 @@
 | Dec 09 20:16 | P3 | Connecteam | [Business Operations Specialist](https://connecteam.com/careers/6283678004?gh_jid=6283678004) | Colorado, United States |
 | Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, General, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734142006) | San Diego, CA |
 | Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | San Diego, CA |
-| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Business Transformation, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) | San Diego, CA |
