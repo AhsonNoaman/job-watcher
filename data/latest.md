@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 01:21 | P3 | Connellypartners | [New Business Intern](https://connellypartners.bamboohr.com/careers/222) | Boston, Massachusetts |
+| Dec 14 01:21 | P3 | Columbiasportswearcompany | [IDR Marketing Generalist](https://columbiasportswearcompany.wd5.myworkdayjobs.com/columbia_career_site/job/Portland-Oregon-United-States-of-America/IDR-Marketing-Generalist_R-027320-1) | Portland, Oregon, United States of America |
 | Dec 13 22:47 | P3 | Ampersand | [Founder's Associate](https://jobs.ashbyhq.com/Ampersand/ce2a3514-1481-482e-88cd-4788294fc809) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
@@ -200,5 +202,3 @@
 | Dec 09 18:02 | P3 | Carepros | [People and Culture Generalist](https://carepros.bamboohr.com/careers/840) | Edmonton, Alberta |
 | Dec 09 18:02 | P3 | BDX | [Contracts & Commercial Operations Analyst](https://bdx.wd1.myworkdayjobs.com/external_career_site_canada/job/CAN-Mississauga---Derry-Road-West/Marketing-Operations-Analyst_R-560197) | CAN Mississauga - Derry Road West |
 | Dec 09 18:02 | P3 | Advisorgroup | [Risk Analyst I](https://advisorgroup.wd1.myworkdayjobs.com/career_profile/job/Scottsdale-AZ/Risk-Analyst-I_R0005360-2) | 5 Locations |
-| Dec 09 18:00 | P3 | Turing Enterprise Inc. | [Remote Growth Equity Analyst](https://apply.workable.com/j/CEDFAA45A1) | New York, NY, US |
-| Dec 09 18:00 | P3 | Prointegrate | [Generalist](https://apply.workable.com/j/B160497ECF) | US |
