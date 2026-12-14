@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 17:54 | P3 | Oshkoshcorporation | [Finance Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699) | Oshkosh, Wisconsin, United States |
+| Dec 14 18:00 | P3 | Hebbia Ai | [GTM Associate](https://jobs.ashbyhq.com/hebbia-ai/dbf22dda-8706-4f44-b48c-7f9e17a92aee) | NYC |
+| Dec 14 17:53 | P3 | Jobgether | [Specialist, Custody Product Operations](https://jobs.lever.co/jobgether/7c95c263-9c11-42e2-86d5-be54649e5c82) | US |
 | Dec 14 17:05 | P3 | Audax Private Equity | [2028 Private Equity Summer Analyst](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4762177005) | Boston or San Francisco |
 | Dec 14 17:09 | P2 | Crowe | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051) | 5 Locations |
 | Dec 14 17:09 | P2 | Crowe | [Risk Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052) | 7 Locations |
@@ -199,6 +202,3 @@
 | Dec 09 19:40 | P3 | KBRA | [2027 Summer Intern - Corporate Credit Funds (Chicago)](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971580002) | Chicago, Illinois |
 | Dec 09 19:43 | P2 | Clera | [Growth & Marketing Intern / New-Grad](https://jobs.ashbyhq.com/Clera/5bcfc047-a593-407d-8c3b-c63f07f85edc) | San Francisco |
 | Dec 09 19:43 | P2 | Clera | [GTM Intern](https://jobs.ashbyhq.com/Clera/9e1b00ac-d455-4711-9073-7d502daadd46) | San Francisco |
-| Dec 09 19:43 | P2 | Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/c1ebecce-7e6a-4b7e-83f1-ccdf9e381c46) | San Francisco |
-| Dec 09 19:40 | P2 | MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco |
-| Dec 09 19:41 | P2 | Sprucestreetcomp | [Winter 2026–2027 Campaign Finance and Operations Intern](https://jobs.lever.co/sprucestreetcomp/018f833b-9621-4fd3-a958-4f1e2fc91b5a) | Washington, DC |
