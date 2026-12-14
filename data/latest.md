@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 17:05 | P3 | Audax Private Equity | [2028 Private Equity Summer Analyst](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4762177005) | Boston or San Francisco |
+| Dec 14 17:09 | P2 | Crowe | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051) | 5 Locations |
+| Dec 14 17:09 | P2 | Crowe | [Risk Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052) | 7 Locations |
 | Dec 14 16:56 | P3 | Northmarq | [Investment Analyst - Commercial Real Estate Finance](https://job-boards.greenhouse.io/northmarq/jobs/5509954008) | Houston, Texas, United States |
 | Dec 14 16:56 | P3 | LevelTen Energy | [Customer Success Specialist, Renewals & Growth](https://job-boards.greenhouse.io/leveltenenergy/jobs/6236410004) | Denver, CO; Seattle, WA; Remote, US |
 | Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Remote / Guadalajara, Mexico / Mexico City, Mexico |
@@ -199,6 +202,3 @@
 | Dec 09 19:43 | P2 | Clera | [Founder Associate Intern](https://jobs.ashbyhq.com/Clera/c1ebecce-7e6a-4b7e-83f1-ccdf9e381c46) | San Francisco |
 | Dec 09 19:40 | P2 | MongoDB | [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946) | San Francisco |
 | Dec 09 19:41 | P2 | Sprucestreetcomp | [Winter 2026–2027 Campaign Finance and Operations Intern](https://jobs.lever.co/sprucestreetcomp/018f833b-9621-4fd3-a958-4f1e2fc91b5a) | Washington, DC |
-| Dec 09 19:43 | P2 | Mistral.Ai | [AI Deployment Strategist, Physics, Palo Alto](https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7) | Palo Alto |
-| Dec 09 19:40 | P1 | Lucid Motors | [Supply Chain Intern - Business Operations, Summer 2027](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) | Southfield, MI |
-| Dec 09 19:40 | P1 | Lucid Motors | [Intern, AI Strategy and Value Realization, Summer 2027](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | Newark, CA |
