@@ -2641,7 +2641,6 @@ rocketsciencegg
 rogerhealthcare
 rogo
 rohlik
-rollstack
 roompricegenie
 root-access
 rootglobal
