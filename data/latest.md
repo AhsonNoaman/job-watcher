@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 23:00 | P3 | ATOMS Careers page | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8986090002) | Los Angeles, CA |
 | Dec 14 22:43 | P2 | Salesforce | [GTM Strategy and Operations Associate Analyst](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698) | Indiana - Indianapolis |
 | Dec 14 22:02 | P3 | LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616) | Livermore, CA, United States |
 | Dec 14 21:36 | P3 | Baxter | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, Illinois |
@@ -201,4 +202,3 @@
 | Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | San Diego, CA |
 | Dec 09 20:16 | P3 | BioMed Realty | [Internship - Business Transformation, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) | San Diego, CA |
 | Dec 09 20:16 | P2 | Anthropic | [GTM Support & Automation Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5448733008) | San Francisco, CA / New York City, NY; Seattle, WA |
-| Dec 09 20:06 | P3 | Bosch Group | [Logistics and Supply Chain intern](https://jobs.smartrecruiters.com/BoschGroup/744000166046894) | Fort Lauderdale, FL, United States |
