@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
+| Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
 | Dec 14 15:07 | P2 | Apex Clean Energy | [Assistant Project Manager (APM)](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166950749) | Charlottesville, VA, United States |
 | Dec 14 14:50 | P2 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/aecom2/744000166961372) | Austin, TX, United States |
 | Dec 14 14:34 | P2 | Centene | [Enterprise Risk Management & Corporate Sustainability Intern (Graduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Enterprise-Risk-Management---Corporate-Sustainability-Intern--Graduate---Summer-_1659617) | Remote-MO |
@@ -200,5 +202,3 @@
 | Dec 09 18:02 | P3 | Claytonhomes | [Business Analytics Internship](https://claytonhomes.wd1.myworkdayjobs.com/vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) | Maryville, TN |
 | Dec 09 18:02 | P3 | Brkthru | [Business Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4716024) | Hybrid (1x per week onsite) in Southfield, MI |
 | Dec 09 18:00 | P3 | Keysight Technologies | [AI and Business Analytics Intern](https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us) | Santa Rosa, CA |
-| Dec 09 17:57 | P3 | Tactile Medical | [Product Marketing Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) | Minneapolis, Minnesota |
-| Dec 09 17:57 | P3 | Planet | [Intern, Inventory and Procurement Operations](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) | San Francisco, CA |
