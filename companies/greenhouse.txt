@@ -3505,7 +3505,6 @@ mindgrub
 mindsquareag
 mindtheproduct
 mineralystherapeutics
-minimal
 minio
 minitab
 minno
