@@ -1659,7 +1659,6 @@ dmgevents
 dmgmedia
 dmsi
 dna
-dnascript
 docnetwork
 docugami
 documocareers
