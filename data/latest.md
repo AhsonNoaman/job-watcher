@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 20:12 | P3 | Voldex | [3D Art Generalist - Brookhaven](https://jobs.ashbyhq.com/voldex/dfe89ccb-1873-4fb5-af16-33fa6eeb12ef) | Remote - Canada / Remote - Philippines / Remote -  |
 | Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
 | Dec 15 19:54 | P2 | Caterpillar | [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) | Nashville, TN |
@@ -201,4 +202,3 @@
 | Dec 11 01:36 | P2 | UMB | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City, MO |
 | Dec 11 01:36 | P2 | Royal Bank of Canada | [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) | Toronto, ON, Canada / Halifax Regional Municipalit |
 | Dec 11 01:36 | P2 | Zebra Technologies | [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Holtsville, NY |
-| Dec 11 01:39 | P1 | Sunlife | [Student, Office of the President (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685) | Toronto, Ontario |
