@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 21:44 | P3 | August | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | UK / Remote |
+| Dec 15 21:44 | P3 | August | [AI Deployment Strategist (LATAM)](https://jobs.ashbyhq.com/august/f2be9684-b215-4e70-b610-4f620232b576) | New York City |
 | Dec 15 21:03 | P3 | Empower | [Brokerage Product Operations Analyst](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Brokerage-Product-Operations-Analyst_R0064164) | Nationwide Remote |
 | Dec 15 21:01 | P3 | DaVita | [Hospital Services Strategy and Operations Analyst](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033) | Denver, CO |
 | Dec 15 21:01 | P3 | Royal Bank of Canada | [Procurement Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | Toronto, ON, Canada |
@@ -200,5 +202,3 @@
 | Dec 11 01:39 | P2 | Iheartmedia | [B2B Marketing Operations Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/B2B-Marketing-Operations-Intern_Req39827-3) | New York, NY (55th St) |
 | Dec 11 01:39 | P2 | Athene | [Operations Analyst Intern](https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Operations-Analyst-Intern_R255241) | West Des Moines, Iowa |
 | Dec 11 01:39 | P2 | Aspirion | [Associate Product Manager](https://recruiting.paylocity.com/recruiting/Jobs/Details/4713960) | Columbus, GA |
-| Dec 11 01:39 | P2 | Alliancedata | [Intern - Enterprise Risk Management](https://alliancedata.wd5.myworkdayjobs.com/breadfinancial_us/job/Columbus-OH/Intern---Enterprise-Risk-Management_R1013426) | Columbus, OH |
-| Dec 11 01:39 | P2 | Acomb Ostendorf and Associates LLC | [Project Management Intern-MO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722760) | Branson, MO |
