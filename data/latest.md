@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 02:05 | P3 | Markelcorp | [2027 Finance Internship Program](https://markelcorp.wd5.myworkdayjobs.com/globalcareers/job/Richmond-VA/XMLNAME-2027-Finance-Internship-Program_R0023773-1) | Richmond, VA |
+| Dec 15 02:05 | P2 | Manulife | [Digital Product Analyst](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Boston-Massachusetts/Digital-Product-Analyst_JR26090926-1) | 2 Locations |
 | Dec 15 00:57 | P2 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |
 | Dec 15 00:57 | P2 | Bank of Montreal | [MFE Summer Associate Intern - Global Markets](https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1) | NYC |
 | Dec 15 00:59 | P2 | Ryansg | [RT / Brokerage Operations Intern / Summer 2027](https://ryansg.wd5.myworkdayjobs.com/ryan_specialty_career_site/job/Chicago---Illinois---Madison/RT---Brokerage-Operations-Intern---Summer-2027_JR26-5653) | 18 Locations |
@@ -200,5 +202,3 @@
 | Dec 09 20:28 | P3 | RHO | [Revenue Operations Associate](https://jobs.ashbyhq.com/rho/81646f45-84c6-4b94-9ce1-303d67a3e232) | NYC |
 | Dec 09 20:16 | P3 | SmithRx | [Outbound Growth Associate](https://job-boards.greenhouse.io/smithrx/jobs/8976340002) | Remote |
 | Dec 09 20:16 | P3 | Orion Group | [Commercial Operations Specialist](https://job-boards.greenhouse.io/oriongroup/jobs/4734601006) | Superior, Colorado |
-| Dec 09 20:21 | P3 | Red Wing Shoe Company | [Revenue Operations Coordinator](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166297080) | Red Wing, MN, United States |
-| Dec 09 20:21 | P3 | Jack Link's Protein Snacks | [Sales Strategy Coordinator](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000166283299) | Minneapolis, MN, United States |
