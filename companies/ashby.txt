@@ -1878,7 +1878,6 @@ method-crm
 method.security
 meticulous
 metriport
-mexdigital
 mia-labs
 middesk
 midjourney

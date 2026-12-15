@@ -1971,8 +1971,6 @@ experigreen
 expertnetwork
 explorasolutions
 extend
-extenteam
-extenteamcareers
 extrahopnetworks
 eyeo
 ezcaterinc
@@ -2137,7 +2135,6 @@ forbes
 forbesbrosgroupofcompanies
 forbion
 forcefactor
-forcetherapeutics
 foresightmentalhealth
 foresitelabs
 forgebiologics
@@ -2303,7 +2300,6 @@ ghost
 gibsondunn
 giftogram
 gigfinesse
-gillig
 gimbal34
 gingerlabsinc
 ginkgobioworks
