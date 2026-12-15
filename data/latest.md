@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 23:15 | P3 | Evolv Technologies Inc. | [Customer & Product Marketing Intern (Summer 27')](https://apply.workable.com/j/945B71A521) | Waltham, MA, US |
+| Dec 15 23:09 | P2 | Directsupply | [Category Management Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Category-Management-Intern_REQ-2026-2618) | Milwaukee, WI |
 | Dec 15 22:09 | P3 | Cabotcorp | [Undergraduate Intern - Battery Materials](https://cabotcorp.wd12.myworkdayjobs.com/careers/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1) | Billerica, MA |
 | Dec 15 22:01 | P3 | Matia | [Business Operations Associate](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) | Miami |
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | UK / Remote |
@@ -200,5 +202,3 @@
 | Dec 11 01:39 | P2 | The Saint Paul Chamber Orchestra Society | [Orchestra Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722451) | St. Paul, MN |
 | Dec 11 01:39 | P2 | MDLZ | [Logistics Operations Intern](https://mdlz.wd3.myworkdayjobs.com/external/job/Logistics-Branch---Fort-Worth-USA/Customer-Service-and-Logistics-Intern-_R-175412) | 2 Locations |
 | Dec 11 01:39 | P2 | Maersk | [APM Terminals NextGen Tech - Technology & Innovation Talent Program](https://maersk.wd3.myworkdayjobs.com/apmt_careers/job/BRIJA01---Ipojuca---Estaleiro-Atlntico-Sul---Complexo-Industrial-Porturio-Gov-Eraldo-Gueiros-Suape---Ipojuca---PE/APM-Terminals-NextGen-Tech---Technology---Innovation-Talent-Program_R205201-1) | 2 Locations |
-| Dec 11 01:39 | P2 | Iheartmedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758) | New York, NY (55th St) |
-| Dec 11 01:39 | P2 | Iheartmedia | [B2B Marketing Operations Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/B2B-Marketing-Operations-Intern_Req39827-3) | New York, NY (55th St) |
