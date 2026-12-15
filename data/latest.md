@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 20:21 | P2 | AbbVie | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, United States |
 | Dec 15 20:12 | P3 | Voldex | [3D Art Generalist - Brookhaven](https://jobs.ashbyhq.com/voldex/dfe89ccb-1873-4fb5-af16-33fa6eeb12ef) | Remote - Canada / Remote - Philippines / Remote -  |
 | Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
@@ -201,4 +202,3 @@
 | Dec 11 01:37 | P2 | Royal Electric | [Project Management Internship - Summer 2027](https://apply.workable.com/j/4820CC995B) | Denver, CO, US |
 | Dec 11 01:36 | P2 | UMB | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City, MO |
 | Dec 11 01:36 | P2 | Royal Bank of Canada | [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) | Toronto, ON, Canada / Halifax Regional Municipalit |
-| Dec 11 01:36 | P2 | Zebra Technologies | [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Holtsville, NY |
