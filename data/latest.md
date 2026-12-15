@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 17:17 | P3 | Kontakt | [Revenue Operations Associate](https://jobs.ashbyhq.com/kontakt/70bbdc9b-bb48-4f85-844d-359bf1d42e91) | New York City |
 | Dec 15 17:09 | P2 | Bestow | [Business Operations and AI Intern](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) | Dallas, TX |
 | Dec 15 16:33 | P3 | Mackenzie Investments | [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | Montreal, QC, Canada |
 | Dec 15 16:11 | P1 | Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States |
@@ -201,4 +202,3 @@
 | Dec 10 03:42 | P2 | Saputo | [Intern, Project Management](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Laurent-QC/Intern--Project-Management_JR68940-1) | Saint-Laurent, QC |
 | Dec 10 03:05 | P3 | Shopback | [Creator Partnerships Intern](https://jobs.lever.co/shopback-2/2a3be9ea-2a0a-447c-80be-34321bb74ccd) | Texas, United States |
 | Dec 10 02:34 | P3 | Conagrabrands | [Media Trading Analyst](https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/Chicago-Illinois/Media-Trading-Analyst_Req-041467) | Chicago, Illinois |
-| Dec 10 02:34 | P3 | Marvell | [Business Analyst Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1) | Burlington, VT |
