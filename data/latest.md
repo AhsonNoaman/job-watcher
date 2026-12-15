@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 07:39 | P3 | Donaldson | [Supply Chain Intern](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Dixon-IL-USA/Supply-Chain-Intern_JR-27951) | Dixon, IL (USA) |
+| Dec 15 07:39 | P3 | Americanfidelity | [Product Strategy Analyst I](https://americanfidelity.wd5.myworkdayjobs.com/external/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178) | Oklahoma City, Oklahoma |
+| Dec 15 07:39 | P3 | RYAN | [Summer 2027 Intern, Business Solutions](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020812-1) | Plano TX |
 | Dec 15 05:25 | P3 | AVAV | [Finance Intern](https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA |
 | Dec 15 04:40 | P3 | Sila | [Intern - Finance](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | Alameda, CA |
 | Dec 15 04:19 | P3 | WYND | [Coordinator I, Business Operations](https://wynd.wd5.myworkdayjobs.com/external/job/San-Diego-area/Coordinator-I--Business-Operations_R-133314) | San Diego area |
@@ -199,6 +202,3 @@
 | Dec 09 22:32 | P3 | Code Metal | [Deployment Strategist - Army](https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2) | Washington DC Office / Remote |
 | Dec 09 22:27 | P3 | Orchard | [Brokerage Growth Associate](https://job-boards.greenhouse.io/orchard/jobs/8979983002) | Remote, United States |
 | Dec 09 21:26 | P3 | The Health Management Academy | [Research Analyst, Strategy Catalyst](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5507109008) | Arlington, VA |
-| Dec 09 21:00 | P3 | Transfr | [Revenue Operations Analyst](https://jobs.ashbyhq.com/Transfr/7d371eca-4bf1-499e-bf15-914c27476fa8) | Remote - United States |
-| Dec 09 21:00 | P3 | Pragmatike | [GTM Associate (Pacific Time)](https://jobs.ashbyhq.com/pragmatike/228e6892-245c-4c7c-ac93-5871ab4f129a) | San Francisco |
-| Dec 09 20:55 | P3 | Datavant | [Strategy & Operations Analyst](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5461731008) | Remote - United States |
