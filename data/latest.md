@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 15:08 | P3 | Habitat Health | [Growth Field Marketing Associate](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) | California |
+| Dec 15 15:04 | P3 | WYND | [Coordinator, Business Operations I](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-area/Coordinator--Business-Operations-I_R-131972-1) | Orlando area |
+| Dec 15 15:11 | P3 | Red Bull | [2027 Internship, Summer - Corporate Partnerships](https://jobs.smartrecruiters.com/RedBull/744000167090939) | Harrison, NJ, United States |
 | Dec 15 13:12 | P3 | Right Hook Digital | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Nashville, TN, US |
 | Dec 15 13:06 | P3 | Atira | [Founding Deployment Strategist US](https://jobs.ashbyhq.com/atira/43d5b973-6956-47c7-9386-fb5d066e7a11) | New York |
 | Dec 15 10:09 | P3 | N8N | [Deployment Strategist / Remote / US East Coast](https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a) | Massachusetts, United States / California, United  |
@@ -199,6 +202,3 @@
 | Dec 10 01:26 | P3 | USAA | [Bank Credit Risk Analyst I - Retail Banking](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Bank-Credit-Risk-Analyst-I---Retail-Banking_R0122102) | 6 Locations |
 | Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst I – Strategic Finance Analyst](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Strategic-Finance-Analyst_R0122980) | 4 Locations |
 | Dec 10 01:24 | P2 | Constellation Brands | [Sales Enablement Product Management Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858) | Rochester, NY / Chicago, IL / San Antonio, TX |
-| Dec 10 01:24 | P2 | Smartsheet | [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue, WA |
-| Dec 10 00:39 | P2 | Opusclip | [Chief of Staff Intern](https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c) | Mountain View |
-| Dec 10 00:14 | P3 | Baird | [Finance Data & Analytics Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) | Milwaukee, WI |
