@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 00:57 | P2 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |
+| Dec 15 00:57 | P2 | Bank of Montreal | [MFE Summer Associate Intern - Global Markets](https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1) | NYC |
+| Dec 15 00:59 | P2 | Ryansg | [RT / Brokerage Operations Intern / Summer 2027](https://ryansg.wd5.myworkdayjobs.com/ryan_specialty_career_site/job/Chicago---Illinois---Madison/RT---Brokerage-Operations-Intern---Summer-2027_JR26-5653) | 18 Locations |
 | Dec 14 23:47 | P2 | Xtract One | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada |
 | Dec 14 23:29 | P3 | Lab37 | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/lab37/jobs/8979350002) | Los Angeles, CA |
 | Dec 14 23:00 | P3 | ATOMS Careers page | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8986090002) | Los Angeles, CA |
@@ -199,6 +202,3 @@
 | Dec 09 20:16 | P3 | Orion Group | [Commercial Operations Specialist](https://job-boards.greenhouse.io/oriongroup/jobs/4734601006) | Superior, Colorado |
 | Dec 09 20:21 | P3 | Red Wing Shoe Company | [Revenue Operations Coordinator](https://jobs.smartrecruiters.com/RedWingShoeCompany/744000166297080) | Red Wing, MN, United States |
 | Dec 09 20:21 | P3 | Jack Link's Protein Snacks | [Sales Strategy Coordinator](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000166283299) | Minneapolis, MN, United States |
-| Dec 09 20:16 | P3 | Connecteam | [Business Operations Specialist](https://connecteam.com/careers/6283678004?gh_jid=6283678004) | Colorado, United States |
-| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, General, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734142006) | San Diego, CA |
-| Dec 09 20:16 | P3 | BioMed Realty | [Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027)](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | San Diego, CA |
