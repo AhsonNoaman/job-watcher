@@ -46,7 +46,6 @@ abcfinancial|wd5|abcfinancialservices
 abcsupply|wd1|abcsupplycareers
 abcsupply|wd1|acmcareers
 abcsupply|wd1|canadaabcsupplycareers
-abcsupply|wd1|lwsupplycareers
 abcsupply|wd1|mulehidecareers
 abeilleassurances|wd3|aema_groupe
 abeilleassurances|wd3|external
