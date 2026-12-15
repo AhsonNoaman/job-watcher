@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 13:12 | P3 | Right Hook Digital | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Nashville, TN, US |
 | Dec 15 13:06 | P3 | Atira | [Founding Deployment Strategist US](https://jobs.ashbyhq.com/atira/43d5b973-6956-47c7-9386-fb5d066e7a11) | New York |
 | Dec 15 10:09 | P3 | N8N | [Deployment Strategist / Remote / US East Coast](https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a) | Massachusetts, United States / California, United  |
 | Dec 15 07:39 | P3 | Donaldson | [Supply Chain Intern](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Dixon-IL-USA/Supply-Chain-Intern_JR-27951) | Dixon, IL (USA) |
@@ -201,4 +202,3 @@
 | Dec 10 01:24 | P2 | Smartsheet | [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue, WA |
 | Dec 10 00:39 | P2 | Opusclip | [Chief of Staff Intern](https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c) | Mountain View |
 | Dec 10 00:14 | P3 | Baird | [Finance Data & Analytics Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) | Milwaukee, WI |
-| Dec 09 22:32 | P3 | Code Metal | [Deployment Strategist - Army](https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2) | Washington DC Office / Remote |
