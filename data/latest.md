@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 21:01 | P3 | DaVita | [Hospital Services Strategy and Operations Analyst](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033) | Denver, CO |
+| Dec 15 21:01 | P3 | Royal Bank of Canada | [Procurement Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | Toronto, ON, Canada |
+| Dec 15 21:01 | P2 | Akamai Technologies | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Remote in USA |
+| Dec 15 21:00 | P1 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
+| Dec 15 21:01 | P1 | CrowdStrike | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | Sunnyvale, CA |
 | Dec 15 20:52 | P3 | Samsung Research America Internship | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View,  CA, USA |
 | Dec 15 20:39 | P3 | AVAV | [People & Culture Generalist](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/People---Culture-Generalist_9621) | Albuquerque, NM |
 | Dec 15 20:47 | P2 | Handshake | [Data Partnerships Associate, Generalist](https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc) | Nashville, TN |
@@ -197,8 +202,3 @@
 | Dec 11 01:39 | P2 | Alliancedata | [Intern - Enterprise Risk Management](https://alliancedata.wd5.myworkdayjobs.com/breadfinancial_us/job/Columbus-OH/Intern---Enterprise-Risk-Management_R1013426) | Columbus, OH |
 | Dec 11 01:39 | P2 | Acomb Ostendorf and Associates LLC | [Project Management Intern-MO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722760) | Branson, MO |
 | Dec 11 01:39 | P2 | Edgeworth Economics LLC | [Economic Consultant Intern (hybrid - paid)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4724636) | Washington, DC |
-| Dec 11 01:39 | P2 | Clunegc | [Risk Management Intern](https://clunegc.wd12.myworkdayjobs.com/clunegc/job/Chicago-IL/Risk-Management-Intern_JR101630) | Chicago, IL |
-| Dec 11 01:32 | P2 | Menasha | [Operation Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Alsip-Illinois/Operation-Intern_R16655) | Alsip, Illinois |
-| Dec 11 01:39 | P2 | WGL | [AltaGas - 2027 Intern, Chief of Staff Office](https://wgl.wd5.myworkdayjobs.com/altagas/job/Calgary-AB/AltaGas---2027-Intern--Chief-of-Staff-Office_R7497) | Calgary, AB |
-| Dec 11 01:39 | P2 | Globalhr | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY B |
-| Dec 11 01:39 | P2 | Brkthru | [AI & Technology Strategy Intern - Spring 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4472930) | Not specified |
