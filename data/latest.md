@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 15:32 | P3 | Wireless Logic | [Revenue Operations Specialist](https://job-boards.eu.greenhouse.io/wirelesslogic/jobs/5047135101) | United States |
 | Dec 15 15:27 | P3 | Fnbcorp | [Summer 2027 Treasury Intern](https://fnbcorp.wd501.myworkdayjobs.com/fnbcorp/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928) | Pittsburgh, PA |
 | Dec 15 15:08 | P3 | Habitat Health | [Growth Field Marketing Associate](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) | California |
 | Dec 15 15:04 | P3 | WYND | [Coordinator, Business Operations I](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-area/Coordinator--Business-Operations-I_R-131972-1) | Orlando area |
@@ -201,4 +202,3 @@
 | Dec 10 02:34 | P2 | Menasha | [Pricing Data Governance Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1) | Neenah, Wisconsin |
 | Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst (Mid-level) - AML Modeling](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst--Mid-level----AML-Modeling_R0120931) | 6 Locations |
 | Dec 10 01:26 | P3 | USAA | [Bank Credit Risk Analyst I - Retail Banking](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Bank-Credit-Risk-Analyst-I---Retail-Banking_R0122102) | 6 Locations |
-| Dec 10 01:26 | P3 | USAA | [Quantitative Risk Analyst I – Strategic Finance Analyst](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Strategic-Finance-Analyst_R0122980) | 4 Locations |
