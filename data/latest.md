@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 04:40 | P3 | Sila | [Intern - Finance](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | Alameda, CA |
 | Dec 15 04:19 | P3 | WYND | [Coordinator I, Business Operations](https://wynd.wd5.myworkdayjobs.com/external/job/San-Diego-area/Coordinator-I--Business-Operations_R-133314) | San Diego area |
 | Dec 15 03:50 | P3 | Buildkite | [GTM & Sales Development Specialist](https://job-boards.greenhouse.io/buildkite/jobs/5510920008) | United States - West Coast |
 | Dec 15 03:21 | P3 | Jobgether | [Go-to-Market Specialist (GTM)](https://jobs.lever.co/jobgether/e18e0d10-f3a8-402e-ad73-82d9613fd723) | Canada |
@@ -201,4 +202,3 @@
 | Dec 09 21:00 | P3 | Pragmatike | [GTM Associate (Pacific Time)](https://jobs.ashbyhq.com/pragmatike/228e6892-245c-4c7c-ac93-5871ab4f129a) | San Francisco |
 | Dec 09 20:55 | P3 | Datavant | [Strategy & Operations Analyst](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5461731008) | Remote - United States |
 | Dec 09 21:00 | P2 | SOSi | [DoD Skillbridge Deputy Program Manager](https://jobs.smartrecruiters.com/SOSi1/3743990017336236) | Reston, VA, United States |
-| Dec 09 20:50 | P3 | Bjakcareer | [Business Operations Associate](https://jobs.ashbyhq.com/bjakcareer/591e0e27-2ade-46f1-896e-d199b6564040) | United States |
