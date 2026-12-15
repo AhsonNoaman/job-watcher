@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 17:30 | P2 | Corcept Therapeutics | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States |
+| Dec 15 17:30 | P2 | Corcept Therapeutics | [Emerging Markets Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | Redwood City, California, United States |
+| Dec 15 17:30 | P2 | Corcept Therapeutics | [Development Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) | Redwood City, California, United States |
 | Dec 15 17:17 | P3 | Kontakt | [Revenue Operations Associate](https://jobs.ashbyhq.com/kontakt/70bbdc9b-bb48-4f85-844d-359bf1d42e91) | New York City |
 | Dec 15 17:09 | P2 | Bestow | [Business Operations and AI Intern](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) | Dallas, TX |
 | Dec 15 16:33 | P3 | Mackenzie Investments | [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | Montreal, QC, Canada |
@@ -199,6 +202,3 @@
 | Dec 10 07:08 | P2 | Racetrac | [Category Management Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Category-Management-Intern_R10021051) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 10 06:00 | P2 | Spscommerce | [Associate Product Manager](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) | US AR Rogers Office |
 | Dec 10 04:51 | P3 | Arcis | [Ascend with Arcis Rotational Associate](https://arcis.wd12.myworkdayjobs.com/extna/job/Arcis-Golf---Corporate-Office---Dallas-TX/Ascend-with-Arcis-Rotational-Associate_R17782-1) | Arcis Golf - Corporate Office - Dallas, TX |
-| Dec 10 03:42 | P2 | Saputo | [Intern, Project Management](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Laurent-QC/Intern--Project-Management_JR68940-1) | Saint-Laurent, QC |
-| Dec 10 03:05 | P3 | Shopback | [Creator Partnerships Intern](https://jobs.lever.co/shopback-2/2a3be9ea-2a0a-447c-80be-34321bb74ccd) | Texas, United States |
-| Dec 10 02:34 | P3 | Conagrabrands | [Media Trading Analyst](https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/Chicago-Illinois/Media-Trading-Analyst_Req-041467) | Chicago, Illinois |
