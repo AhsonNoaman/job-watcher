@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
+| Dec 15 19:54 | P2 | Caterpillar | [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) | Nashville, TN |
+| Dec 15 19:54 | P2 | GE Vernova | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Schenectady, NY |
 | Dec 15 19:40 | P2 | Spoton | [Associate Product Manager-Menus](https://jobs.ashbyhq.com/spoton/3444e76f-dcd5-4768-a09b-e25e18a985c5) | Chicago, IL / New York, NY / Austin, TX |
 | Dec 15 19:24 | P3 | Bfsaul | [Investment Intern (Summer 2027)](https://jobs.lever.co/bfsaul/4b833ebc-24a2-4366-b8af-7fda425414ac) | Bethesda, Maryland |
 | Dec 15 19:07 | P2 | AECOM | [Risk Management Intern](https://jobs.smartrecruiters.com/aecom2/744000167290089) | New York, NY, United States |
@@ -199,6 +202,3 @@
 | Dec 11 01:36 | P2 | Zebra Technologies | [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Holtsville, NY |
 | Dec 11 01:39 | P1 | Sunlife | [Student, Office of the President (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685) | Toronto, Ontario |
 | Dec 11 01:32 | P1 | Lucid Motors | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA |
-| Dec 11 01:36 | P1 | Galaxy | [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) | NYC |
-| Dec 10 15:14 | P2 | Charles IT | [Office Operations Intern](https://apply.workable.com/j/4FDD4BA6DD) | Middletown, CT, US |
-| Dec 10 14:45 | P3 | NC | [Assisted Living Surveyor/Generalist](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Assisted-Living-Surveyor-Generalist_JR-130327) | Wake County, NC |
