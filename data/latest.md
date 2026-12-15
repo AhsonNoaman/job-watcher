@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 04:19 | P3 | WYND | [Coordinator I, Business Operations](https://wynd.wd5.myworkdayjobs.com/external/job/San-Diego-area/Coordinator-I--Business-Operations_R-133314) | San Diego area |
 | Dec 15 03:50 | P3 | Buildkite | [GTM & Sales Development Specialist](https://job-boards.greenhouse.io/buildkite/jobs/5510920008) | United States - West Coast |
 | Dec 15 03:21 | P3 | Jobgether | [Go-to-Market Specialist (GTM)](https://jobs.lever.co/jobgether/e18e0d10-f3a8-402e-ad73-82d9613fd723) | Canada |
 | Dec 15 03:12 | P3 | Jobgether | [Strategy Account Coordinator](https://jobs.lever.co/jobgether/f7766067-c64c-481d-b3df-3aca6aba2778) | Canada |
@@ -201,4 +202,3 @@
 | Dec 09 20:55 | P3 | Datavant | [Strategy & Operations Analyst](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5461731008) | Remote - United States |
 | Dec 09 21:00 | P2 | SOSi | [DoD Skillbridge Deputy Program Manager](https://jobs.smartrecruiters.com/SOSi1/3743990017336236) | Reston, VA, United States |
 | Dec 09 20:50 | P3 | Bjakcareer | [Business Operations Associate](https://jobs.ashbyhq.com/bjakcareer/591e0e27-2ade-46f1-896e-d199b6564040) | United States |
-| Dec 09 20:45 | P3 | Oxfam America | [Institutional Fundraising and Partnerships Intern](https://jobs.smartrecruiters.com/OxfamAmerica2/744000165845470) | Washington, DC, United States |
