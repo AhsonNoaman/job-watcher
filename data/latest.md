@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 03:21 | P3 | Jobgether | [Go-to-Market Specialist (GTM)](https://jobs.lever.co/jobgether/e18e0d10-f3a8-402e-ad73-82d9613fd723) | Canada |
 | Dec 15 03:12 | P3 | Jobgether | [Strategy Account Coordinator](https://jobs.lever.co/jobgether/f7766067-c64c-481d-b3df-3aca6aba2778) | Canada |
 | Dec 15 03:11 | P3 | Empower | [Client Experience Specialist - Personal Strategy](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Client-Experience-Specialist---Personal-Strategy_R0062971) | Nationwide Remote |
 | Dec 15 03:09 | P3 | Celestica | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 09 20:50 | P3 | Bjakcareer | [Business Operations Associate](https://jobs.ashbyhq.com/bjakcareer/591e0e27-2ade-46f1-896e-d199b6564040) | United States |
 | Dec 09 20:45 | P3 | Oxfam America | [Institutional Fundraising and Partnerships Intern](https://jobs.smartrecruiters.com/OxfamAmerica2/744000165845470) | Washington, DC, United States |
 | Dec 09 20:37 | P3 | Lifted, an Upwork Company™ | [Office Services Generalist](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017329806) | New York, NY, United States |
-| Dec 09 20:37 | P3 | Bertelsmann-Jobs | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/bertelsmann-jobs/744000166292449) | Morrisville, North Carolina (NC), United States |
