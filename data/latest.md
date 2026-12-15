@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 17:35 | P2 | Centene | [Quality Strategy Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Quality-Strategy-Undergraduate-Summer-Intern_1667826) | Remote-MO |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Emerging Markets Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | Redwood City, California, United States |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Development Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) | Redwood City, California, United States |
@@ -201,4 +202,3 @@
 | Dec 10 07:08 | P3 | Acehardware | [Supply Chain Process Intern (Summer 2027)](https://acehardware.wd1.myworkdayjobs.com/external/job/CA---Visalia/Supply-Chain-Process-Intern--Summer-2027-_REQ-35205) | CA - Visalia |
 | Dec 10 07:08 | P2 | Racetrac | [Category Management Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Category-Management-Intern_R10021051) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 10 06:00 | P2 | Spscommerce | [Associate Product Manager](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) | US AR Rogers Office |
-| Dec 10 04:51 | P3 | Arcis | [Ascend with Arcis Rotational Associate](https://arcis.wd12.myworkdayjobs.com/extna/job/Arcis-Golf---Corporate-Office---Dallas-TX/Ascend-with-Arcis-Rotational-Associate_R17782-1) | Arcis Golf - Corporate Office - Dallas, TX |
