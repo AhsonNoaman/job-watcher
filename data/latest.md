@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 18:49 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Toronto/ASSOCIATE--GROWTH---TRANSITION-CAPITAL_R-8587) | Toronto |
+| Dec 15 18:47 | P3 | Eventellect | [Analyst, Execution Strategy](https://apply.workable.com/j/6F62D1FA4B) | Houston, TX, US |
+| Dec 15 18:46 | P3 | CesiumAstro | [Strategy Analyst](https://jobs.lever.co/CesiumAstro/23873935-7bc5-458f-8328-69f204ce2418) | Austin, TX |
+| Dec 15 18:49 | P2 | SEC | [Product Management Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 17:35 | P2 | Centene | [Quality Strategy Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Quality-Strategy-Undergraduate-Summer-Intern_1667826) | Remote-MO |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Emerging Markets Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | Redwood City, California, United States |
@@ -198,7 +202,3 @@
 | Dec 10 10:35 | P2 | NC | [DNCR Risk and Resilience Assessment Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676) | Wake County, NC |
 | Dec 10 10:35 | P2 | NC | [Museum Operations Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Museum-Operations-Intern_JR-129783) |  |
 | Dec 10 08:17 | P3 | Jbhunt | [Operations Internship, January 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Richmond-VA---Emerywood-Pkwy/Operations-Internship--January-2027_00655347) | Richmond, VA - Emerywood Pkwy |
-| Dec 10 07:08 | P3 | Oshkoshcorporation | [Global Procurement & Supply Chain Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Global-Procurement---Supply-Chain-Intern_R50270) | Oshkosh, Wisconsin, United States |
-| Dec 10 07:08 | P3 | Acehardware | [Supply Chain Process Intern (Summer 2027)](https://acehardware.wd1.myworkdayjobs.com/external/job/CA---Visalia/Supply-Chain-Process-Intern--Summer-2027-_REQ-35205) | CA - Visalia |
-| Dec 10 07:08 | P2 | Racetrac | [Category Management Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Category-Management-Intern_R10021051) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
-| Dec 10 06:00 | P2 | Spscommerce | [Associate Product Manager](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Associate-Product-Manager_R-001618) | US AR Rogers Office |
