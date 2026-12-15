@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 22:09 | P3 | Cabotcorp | [Undergraduate Intern - Battery Materials](https://cabotcorp.wd12.myworkdayjobs.com/careers/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1) | Billerica, MA |
 | Dec 15 22:01 | P3 | Matia | [Business Operations Associate](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) | Miami |
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | UK / Remote |
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (LATAM)](https://jobs.ashbyhq.com/august/f2be9684-b215-4e70-b610-4f620232b576) | New York City |
@@ -201,4 +202,3 @@
 | Dec 11 01:39 | P2 | Maersk | [APM Terminals NextGen Tech - Technology & Innovation Talent Program](https://maersk.wd3.myworkdayjobs.com/apmt_careers/job/BRIJA01---Ipojuca---Estaleiro-Atlntico-Sul---Complexo-Industrial-Porturio-Gov-Eraldo-Gueiros-Suape---Ipojuca---PE/APM-Terminals-NextGen-Tech---Technology---Innovation-Talent-Program_R205201-1) | 2 Locations |
 | Dec 11 01:39 | P2 | Iheartmedia | [Digital Product Management Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758) | New York, NY (55th St) |
 | Dec 11 01:39 | P2 | Iheartmedia | [B2B Marketing Operations Intern](https://iheartmedia.wd5.myworkdayjobs.com/ihm_parttime_site/job/New-York-NY-55th-St/B2B-Marketing-Operations-Intern_Req39827-3) | New York, NY (55th St) |
-| Dec 11 01:39 | P2 | Athene | [Operations Analyst Intern](https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Operations-Analyst-Intern_R255241) | West Des Moines, Iowa |

@@ -5653,7 +5653,6 @@ surbanajurong|wd3|sj_careers
 surescripts|wd1|surescriptscareers
 suse|wd3|jobsatsuse
 svb|wd5|firstcitizensindia
-svb|wd5|svbank
 svha|wd3|broadbean_external
 svha|wd3|svha_svcs
 svha|wd3|svha_svha
