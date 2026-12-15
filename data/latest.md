@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 18:50 | P3 | Racetrac | [Supply Chain Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Supply-Chain-Intern_R10021027) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
+| Dec 15 18:50 | P3 | Racetrac | [Strategic Sourcing Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Strategic-Sourcing-Intern_R10021024) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 15 18:49 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Toronto/ASSOCIATE--GROWTH---TRANSITION-CAPITAL_R-8587) | Toronto |
 | Dec 15 18:47 | P3 | Eventellect | [Analyst, Execution Strategy](https://apply.workable.com/j/6F62D1FA4B) | Houston, TX, US |
 | Dec 15 18:46 | P3 | CesiumAstro | [Strategy Analyst](https://jobs.lever.co/CesiumAstro/23873935-7bc5-458f-8328-69f204ce2418) | Austin, TX |
@@ -200,5 +202,3 @@
 | Dec 10 14:04 | P2 | HP | [Strategy Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Strategy-Intern_UNI4673-1) | Spring, Texas, United States of America |
 | Dec 10 10:35 | P3 | NC | [Camp Fun and Logistics Internship](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Camp-Fun-and-Logistics-Internship_JR-129610) | Wake County, NC |
 | Dec 10 10:35 | P2 | NC | [DNCR Risk and Resilience Assessment Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/DNCR-Risk-and-Resilience-Assessment-Intern_JR-129676) | Wake County, NC |
-| Dec 10 10:35 | P2 | NC | [Museum Operations Intern](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Museum-Operations-Intern_JR-129783) |  |
-| Dec 10 08:17 | P3 | Jbhunt | [Operations Internship, January 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Richmond-VA---Emerywood-Pkwy/Operations-Internship--January-2027_00655347) | Richmond, VA - Emerywood Pkwy |
