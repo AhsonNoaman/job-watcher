@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
 | Dec 15 19:54 | P2 | Caterpillar | [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) | Nashville, TN |
 | Dec 15 19:54 | P2 | GE Vernova | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Schenectady, NY |
@@ -201,4 +202,3 @@
 | Dec 11 01:36 | P2 | Royal Bank of Canada | [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) | Toronto, ON, Canada / Halifax Regional Municipalit |
 | Dec 11 01:36 | P2 | Zebra Technologies | [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Holtsville, NY |
 | Dec 11 01:39 | P1 | Sunlife | [Student, Office of the President (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Office-of-the-President--Summer-2027-_JR00129685) | Toronto, Ontario |
-| Dec 11 01:32 | P1 | Lucid Motors | [Intern, ADAS Product Benchmarking & Analytics, Summer 2027](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | Newark, CA |
