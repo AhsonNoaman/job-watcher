@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 20:52 | P3 | Samsung Research America Internship | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View,  CA, USA |
 | Dec 15 20:39 | P3 | AVAV | [People & Culture Generalist](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/People---Culture-Generalist_9621) | Albuquerque, NM |
 | Dec 15 20:47 | P2 | Handshake | [Data Partnerships Associate, Generalist](https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc) | Nashville, TN |
 | Dec 15 20:21 | P2 | AbbVie | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, United States |
@@ -201,4 +202,3 @@
 | Dec 11 01:39 | P2 | WGL | [AltaGas - 2027 Intern, Chief of Staff Office](https://wgl.wd5.myworkdayjobs.com/altagas/job/Calgary-AB/AltaGas---2027-Intern--Chief-of-Staff-Office_R7497) | Calgary, AB |
 | Dec 11 01:39 | P2 | Globalhr | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY B |
 | Dec 11 01:39 | P2 | Brkthru | [AI & Technology Strategy Intern - Spring 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4472930) | Not specified |
-| Dec 11 01:37 | P2 | Royal Electric | [Project Management Internship - Summer 2027](https://apply.workable.com/j/4820CC995B) | Denver, CO, US |
