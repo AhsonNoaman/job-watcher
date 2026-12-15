@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 19:24 | P3 | Bfsaul | [Investment Intern (Summer 2027)](https://jobs.lever.co/bfsaul/4b833ebc-24a2-4366-b8af-7fda425414ac) | Bethesda, Maryland |
 | Dec 15 19:07 | P2 | AECOM | [Risk Management Intern](https://jobs.smartrecruiters.com/aecom2/744000167290089) | New York, NY, United States |
 | Dec 15 18:50 | P3 | Racetrac | [Supply Chain Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Supply-Chain-Intern_R10021027) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 15 18:50 | P3 | Racetrac | [Strategic Sourcing Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Strategic-Sourcing-Intern_R10021024) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
@@ -201,4 +202,3 @@
 | Dec 10 15:14 | P2 | Charles IT | [Office Operations Intern](https://apply.workable.com/j/4FDD4BA6DD) | Middletown, CT, US |
 | Dec 10 14:45 | P3 | NC | [Assisted Living Surveyor/Generalist](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Assisted-Living-Surveyor-Generalist_JR-130327) | Wake County, NC |
 | Dec 10 14:04 | P2 | HP | [Strategy Intern](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Strategy-Intern_UNI4673-1) | Spring, Texas, United States of America |
-| Dec 10 10:35 | P3 | NC | [Camp Fun and Logistics Internship](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Camp-Fun-and-Logistics-Internship_JR-129610) | Wake County, NC |
