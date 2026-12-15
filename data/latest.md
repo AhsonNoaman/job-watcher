@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 10:09 | P3 | N8N | [Deployment Strategist / Remote / US East Coast](https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a) | Massachusetts, United States / California, United  |
 | Dec 15 07:39 | P3 | Donaldson | [Supply Chain Intern](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Dixon-IL-USA/Supply-Chain-Intern_JR-27951) | Dixon, IL (USA) |
 | Dec 15 07:39 | P3 | Americanfidelity | [Product Strategy Analyst I](https://americanfidelity.wd5.myworkdayjobs.com/external/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178) | Oklahoma City, Oklahoma |
 | Dec 15 07:39 | P3 | RYAN | [Summer 2027 Intern, Business Solutions](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020812-1) | Plano TX |
@@ -201,4 +202,3 @@
 | Dec 10 00:14 | P3 | Baird | [Finance Data & Analytics Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) | Milwaukee, WI |
 | Dec 09 22:32 | P3 | Code Metal | [Deployment Strategist - Army](https://jobs.ashbyhq.com/code-metal/abc29e4e-1e16-4337-a2f3-649c1dd99ee2) | Washington DC Office / Remote |
 | Dec 09 22:27 | P3 | Orchard | [Brokerage Growth Associate](https://job-boards.greenhouse.io/orchard/jobs/8979983002) | Remote, United States |
-| Dec 09 21:26 | P3 | The Health Management Academy | [Research Analyst, Strategy Catalyst](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5507109008) | Arlington, VA |
