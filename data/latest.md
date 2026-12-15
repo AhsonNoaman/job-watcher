@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 03:12 | P3 | Jobgether | [Strategy Account Coordinator](https://jobs.lever.co/jobgether/f7766067-c64c-481d-b3df-3aca6aba2778) | Canada |
 | Dec 15 03:11 | P3 | Empower | [Client Experience Specialist - Personal Strategy](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Client-Experience-Specialist---Personal-Strategy_R0062971) | Nationwide Remote |
 | Dec 15 03:09 | P3 | Celestica | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto, ON, Canada |
 | Dec 15 03:09 | P2 | Carnival Corporation | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Fort Lauderdale, FL |
@@ -201,4 +202,3 @@
 | Dec 09 20:45 | P3 | Oxfam America | [Institutional Fundraising and Partnerships Intern](https://jobs.smartrecruiters.com/OxfamAmerica2/744000165845470) | Washington, DC, United States |
 | Dec 09 20:37 | P3 | Lifted, an Upwork Company™ | [Office Services Generalist](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017329806) | New York, NY, United States |
 | Dec 09 20:37 | P3 | Bertelsmann-Jobs | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/bertelsmann-jobs/744000166292449) | Morrisville, North Carolina (NC), United States |
-| Dec 09 20:31 | P2 | Navan | [Revenue Operations Analyst](https://navan.com/careers/openings?gh_jid=8468672) | New York, NY |
