@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 15 20:39 | P3 | AVAV | [People & Culture Generalist](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/People---Culture-Generalist_9621) | Albuquerque, NM |
+| Dec 15 20:47 | P2 | Handshake | [Data Partnerships Associate, Generalist](https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc) | Nashville, TN |
 | Dec 15 20:21 | P2 | AbbVie | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, United States |
 | Dec 15 20:12 | P3 | Voldex | [3D Art Generalist - Brookhaven](https://jobs.ashbyhq.com/voldex/dfe89ccb-1873-4fb5-af16-33fa6eeb12ef) | Remote - Canada / Remote - Philippines / Remote -  |
 | Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
@@ -200,5 +202,3 @@
 | Dec 11 01:39 | P2 | Globalhr | [Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Integrated-Surface-Sensors---Product-Management-Intern--Summer-2027-_01893751) | US-MA-TEWKSBURY-TB2 ~ 50 Apple Hill Dr ~ SUDBURY B |
 | Dec 11 01:39 | P2 | Brkthru | [AI & Technology Strategy Intern - Spring 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4472930) | Not specified |
 | Dec 11 01:37 | P2 | Royal Electric | [Project Management Internship - Summer 2027](https://apply.workable.com/j/4820CC995B) | Denver, CO, US |
-| Dec 11 01:36 | P2 | UMB | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City, MO |
-| Dec 11 01:36 | P2 | Royal Bank of Canada | [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) | Toronto, ON, Canada / Halifax Regional Municipalit |
