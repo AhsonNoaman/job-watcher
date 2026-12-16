@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 03:45 | P3 | SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://swbc.wd1.myworkdayjobs.com/informationtechnology/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917) | San Antonio, TX |
+| Dec 16 03:43 | P2 | Cheiron | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA |
 | Dec 16 02:38 | P2 | Westernunion | [Associate Product Manager](https://westernunion.wd5.myworkdayjobs.com/westernunionjobs/job/USA---CO---Denver/Associate-Product-Manager_JR0132190) | USA - CO - Denver |
 | Dec 16 02:36 | P1 | NVIDIA | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada / Santa Clara, CA / United States |
 | Dec 16 01:36 | P3 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Philadelphia, Pennsylvania, United States |
@@ -200,5 +202,3 @@
 | Dec 11 01:39 | P3 | Bgcokanagan | [Restorative Justice Worker (Special Projects)](https://bgcokanagan.bamboohr.com/careers/1166) | Kelowna, British Columbia |
 | Dec 11 01:32 | P3 | Menasha | [Supply Chain Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1) | Neenah, Wisconsin |
 | Dec 11 01:32 | P3 | Menasha | [Finance Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Finance-Intern_R16484) | Neenah, Wisconsin |
-| Dec 11 01:39 | P3 | Nature | [LAR Public Fundraising Strategy and Business Development Specialist](https://nature.wd108.myworkdayjobs.com/externalcareers/job/Remote-Argentina/LAR-Public-Fundraising-Strategy-and-Business-Development-Specialist_JR104551) | 8 Locations |
-| Dec 11 01:39 | P3 | Albanymed | [OBGYN Generalist Attending, Albany](https://albanymed.wd5.myworkdayjobs.com/albany_med/job/391-Myrtle-Avenue-Albany-NY-12208/OBGYN-Generalist-Attending--Albany_71671) | 391 Myrtle Avenue Albany, NY 12208 |
