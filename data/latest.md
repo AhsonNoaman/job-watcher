@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 19:46 | P3 | Nextiva | [XBert AI Customer Expansion Sales Specialist](https://www.nextiva.com/company/careers-listing?gh_jid=8985777002) | Scottsdale, Onsite |
 | Dec 16 19:40 | P2 | Modal | [GTM Associate](https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281) | New York |
 | Dec 16 19:07 | P3 | Go Augment | [Special Projects, Manufacturers](https://jobs.ashbyhq.com/go-augment/5dd09730-6be8-4952-865e-14fbcb6af71c) | United States |
 | Dec 16 18:59 | P1 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, |
@@ -201,4 +202,3 @@
 | Dec 11 04:02 | P3 | Directsupply | [Business Development Sales Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Business-Development-Sales-Intern_REQ-2026-2658-1) | Milwaukee, WI |
 | Dec 11 02:49 | P3 | hermeneutic research | [Crypto Trading Operations Associate](https://apply.workable.com/j/023E57D07F) | US |
 | Dec 11 02:49 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/DFA9BBC554) | Scottsdale, AZ, US |
-| Dec 11 02:48 | P2 | Goodie Ai | [Growth Marketing Intern](https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a) | New York City |
