@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 06:57 | P3 | Endava | [Data Analyst (Product Operations Analyst)](https://jobs.smartrecruiters.com/Endava/744000167236956) | Colorado, , United States |
 | Dec 16 03:54 | P3 | Jobgether | [3D Art Generalist - Brookhaven](https://jobs.lever.co/jobgether/bdfddce4-b518-4e78-95df-5515788961ca) | Canada |
 | Dec 16 03:45 | P3 | SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://swbc.wd1.myworkdayjobs.com/informationtechnology/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917) | San Antonio, TX |
 | Dec 16 03:43 | P2 | Cheiron | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA |
@@ -201,4 +202,3 @@
 | Dec 11 01:39 | P3 | Cranecompany | [Procurement Specialist - Strategy](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Burbank-California/Procurement-Specialist---Strategy_JR102908) | Burbank, California |
 | Dec 11 01:39 | P3 | Cochlear | [Market Development & Growth Specialist](https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/US-Lone-Tree/Market-Development---Growth-Specialist_R-624356) | US Lone Tree |
 | Dec 11 01:39 | P3 | Bgcokanagan | [Restorative Justice Worker (Special Projects)](https://bgcokanagan.bamboohr.com/careers/1166) | Kelowna, British Columbia |
-| Dec 11 01:32 | P3 | Menasha | [Supply Chain Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1) | Neenah, Wisconsin |
