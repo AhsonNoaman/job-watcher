@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 23:34 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL - Calgary, Edmonton, and Winnipeg](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Calgary/ASSOCIATE--GROWTH---TRANSITION-CAPITAL---Calgary--Edmonton--and-Winnipeg_R-8289-1) | 3 Locations |
 | Dec 16 22:44 | P1 | Manulife | [Associate Product Manager](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/Associate-Product-Manager_JR26121074-1) | 2 Locations |
 | Dec 16 22:40 | P3 | Nourish | [Provider Growth Associate](https://job-boards.greenhouse.io/usenourish/jobs/5491806008) | New York, NY or Remote |
 | Dec 16 22:43 | P3 | Alliancedata | [Intern - Client Partnerships](https://alliancedata.wd5.myworkdayjobs.com/comenitybanks/job/Columbus-OH/Intern---Client-Partnerships_R1013434) | Columbus, OH |
@@ -201,4 +202,3 @@
 | Dec 11 22:48 | P3 | JazzX AI | [GTM Associate](https://job-boards.greenhouse.io/jazzx-ai/jobs/5509320008) | Remote, US |
 | Dec 11 22:48 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX West](https://www.carvana.com/careers/apply?gh_jid=8477789) | Tolleson, AZ |
 | Dec 11 22:48 | P2 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA |
-| Dec 11 21:41 | P3 | Valsoft Corporation | [Integration Analyst Intern - Finance Systems (Co-op)](https://apply.workable.com/j/658D76B5D5) | Montreal, QC, CA |
