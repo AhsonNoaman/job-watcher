@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 10:54 | P3 | Jobgether | [Go-to-Market Strategist, Agentic Marketing](https://jobs.lever.co/jobgether/44fb72f3-e0a0-4c96-beb1-51e5795758f1) | Canada |
 | Dec 16 09:13 | P3 | Jobgether | [Customer Service, Commercial Operations Portal Specialist](https://jobs.lever.co/jobgether/446e96bc-05bb-4e96-b915-fbae829c71eb) | US |
 | Dec 16 06:57 | P3 | Endava | [Data Analyst (Product Operations Analyst)](https://jobs.smartrecruiters.com/Endava/744000167236956) | Colorado, , United States |
 | Dec 16 03:54 | P3 | Jobgether | [3D Art Generalist - Brookhaven](https://jobs.lever.co/jobgether/bdfddce4-b518-4e78-95df-5515788961ca) | Canada |
@@ -201,4 +202,3 @@
 | Dec 11 01:39 | P3 | MDLZ | [Corporate Finance Intern](https://mdlz.wd3.myworkdayjobs.com/external/job/East-Hanover-New-Jersey-United-States/Corporate-Finance-Intern_R-175404-1) | East Hanover, New Jersey, United States |
 | Dec 11 01:34 | P3 | Major League Baseball | [Intern, Operations](https://www.mlb.com/careers/jobs/league?gh_jid=8470643) | Vero Beach, Florida |
 | Dec 11 01:39 | P3 | Cranecompany | [Procurement Specialist - Strategy](https://cranecompany.wd5.myworkdayjobs.com/careers/job/Burbank-California/Procurement-Specialist---Strategy_JR102908) | Burbank, California |
-| Dec 11 01:39 | P3 | Cochlear | [Market Development & Growth Specialist](https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/US-Lone-Tree/Market-Development---Growth-Specialist_R-624356) | US Lone Tree |
