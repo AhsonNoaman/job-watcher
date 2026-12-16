@@ -2,6 +2,12 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 01:16 | P3 | Oneacadiana | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana |
+| Dec 16 01:16 | P3 | Invenergyllc | [Intern, Treasury](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Treasury_R11886) | Chicago, IL |
+| Dec 16 01:16 | P3 | Blueowl | [Blue Owl Technology Solutions, Technology Growth Investing, Associate](https://blueowl.wd1.myworkdayjobs.com/blueowl/job/Menlo-Park-CA/Blue-Owl-Technology-Solutions--Technology-Growth-Investing--Associate_R-102504-1) | Menlo Park, CA |
+| Dec 16 01:16 | P3 | MTJF | [Summer Business Intern](https://mtjf.bamboohr.com/careers/232) | Strathmore, Alberta |
+| Dec 16 01:16 | P3 | Barings | [Private Equity Solutions Summer Internship](https://barings.wd1.myworkdayjobs.com/barings/job/Charlotte--NC-United-States/Private-Equity-Solutions-Summer-Internship_JR_006689) | Charlotte,  NC, United States |
+| Dec 16 01:16 | P3 | Affiniuscapital | [2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
 | Dec 16 00:25 | P3 | Procore | [Pricing Strategy Analyst (Remote)](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---New-York/Pricing-Strategy-Analyst_R0018916) | US - New York |
 | Dec 16 00:23 | P3 | Pacific Northwest National Laboratory | [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) | Seattle, WA / Richland, WA |
 | Dec 15 23:42 | P3 | LLNL | [Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017471976) | Livermore, CA, United States |
@@ -196,9 +202,3 @@
 | Dec 11 01:39 | P3 | Allegion | [Summer Intern - Product Marketing - Mobile Credentials and Partner Solutions](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Golden-CO/Summer-Intern---Product-Marketing---Mobile-Credentials-and-Partner-Solutions_JR37542) | 2 Locations |
 | Dec 11 01:36 | P3 | Royal Bank of Canada | [Technology & Operations Co-op - Technical Systems Analyst](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) | Toronto, ON, Canada |
 | Dec 11 01:36 | P3 | Mackenzie Investments | [Global Macro Research Analyst Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Ontario, Canada |
-| Dec 11 01:39 | P3 | Cornerstonefader | [FADER Intern – Brand Partnerships (Spring 2027)](https://cornerstonefader.bamboohr.com/careers/28) | Brooklyn, New York |
-| Dec 11 01:39 | P3 | CBOE | [Equities Rotational Internship Program](https://cboe.wd1.myworkdayjobs.com/external_career_cboe/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903) | New York, NY |
-| Dec 11 01:32 | P3 | Menasha | [Logistics Intern 2027](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Logistics-Intern-2027_R16489) | 2 Locations |
-| Dec 11 01:39 | P2 | Whisker | [AI Strategy & Implementation Intern, Office of the CEO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4721693) | Auburn Hills, MI |
-| Dec 11 01:39 | P2 | Twelvenyc | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York |
-| Dec 11 01:39 | P2 | Travelpro Products, Inc. | [Associate Product Manager- Consumer Products](https://recruiting.paylocity.com/recruiting/Jobs/Details/4581068) | BOCA RATON, FL |
