@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 22:44 | P1 | Manulife | [Associate Product Manager](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/Associate-Product-Manager_JR26121074-1) | 2 Locations |
 | Dec 16 22:40 | P3 | Nourish | [Provider Growth Associate](https://job-boards.greenhouse.io/usenourish/jobs/5491806008) | New York, NY or Remote |
 | Dec 16 22:43 | P3 | Alliancedata | [Intern - Client Partnerships](https://alliancedata.wd5.myworkdayjobs.com/comenitybanks/job/Columbus-OH/Intern---Client-Partnerships_R1013434) | Columbus, OH |
 | Dec 16 22:43 | P1 | Micron | [New College Grad - Project Manager, GP CHIPS COMPLIANCE](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---North-Office/New-College-Grad---Project-Manager--GP-CHIPS-COMPLIANCE_JR117978) | Boise, ID - North Office |
@@ -201,4 +202,3 @@
 | Dec 11 22:48 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX West](https://www.carvana.com/careers/apply?gh_jid=8477789) | Tolleson, AZ |
 | Dec 11 22:48 | P2 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA |
 | Dec 11 21:41 | P3 | Valsoft Corporation | [Integration Analyst Intern - Finance Systems (Co-op)](https://apply.workable.com/j/658D76B5D5) | Montreal, QC, CA |
-| Dec 11 21:30 | P3 | Integrabeauty | [Growth Marketing Media Strategist (On-Site)](https://jobs.lever.co/integrabeauty/52a908ce-5d06-4917-bb70-5ada8c5efde0) | Dania Beach, Florida |
