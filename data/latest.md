@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 13:48 | P3 | Highmarkhealth | [Associate Strategy Analyst - Engen](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836) | Pittsburgh PA, 15222, PAP, Penn Avenue Place |
 | Dec 16 12:41 | P2 | Thomson Reuters | [Associate Product Manager](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Chile-Santiago/Associate-Product-Manager_JREQ206675) |  |
 | Dec 16 11:34 | P3 | Yeticoolers | [Technology Business Analyst Intern](https://yeticoolers.wd5.myworkdayjobs.com/yeti/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563) | Austin, Texas |
 | Dec 16 11:34 | P3 | DTNA | [Aftermarket Procurement Intern](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Aftermarket-Procurement-Intern_DT-21103) | Portland, OR US |
@@ -201,4 +202,3 @@
 | Dec 11 01:42 | P3 | Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |
 | Dec 11 01:42 | P3 | Lithic | [Business Operations Associate, Privacy.com](https://job-boards.greenhouse.io/lithic/jobs/6288887004) | New York, New York, United States |
 | Dec 11 01:39 | P3 | Wfscorp | [Finance Intern](https://wfscorp.wd5.myworkdayjobs.com/wfscareers/job/HOUSTON-TX-Remote/Finance-Intern_R23231) | HOUSTON, TX (Remote) |
-| Dec 11 01:39 | P3 | Werner | [Supply Chain Management Intern](https://werner.wd501.myworkdayjobs.com/werner/job/Portland-TN/Transportation-Management-Intern_JR23733) | Portland, TN |
