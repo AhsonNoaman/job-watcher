@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 17:09 | P3 | AERO | [2027 Space Industry Market & Business Analyst Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Space-Industry-Market---Business-Analyst-Graduate-Intern_R017491) | 2 Locations |
+| Dec 16 17:07 | P2 | T-Mobile | [AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) | Bellevue, WA |
+| Dec 16 17:09 | P2 | AERO | [2027 Space Policy and Strategy Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370) | Crystal City, VA |
+| Dec 16 17:07 | P2 | CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote in USA |
 | Dec 16 16:55 | P3 | Oshkoshcorporation | [Strategic Sourcing Supply Chain Intern (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756) | Appleton, Wisconsin, United States |
 | Dec 16 15:55 | P1 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations |
 | Dec 16 14:55 | P3 | NREL | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/nlr/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO |
@@ -198,7 +202,3 @@
 | Dec 11 02:11 | P3 | bet365 | [Product Analyst](https://jobs.smartrecruiters.com/Bet3651/744000166478426) | Denver, Colorado, United States |
 | Dec 11 02:11 | P3 | Vocca | [Founding AI Deployment Strategist - US Market - $100-150k OTE + Equity](https://jobs.ashbyhq.com/vocca/ec7643d2-4a94-4371-b72c-4597f0be44c4) | New York |
 | Dec 11 02:06 | P3 | Privacy | [Business Operations Associate](https://job-boards.greenhouse.io/privacy/jobs/6288884004) | New York |
-| Dec 11 01:58 | P3 | Barbarian | [Growth and Marketing Coordinator](https://job-boards.greenhouse.io/barbarian/jobs/8457105) | New York |
-| Dec 11 01:56 | P2 | Saputo | [Intern, Sales Operations and Analyst](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Port-Coquitlam-BC/_JR68961) | Port Coquitlam, BC |
-| Dec 11 01:50 | P3 | Zeneducate | [Junior Revenue Operations Associate](https://jobs.lever.co/zeneducate/78856ed1-f479-4d6a-b63b-e6edefb2d8ce) | Vancouver |
-| Dec 11 01:47 | P3 | Judgmentlabs | [Founding GTM Associate](https://jobs.ashbyhq.com/judgmentlabs/07df660d-4aec-41d8-9e3d-d00b0d262d6c) | San Francisco |
