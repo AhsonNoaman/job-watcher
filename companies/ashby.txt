@@ -524,7 +524,6 @@ cargado
 cargo-one
 CARIAN
 caribou
-carnot-ai
 cartesia
 caruso
 Carwow
