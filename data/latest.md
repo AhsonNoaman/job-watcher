@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 19:40 | P2 | Modal | [GTM Associate](https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281) | New York |
 | Dec 16 19:07 | P3 | Go Augment | [Special Projects, Manufacturers](https://jobs.ashbyhq.com/go-augment/5dd09730-6be8-4952-865e-14fbcb6af71c) | United States |
 | Dec 16 18:59 | P1 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, |
 | Dec 16 17:09 | P3 | AERO | [2027 Space Industry Market & Business Analyst Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Space-Industry-Market---Business-Analyst-Graduate-Intern_R017491) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 11 02:49 | P3 | hermeneutic research | [Crypto Trading Operations Associate](https://apply.workable.com/j/023E57D07F) | US |
 | Dec 11 02:49 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/DFA9BBC554) | Scottsdale, AZ, US |
 | Dec 11 02:48 | P2 | Goodie Ai | [Growth Marketing Intern](https://jobs.ashbyhq.com/goodie-ai/e5761c53-41cc-42ee-bf6a-6029b643604a) | New York City |
-| Dec 11 02:11 | P3 | bet365 | [Product Analyst](https://jobs.smartrecruiters.com/Bet3651/744000166478426) | Denver, Colorado, United States |
