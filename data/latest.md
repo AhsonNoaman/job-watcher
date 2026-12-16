@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 21:35 | P3 | Milliman | [Product Analyst](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=8091571a-beb5-4212-a893-b26177f3af7f) | Seattle, WA |
+| Dec 16 21:35 | P3 | Coinflow | [Strategy & Operations Analyst, Bank Partnerships](https://jobs.ashbyhq.com/Coinflow/bc60e105-6cc5-4d56-8ee8-b071394378e2) | Chicago |
+| Dec 16 21:35 | P2 | Ulteig | [Product Management Intern](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) | San Diego, CA / United States |
+| Dec 16 21:33 | P2 | Point72 | [Product Strategy Associate](https://boards.greenhouse.io/point72/jobs/8981328002?gh_jid=8981328002) | New York, New York |
 | Dec 16 21:17 | P3 | Decilegroup | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793) | Remote |
 | Dec 16 21:12 | P3 | Robinhood | [Associate Product Manager](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | New York, NY |
 | Dec 16 21:04 | P2 | Thomson Reuters | [Associate Sales Specialist - MLF Growth Team](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Associate-Sales-Specialist---MLF-Growth-Team_JREQ204790) |  |
@@ -198,7 +202,3 @@
 | Dec 11 19:41 | P3 | Diamondfoundry | [EHS Generalist](https://jobs.lever.co/diamondfoundry/413a2195-5ada-4b6e-a9a8-d605f727745a) | Bay Area, California |
 | Dec 11 19:32 | P2 | ATOMS Careers page | [Operations Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980717002) | San Francisco, CA |
 | Dec 11 19:25 | P3 | Go Cloudforce | [Revenue Operations Specialist](https://jobs.lever.co/go-cloudforce/411b868b-a524-4338-9d99-f8593f731e68) | National Harbor, Maryland |
-| Dec 11 19:19 | P3 | talentpluto | [Founder's Associate](https://apply.workable.com/j/EBA18F7B54) | New York, NY, US |
-| Dec 11 19:16 | P2 | Atoms | [Operations Intern](https://job-boards.greenhouse.io/atoms/jobs/8980716002) | San Francisco, CA |
-| Dec 11 19:06 | P3 | QAD, Inc. | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/QADInc/744000166713810) | Atlanta, , United States |
-| Dec 11 17:56 | P3 | Privia Health | [Sales Strategy & Analytics Analyst](https://jobs.smartrecruiters.com/PriviaHealth/744000166711031) | Remote, USA, United States |
