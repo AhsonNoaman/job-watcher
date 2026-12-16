@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 21:17 | P3 | Decilegroup | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793) | Remote |
+| Dec 16 21:12 | P3 | Robinhood | [Associate Product Manager](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | New York, NY |
 | Dec 16 21:04 | P2 | Thomson Reuters | [Associate Sales Specialist - MLF Growth Team](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Associate-Sales-Specialist---MLF-Growth-Team_JREQ204790) |  |
 | Dec 16 20:59 | P3 | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 | Dec 16 20:46 | P3 | Alljoined | [Workplace & Operations Generalist](https://jobs.ashbyhq.com/alljoined/773e86c4-8eb3-4a93-9ba0-889ed12fe798) | San Francisco |
@@ -200,5 +202,3 @@
 | Dec 11 19:16 | P2 | Atoms | [Operations Intern](https://job-boards.greenhouse.io/atoms/jobs/8980716002) | San Francisco, CA |
 | Dec 11 19:06 | P3 | QAD, Inc. | [Revenue Operations Analyst](https://jobs.smartrecruiters.com/QADInc/744000166713810) | Atlanta, , United States |
 | Dec 11 17:56 | P3 | Privia Health | [Sales Strategy & Analytics Analyst](https://jobs.smartrecruiters.com/PriviaHealth/744000166711031) | Remote, USA, United States |
-| Dec 11 17:04 | P3 | Walker Sands | [GTM Strategist](https://walkersands.com/careers?gh_jid=8476886) | Remote |
-| Dec 11 16:59 | P2 | Elevance Health | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Atlanta, GA |
