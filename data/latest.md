@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 01:36 | P3 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Philadelphia, Pennsylvania, United States |
 | Dec 16 01:29 | P2 | QTS | [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Duluth, GA |
 | Dec 16 01:16 | P3 | Oneacadiana | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana |
 | Dec 16 01:16 | P3 | Invenergyllc | [Intern, Treasury](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Treasury_R11886) | Chicago, IL |
@@ -201,4 +202,3 @@
 | Dec 11 01:39 | P3 | Albanymed | [OBGYN Generalist Attending, Albany](https://albanymed.wd5.myworkdayjobs.com/albany_med/job/391-Myrtle-Avenue-Albany-NY-12208/OBGYN-Generalist-Attending--Albany_71671) | 391 Myrtle Avenue Albany, NY 12208 |
 | Dec 11 01:32 | P3 | Spscommerce | [Revenue Operations Analyst](https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-AR-Rogers-Office/Revenue-Operations-Analyst_R-001469) | US AR Rogers Office |
 | Dec 11 01:39 | P3 | Allegion | [Summer Intern - Product Marketing - Mobile Credentials and Partner Solutions](https://allegion.wd5.myworkdayjobs.com/earlytalent_careers/job/Golden-CO/Summer-Intern---Product-Marketing---Mobile-Credentials-and-Partner-Solutions_JR37542) | 2 Locations |
-| Dec 11 01:36 | P3 | Royal Bank of Canada | [Technology & Operations Co-op - Technical Systems Analyst](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814) | Toronto, ON, Canada |
