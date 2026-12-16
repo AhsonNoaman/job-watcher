@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 20:29 | P3 | talentpluto | [Strategy & Operations Associate](https://apply.workable.com/j/47B097CB3D) | New York, NY, US |
+| Dec 16 20:29 | P3 | OLI Systems | [Finance Summer Intern](https://apply.workable.com/j/159424EEC1) | Parsippany, NJ, US |
+| Dec 16 20:30 | P2 | Neogen | [EHS Internship - EHS Risk Mgt. & Compliance Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226) | Lansing, MI |
+| Dec 16 20:28 | P2 | Royal Bank of Canada | [2027 Capital Markets Intern - COO Group - Data Analyst](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) | Toronto, ON, Canada |
 | Dec 16 20:20 | P3 | Michels Corporation | [Business Operations Analyst - Michels Power Group, Inc.](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5078362101) | Neenah, WI |
 | Dec 16 20:15 | P2 | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
 | Dec 16 19:46 | P3 | Nextiva | [XBert AI Customer Expansion Sales Specialist](https://www.nextiva.com/company/careers-listing?gh_jid=8985777002) | Scottsdale, Onsite |
@@ -198,7 +202,3 @@
 | Dec 11 16:02 | P3 | Distro | [Revenue Operations Specialist (FMMT)](https://jobs.lever.co/distro/1e6857c2-f726-43c3-b8df-d709ea2bc6a0) | Duluth, Georgia |
 | Dec 11 15:57 | P2 | Cohere | [Revenue Operations Analyst, Reporting & Insights](https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29) | Toronto / Canada / United States |
 | Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Med Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166674149) | Chicago, IL, United States |
-| Dec 11 15:18 | P3 | Northwestern Memorial Healthcare | [Pre-Psychology Undergraduate Intern Program - Summer 2027](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166676280) | Chicago, IL, United States |
-| Dec 11 12:13 | P3 | Allianz | [Business Analyst Intern](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) | Richmond, VA |
-| Dec 11 12:13 | P3 | Allianz | [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) | Minneapolis, MN |
-| Dec 11 04:02 | P3 | Directsupply | [Business Development Sales Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Business-Development-Sales-Intern_REQ-2026-2658-1) | Milwaukee, WI |

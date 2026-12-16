@@ -4153,7 +4153,6 @@ mypath|wd1|mypathcareers
 myrayonieram|wd5|careers
 myview|wd3|careers
 myview|wd3|choice_properties_reit
-myview|wd3|fortinos_careers
 myview|wd3|george_weston
 myview|wd3|holt_renfrew_external_career_site
 myview|wd3|joe-fresh_careers_carrieres
