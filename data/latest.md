@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 20:20 | P3 | Michels Corporation | [Business Operations Analyst - Michels Power Group, Inc.](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5078362101) | Neenah, WI |
+| Dec 16 20:15 | P2 | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
 | Dec 16 19:46 | P3 | Nextiva | [XBert AI Customer Expansion Sales Specialist](https://www.nextiva.com/company/careers-listing?gh_jid=8985777002) | Scottsdale, Onsite |
 | Dec 16 19:40 | P2 | Modal | [GTM Associate](https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281) | New York |
 | Dec 16 19:07 | P3 | Go Augment | [Special Projects, Manufacturers](https://jobs.ashbyhq.com/go-augment/5dd09730-6be8-4952-865e-14fbcb6af71c) | United States |
@@ -200,5 +202,3 @@
 | Dec 11 12:13 | P3 | Allianz | [Business Analyst Intern](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) | Richmond, VA |
 | Dec 11 12:13 | P3 | Allianz | [AIM Investment Systems Analyst Intern](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) | Minneapolis, MN |
 | Dec 11 04:02 | P3 | Directsupply | [Business Development Sales Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Business-Development-Sales-Intern_REQ-2026-2658-1) | Milwaukee, WI |
-| Dec 11 02:49 | P3 | hermeneutic research | [Crypto Trading Operations Associate](https://apply.workable.com/j/023E57D07F) | US |
-| Dec 11 02:49 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/DFA9BBC554) | Scottsdale, AZ, US |
