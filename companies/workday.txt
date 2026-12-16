@@ -6158,7 +6158,6 @@ umd|wd1|umcp
 umd|wd1|umes
 umgc|wd1|umgc_careers
 umiami|wd1|broadbean_external
-umiami|wd1|umcareersite
 umiami|wd1|umcareerstaff
 umiami|wd1|umfaculty
 ummc|wd5|umccareers
