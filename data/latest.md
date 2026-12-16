@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 16:55 | P3 | Oshkoshcorporation | [Strategic Sourcing Supply Chain Intern (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756) | Appleton, Wisconsin, United States |
 | Dec 16 15:55 | P1 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations |
 | Dec 16 14:55 | P3 | NREL | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/nlr/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO |
 | Dec 16 13:48 | P3 | Highmarkhealth | [Associate Strategy Analyst - Engen](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836) | Pittsburgh PA, 15222, PAP, Penn Avenue Place |
@@ -201,4 +202,3 @@
 | Dec 11 01:56 | P2 | Saputo | [Intern, Sales Operations and Analyst](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Port-Coquitlam-BC/_JR68961) | Port Coquitlam, BC |
 | Dec 11 01:50 | P3 | Zeneducate | [Junior Revenue Operations Associate](https://jobs.lever.co/zeneducate/78856ed1-f479-4d6a-b63b-e6edefb2d8ce) | Vancouver |
 | Dec 11 01:47 | P3 | Judgmentlabs | [Founding GTM Associate](https://jobs.ashbyhq.com/judgmentlabs/07df660d-4aec-41d8-9e3d-d00b0d262d6c) | San Francisco |
-| Dec 11 01:42 | P3 | Legend Biotech US | [Commercial Intern](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | Bridgewater, New Jersey, United States |
