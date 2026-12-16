@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 00:25 | P3 | Procore | [Pricing Strategy Analyst (Remote)](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---New-York/Pricing-Strategy-Analyst_R0018916) | US - New York |
+| Dec 16 00:23 | P3 | Pacific Northwest National Laboratory | [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) | Seattle, WA / Richland, WA |
 | Dec 15 23:42 | P3 | LLNL | [Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017471976) | Livermore, CA, United States |
 | Dec 15 23:15 | P3 | Evolv Technologies Inc. | [Customer & Product Marketing Intern (Summer 27')](https://apply.workable.com/j/945B71A521) | Waltham, MA, US |
 | Dec 15 23:09 | P2 | Directsupply | [Category Management Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Category-Management-Intern_REQ-2026-2618) | Milwaukee, WI |
@@ -200,5 +202,3 @@
 | Dec 11 01:39 | P2 | Whisker | [AI Strategy & Implementation Intern, Office of the CEO](https://recruiting.paylocity.com/recruiting/Jobs/Details/4721693) | Auburn Hills, MI |
 | Dec 11 01:39 | P2 | Twelvenyc | [Product Intern, Retail Kitting](https://twelvenyc.bamboohr.com/careers/205) | Brooklyn, New York |
 | Dec 11 01:39 | P2 | Travelpro Products, Inc. | [Associate Product Manager- Consumer Products](https://recruiting.paylocity.com/recruiting/Jobs/Details/4581068) | BOCA RATON, FL |
-| Dec 11 01:39 | P2 | The Saint Paul Chamber Orchestra Society | [Orchestra Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4722451) | St. Paul, MN |
-| Dec 11 01:39 | P2 | MDLZ | [Logistics Operations Intern](https://mdlz.wd3.myworkdayjobs.com/external/job/Logistics-Branch---Fort-Worth-USA/Customer-Service-and-Logistics-Intern-_R-175412) | 2 Locations |
