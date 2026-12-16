@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 16 23:48 | P3 | Quilt Software | [Merchant Risk Analyst](https://apply.workable.com/j/EDE036DA90) | Provo, UT, US |
+| Dec 16 23:49 | P2 | Nationalindemnity | [Pricing Intern](https://nationalindemnity.wd5.myworkdayjobs.com/nico/job/Remote---Georgia/Pricing-Intern_R15039-1) | Remote - Georgia |
 | Dec 16 23:34 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL - Calgary, Edmonton, and Winnipeg](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Calgary/ASSOCIATE--GROWTH---TRANSITION-CAPITAL---Calgary--Edmonton--and-Winnipeg_R-8289-1) | 3 Locations |
 | Dec 16 22:44 | P1 | Manulife | [Associate Product Manager](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/Associate-Product-Manager_JR26121074-1) | 2 Locations |
 | Dec 16 22:40 | P3 | Nourish | [Provider Growth Associate](https://job-boards.greenhouse.io/usenourish/jobs/5491806008) | New York, NY or Remote |
@@ -200,5 +202,3 @@
 | Dec 11 23:16 | P3 | Leadbank | [Strategic Partnership Specialist](https://jobs.ashbyhq.com/leadbank/568a3a23-3c06-4508-a405-565207601f6f) | New York, NY; San Francisco, CA; Sunnyvale, CA (Hy |
 | Dec 11 23:01 | P3 | Indigo Books & Music | [Marketing Specialist - Special Projects (12 Month Contract)](https://jobs.smartrecruiters.com/IndigoBooksMusic/744000166741409) | Toronto, ON, Canada |
 | Dec 11 22:48 | P3 | JazzX AI | [GTM Associate](https://job-boards.greenhouse.io/jazzx-ai/jobs/5509320008) | Remote, US |
-| Dec 11 22:48 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX West](https://www.carvana.com/careers/apply?gh_jid=8477789) | Tolleson, AZ |
-| Dec 11 22:48 | P2 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA |
