@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 17:59 | P3 | Jbhunt | [Operations Internship Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Operations-Internship-Summer-2027_00656363) | 2 Locations |
+| Dec 17 17:58 | P2 | Planet | [Intern, Talent Management & Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | San Francisco, CA |
 | Dec 17 17:47 | P3 | Humana | [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) | Ohio |
 | Dec 17 17:47 | P2 | State Street | [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA |
 | Dec 17 17:47 | P2 | The Home Depot | [Business Operations & Management Intern](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) | Atlanta, GA |
@@ -200,5 +202,3 @@
 | Dec 14 09:05 | P3 | Weekday AI | [Go-to-Market Specialist (GTM)](https://apply.workable.com/j/9CD4051B61) | US |
 | Dec 14 09:04 | P3 | Royal Bank of Canada | [Technical Operations Co-op - PCO National Office](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) | Montreal, QC, Canada / Toronto, ON, Canada / Missi |
 | Dec 14 09:04 | P2 | Royal Bank of Canada | [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Toronto, ON, Canada |
-| Dec 14 01:21 | P3 | Connellypartners | [New Business Intern](https://connellypartners.bamboohr.com/careers/222) | Boston, Massachusetts |
-| Dec 14 01:21 | P3 | Columbiasportswearcompany | [IDR Marketing Generalist](https://columbiasportswearcompany.wd5.myworkdayjobs.com/columbia_career_site/job/Portland-Oregon-United-States-of-America/IDR-Marketing-Generalist_R-027320-1) | Portland, Oregon, United States of America |
