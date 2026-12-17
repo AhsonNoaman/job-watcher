@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 01:36 | P3 | CloudKitchens | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/css/jobs/8965764002) | San Francisco, CA |
 | Dec 17 01:15 | P3 | CIRI | [Intern- Finance](https://recruiting.paylocity.com/recruiting/Jobs/Details/4686022) | Bridgeport, CT |
 | Dec 17 01:15 | P3 | Cartech | [Operations Finance Intern](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) | Latrobe, PA |
 | Dec 17 01:15 | P2 | Hrone | [Project Management Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Project-Management-Intern_JR134745) | PAM-TONTITOWN, AR |
@@ -201,4 +202,3 @@
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Product Manager Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Toronto, ON, Canada |
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Mississauga, ON, Canada |
 | Dec 12 00:34 | P1 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |
-| Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754892) | Edinburg, TX, United States |
