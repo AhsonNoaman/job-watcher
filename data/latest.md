@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 21:10 | P2 | SciPlay | [Associate Product Manager](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) | Austin, TX |
+| Dec 17 21:10 | P2 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) | Westminster, CO |
+| Dec 17 21:10 | P2 | Major League Baseball | [Baseball Operations Intern - Development & Analysis](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) | Cleveland, OH |
+| Dec 17 21:10 | P2 | Resources for the Future | [Summer Research Intern - Building a Climate-Related Financial Risk Dashboard](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) | Washington, DC |
 | Dec 17 21:00 | P1 | Schonfeld | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Greenwich, Connecticut, United States |
 | Dec 17 20:26 | P2 | Peoplegrove | [Student Project Manager](https://jobs.lever.co/peoplegrove/c250dbe1-7e93-4042-ac17-a84a1a947ddb) | Remote |
 | Dec 17 20:03 | P3 | Prointegrate | [Generalist AI trainer](https://apply.workable.com/j/CE170C5367) | US |
@@ -198,7 +202,3 @@
 | Dec 14 17:09 | P2 | Crowe | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051) | 5 Locations |
 | Dec 14 17:09 | P2 | Crowe | [Risk Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052) | 7 Locations |
 | Dec 14 16:56 | P3 | Northmarq | [Investment Analyst - Commercial Real Estate Finance](https://job-boards.greenhouse.io/northmarq/jobs/5509954008) | Houston, Texas, United States |
-| Dec 14 16:56 | P3 | LevelTen Energy | [Customer Success Specialist, Renewals & Growth](https://job-boards.greenhouse.io/leveltenenergy/jobs/6236410004) | Denver, CO; Seattle, WA; Remote, US |
-| Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Remote / Guadalajara, Mexico / Mexico City, Mexico |
-| Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Canada](https://jobs.ashbyhq.com/axion/ffdbbb24-5aad-4a95-ac29-ec8ebc73e939) | Remote / Toronto, Canada / Montreal, Canada |
-| Dec 14 16:02 | P3 | Massachusetts Life Sciences Center | [Intern, Educational Partnerships and Workforce Investments Programs](https://apply.workable.com/j/289FA69208) | Waltham, MA, US |
