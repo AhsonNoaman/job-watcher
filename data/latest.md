@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 16:29 | P2 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |
 | Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
 | Dec 17 15:32 | P2 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) | Washington, DC, US |
 | Dec 17 15:25 | P3 | Clickhouse | [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) | United States |
@@ -201,4 +202,3 @@
 | Dec 13 22:47 | P3 | Ampersand | [Founder's Associate](https://jobs.ashbyhq.com/Ampersand/ce2a3514-1481-482e-88cd-4788294fc809) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
-| Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
