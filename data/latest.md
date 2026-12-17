@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 21:30 | P3 | Conetic Group | [Content Programming & Strategy Specialist](https://jobs.ashbyhq.com/conetic-group/941de48c-0dd7-47e2-981e-f280c766f05b) | Lisbon / Denmark / Singapore / New Zealand / Calif |
 | Dec 17 21:10 | P2 | SciPlay | [Associate Product Manager](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) | Austin, TX |
 | Dec 17 21:10 | P2 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) | Westminster, CO |
 | Dec 17 21:10 | P2 | Major League Baseball | [Baseball Operations Intern - Development & Analysis](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) | Cleveland, OH |
@@ -201,4 +202,3 @@
 | Dec 14 17:05 | P3 | Audax Private Equity | [2028 Private Equity Summer Analyst](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4762177005) | Boston or San Francisco |
 | Dec 14 17:09 | P2 | Crowe | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051) | 5 Locations |
 | Dec 14 17:09 | P2 | Crowe | [Risk Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052) | 7 Locations |
-| Dec 14 16:56 | P3 | Northmarq | [Investment Analyst - Commercial Real Estate Finance](https://job-boards.greenhouse.io/northmarq/jobs/5509954008) | Houston, Texas, United States |
