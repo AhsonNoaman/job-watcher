@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 18:07 | P3 | Centene | [Intern (Undergraduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Intern--Undergraduate---Summer-_1680265) | Remote-FL |
+| Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | San Francisco, New York |
+| Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) | San Francisco |
 | Dec 17 17:59 | P3 | Jbhunt | [Operations Internship Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Operations-Internship-Summer-2027_00656363) | 2 Locations |
 | Dec 17 17:58 | P2 | Planet | [Intern, Talent Management & Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | San Francisco, CA |
 | Dec 17 17:47 | P3 | Humana | [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) | Ohio |
@@ -199,6 +202,3 @@
 | Dec 14 14:13 | P3 | Galaxy | [2027 FP&A Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004) | New York |
 | Dec 14 12:52 | P3 | Jobgether | [Revenue Operations Analyst, Reporting & Insights](https://jobs.lever.co/jobgether/3fa7cdaa-80ad-4979-8613-729696862d42) | US |
 | Dec 14 09:07 | P2 | Vocca | [Founder Associate to the CEO - Internship - New York ($4K/month)](https://jobs.ashbyhq.com/vocca/487bc33d-6129-47c0-ac35-5e4c4ed13cd7) | New York |
-| Dec 14 09:05 | P3 | Weekday AI | [Go-to-Market Specialist (GTM)](https://apply.workable.com/j/9CD4051B61) | US |
-| Dec 14 09:04 | P3 | Royal Bank of Canada | [Technical Operations Co-op - PCO National Office](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2) | Montreal, QC, Canada / Toronto, ON, Canada / Missi |
-| Dec 14 09:04 | P2 | Royal Bank of Canada | [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Toronto, ON, Canada |
