@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 15:25 | P3 | Clickhouse | [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) | United States |
+| Dec 17 15:18 | P3 | Jbhunt | [Operations Internship, May 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Joliet-IL---Centerpoint-Way/Operations-Internship--May-2027_00656520) | Joliet, IL - Centerpoint Way |
 | Dec 17 14:24 | P3 | Weekday AI | [Generalist AI trainer (Visual Evaluator)](https://apply.workable.com/j/B479FCC76D) | US |
 | Dec 17 09:33 | P3 | Highmarkhealth | [Associate Strategy Analyst](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Strategy-Analyst_J291247) | 51 Locations |
 | Dec 17 07:43 | P2 | Workday | [Go To Market Associate, Dutch Speaking - Sana Learn](https://workday.wd5.myworkdayjobs.com/workday/job/United-Kingdom-London/Go-To-Market-Associate--Dutch-Speaking---Sana-Learn_JR-0111506) | 2 Locations |
@@ -200,5 +202,3 @@
 | Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
 | Dec 13 16:49 | P3 | EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) | New York City |
 | Dec 13 06:06 | P3 | Solcoa | [Special Projects](https://jobs.ashbyhq.com/solcoa/0c16ed9f-ea82-454b-9d5f-eecaf0b4b0d3) | Alameda, California |
-| Dec 13 01:35 | P3 | Originbank | [Financial Crimes Risk Analyst](https://originbank.wd1.myworkdayjobs.com/careers/job/West-Monroe-LA/Financial-Crimes-Risk-Analyst_R-2511) | 6 Locations |
-| Dec 12 23:15 | P3 | Centene | [School Liaison Product Operations Specialist](https://centene.wd5.myworkdayjobs.com/centene_external/job/Tallahassee-Florida32303/Product-Operations-Specialist--School-Liaison-_1674534) | 2 Locations |
