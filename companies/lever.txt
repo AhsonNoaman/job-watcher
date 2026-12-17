@@ -1108,7 +1108,6 @@ oowlish
 openx
 optionmetrics
 orbaerospace
-orbitalsidekick
 orcabiosystems
 orijin
 osaro
