@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 03:15 | P3 | AERO | [2027 Flight Loads Structural Dynamics Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) | El Segundo, CA |
 | Dec 17 02:57 | P1 | Lucid Motors | [Intern, IT Strategy Analyst, Summer 2027](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | Newark, CA |
 | Dec 17 02:10 | P3 | Torchdental | [Strategy and Operations Associate](https://jobs.lever.co/torchdental/ad789ce5-1033-42bb-947a-c47394b9e08f) | New York, New York |
 | Dec 17 02:05 | P3 | Ncratleos | [Business Analyst Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_atleos_us/job/Frisco-Hall-Park-Office/Business-Analyst-Intern_R1154685-2) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 12 09:06 | P3 | Prosper Ai | [GTM Strategy & Operations Associate](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d) | New York City / Barcelona / Madrid |
 | Dec 12 08:10 | P2 | Tiffany & Co. | [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | NYC |
 | Dec 12 07:01 | P2 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) | Sunnyvale, CA |
-| Dec 12 04:08 | P3 | United Talent Agency | [Analyst, Talent Strategy](https://jobs.ashbyhq.com/united-talent-agency/611b6163-022d-4f08-a540-3e32922a4c0c) | Los Angeles Office |
