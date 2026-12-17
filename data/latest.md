@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 01:15 | P3 | CIRI | [Intern- Finance](https://recruiting.paylocity.com/recruiting/Jobs/Details/4686022) | Bridgeport, CT |
+| Dec 17 01:15 | P3 | Cartech | [Operations Finance Intern](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) | Latrobe, PA |
+| Dec 17 01:15 | P2 | Hrone | [Project Management Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Project-Management-Intern_JR134745) | PAM-TONTITOWN, AR |
+| Dec 17 01:15 | P2 | Hrone | [Operations Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR134920) | PAM-TONTITOWN, AR |
+| Dec 17 01:15 | P2 | Central United Cooperative | [Agronomy Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4738400) | Sleepy Eye, MN |
 | Dec 17 00:59 | P3 | Livenation | [Brand Partnerships Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Brand-Partnerships-Intern_JR-94960) | 2 Locations |
 | Dec 17 00:57 | P3 | Premium Merchant Funding | [Part-Time Finance Intern - Fresh Meadows, Queens](https://apply.workable.com/j/46C731A4A8) | Flushing, NY, US |
 | Dec 17 00:52 | P3 | EliseAI | [Marketing Specialist, Strategy](https://jobs.ashbyhq.com/EliseAI/b03f6cf5-3129-40d8-a263-ef2c4fab9a6e) | New York City |
@@ -197,8 +202,3 @@
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Mississauga, ON, Canada |
 | Dec 12 00:34 | P1 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |
 | Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754892) | Edinburg, TX, United States |
-| Dec 12 00:31 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166754717) | Weslaco, TX, United States |
-| Dec 12 00:31 | P3 | The Wonderful Company | [NEW GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166755079) | College Station, TX, United States |
-| Dec 12 00:16 | P3 | Intellistack | [AI GTM Operations Specialist](https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae) | Remote/United States |
-| Dec 12 00:03 | P3 | AES | [Associate, Growth Strategy (Tech)](https://aes.wd1.myworkdayjobs.com/aes_us/job/US-Arlington-VA/Associate--Growth-Strategy--Tech-_R1065780) | US, Arlington, VA |
-| Dec 12 00:01 | P2 | Barry-Wehmiller | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |
