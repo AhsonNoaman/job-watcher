@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 18:15 | P2 | Planet | [Intern, GTM Business Systems & Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | San Francisco, CA |
 | Dec 17 18:07 | P3 | Centene | [Intern (Undergraduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Intern--Undergraduate---Summer-_1680265) | Remote-FL |
 | Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | San Francisco, New York |
 | Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) | San Francisco |
@@ -201,4 +202,3 @@
 | Dec 14 14:34 | P2 | Centene | [Enterprise Risk Management & Corporate Sustainability Intern (Graduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Enterprise-Risk-Management---Corporate-Sustainability-Intern--Graduate---Summer-_1659617) | Remote-MO |
 | Dec 14 14:13 | P3 | Galaxy | [2027 FP&A Intern - NYC](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004) | New York |
 | Dec 14 12:52 | P3 | Jobgether | [Revenue Operations Analyst, Reporting & Insights](https://jobs.lever.co/jobgether/3fa7cdaa-80ad-4979-8613-729696862d42) | US |
-| Dec 14 09:07 | P2 | Vocca | [Founder Associate to the CEO - Internship - New York ($4K/month)](https://jobs.ashbyhq.com/vocca/487bc33d-6129-47c0-ac35-5e4c4ed13cd7) | New York |
