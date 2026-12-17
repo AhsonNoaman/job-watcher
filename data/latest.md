@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 00:59 | P3 | Livenation | [Brand Partnerships Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Brand-Partnerships-Intern_JR-94960) | 2 Locations |
+| Dec 17 00:57 | P3 | Premium Merchant Funding | [Part-Time Finance Intern - Fresh Meadows, Queens](https://apply.workable.com/j/46C731A4A8) | Flushing, NY, US |
+| Dec 17 00:52 | P3 | EliseAI | [Marketing Specialist, Strategy](https://jobs.ashbyhq.com/EliseAI/b03f6cf5-3129-40d8-a263-ef2c4fab9a6e) | New York City |
+| Dec 17 00:56 | P2 | Royal Bank of Canada | [Summer Markets Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Toronto, ON, Canada |
+| Dec 17 00:56 | P2 | Trimble | [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Westminster, CO |
 | Dec 16 23:48 | P3 | Quilt Software | [Merchant Risk Analyst](https://apply.workable.com/j/EDE036DA90) | Provo, UT, US |
 | Dec 16 23:49 | P2 | Nationalindemnity | [Pricing Intern](https://nationalindemnity.wd5.myworkdayjobs.com/nico/job/Remote---Georgia/Pricing-Intern_R15039-1) | Remote - Georgia |
 | Dec 16 23:34 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL - Calgary, Edmonton, and Winnipeg](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Calgary/ASSOCIATE--GROWTH---TRANSITION-CAPITAL---Calgary--Edmonton--and-Winnipeg_R-8289-1) | 3 Locations |
@@ -197,8 +202,3 @@
 | Dec 12 00:16 | P3 | Intellistack | [AI GTM Operations Specialist](https://jobs.ashbyhq.com/Intellistack/a3389c2d-ddde-43c5-ba32-66dd4c26dcae) | Remote/United States |
 | Dec 12 00:03 | P3 | AES | [Associate, Growth Strategy (Tech)](https://aes.wd1.myworkdayjobs.com/aes_us/job/US-Arlington-VA/Associate--Growth-Strategy--Tech-_R1065780) | US, Arlington, VA |
 | Dec 12 00:01 | P2 | Barry-Wehmiller | [Market Data and Product Value Intern](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) | Green Bay, WI |
-| Dec 12 00:01 | P1 | TikTok | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | San Jose, CA |
-| Dec 11 23:47 | P3 | Simpleclosure | [Business Operations Coordinator](https://jobs.ashbyhq.com/simpleclosure/28e6395b-7be4-4d9a-92b7-73368a903d92) | Hybrid in Los Angeles / Hybrid in New York City |
-| Dec 11 23:16 | P3 | Leadbank | [Strategic Partnership Specialist](https://jobs.ashbyhq.com/leadbank/568a3a23-3c06-4508-a405-565207601f6f) | New York, NY; San Francisco, CA; Sunnyvale, CA (Hy |
-| Dec 11 23:01 | P3 | Indigo Books & Music | [Marketing Specialist - Special Projects (12 Month Contract)](https://jobs.smartrecruiters.com/IndigoBooksMusic/744000166741409) | Toronto, ON, Canada |
-| Dec 11 22:48 | P3 | JazzX AI | [GTM Associate](https://job-boards.greenhouse.io/jazzx-ai/jobs/5509320008) | Remote, US |
