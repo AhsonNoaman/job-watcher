@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 23:27 | P3 | Labcorp | [Intern - IT Business Analyst](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) | 2 Locations |
+| Dec 17 23:24 | P3 | Boulevard | [Customer Growth Specialist](https://job-boards.greenhouse.io/boulevard/jobs/4737309006) | Remote - USA |
+| Dec 17 23:27 | P2 | Tamus | [Program Manager, Graduate Student Engagement](https://tamus.wd1.myworkdayjobs.com/system-wide_external/job/Kingsville-TX/Program-Manager--Graduate-Student-Engagement_R-099811) | Kingsville, TX |
+| Dec 17 23:21 | P2 | Baxter | [Intern - R&D Project Management](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1) | Round Lake, Illinois |
 | Dec 17 22:28 | P3 | Rivet | [Deployment Strategist, International](https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f) | Washington, DC / Los Angeles, CA / Bellevue, WA /  |
 | Dec 17 22:28 | P3 | Realmalliance | [GTM Associate](https://jobs.ashbyhq.com/realmalliance/4ad2abd6-e1d2-4da9-abfa-3896ac4a126e) | Remote |
 | Dec 17 22:20 | P2 | Aaaie | [Insurance Product Analyst Intern](https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) | Arizona - Home Teleworkers |
@@ -198,7 +202,3 @@
 | Dec 14 19:20 | P3 | Vontier | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC |
 | Dec 14 18:43 | P2 | HP | [Imaging and Print Business Internship](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States/Imaging-and-Print-Business-Internship_3168144) | Corvallis, Oregon, United States |
 | Dec 14 18:38 | P2 | ProCogia | [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Vancouver, BC (on-site) |
-| Dec 14 18:26 | P2 | Carvana | [Market Operations Leadership Development Program - New Graduate- PHX East](https://www.carvana.com/careers/apply?gh_jid=8485626) | Chandler, AZ |
-| Dec 14 18:14 | P2 | Climate Corps | [Development & Strategic Growth Fellow](https://job-boards.greenhouse.io/cc/jobs/5507738008) | 2705 E Burnside St, Portland, OR 97214 (Remote, Lo |
-| Dec 14 18:09 | P3 | Bobyard | [Product Analyst](https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980) | San Francisco |
-| Dec 14 17:54 | P3 | Oshkoshcorporation | [Finance Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699) | Oshkosh, Wisconsin, United States |

@@ -4355,7 +4355,6 @@ nphosting|wd5|sccareers
 nreca|wd1|external
 nrel|wd5|nlr
 nrel|wd5|nrel
-nrel|wd5|nrel_lab_director
 nrf|wd3|external
 nrf|wd3|graduates
 nrpgroup|wd1|nrp
@@ -6293,7 +6292,6 @@ vanderlande|wd3|careers
 vanderlande|wd3|talexternalcareers
 vandrunenfarms|wd1|vdfcareers
 vanguard|wd5|contractors_restricted
-vanguard|wd5|job
 vanguard|wd5|vanguard_external
 vantagedc|wd1|vantage
 vantage|wd1|vantage_careers
