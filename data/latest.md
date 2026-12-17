@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 22:04 | P3 | Bonfireanalytics | [Forward Deployed Strategist, Healthcare](https://jobs.ashbyhq.com/bonfireanalytics/b04afeae-7181-4d57-8f35-2fca567a9523) | New York City |
+| Dec 17 21:56 | P2 | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
 | Dec 17 21:30 | P3 | Conetic Group | [Content Programming & Strategy Specialist](https://jobs.ashbyhq.com/conetic-group/941de48c-0dd7-47e2-981e-f280c766f05b) | Lisbon / Denmark / Singapore / New Zealand / Calif |
 | Dec 17 21:10 | P2 | SciPlay | [Associate Product Manager](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) | Austin, TX |
 | Dec 17 21:10 | P2 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) | Westminster, CO |
@@ -200,5 +202,3 @@
 | Dec 14 18:00 | P3 | Hebbia Ai | [GTM Associate](https://jobs.ashbyhq.com/hebbia-ai/dbf22dda-8706-4f44-b48c-7f9e17a92aee) | NYC |
 | Dec 14 17:53 | P3 | Jobgether | [Specialist, Custody Product Operations](https://jobs.lever.co/jobgether/7c95c263-9c11-42e2-86d5-be54649e5c82) | US |
 | Dec 14 17:05 | P3 | Audax Private Equity | [2028 Private Equity Summer Analyst](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4762177005) | Boston or San Francisco |
-| Dec 14 17:09 | P2 | Crowe | [Risk Technology Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Technology-Intern_R-71051) | 5 Locations |
-| Dec 14 17:09 | P2 | Crowe | [Risk Intern](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Risk-Intern_R-71052) | 7 Locations |
