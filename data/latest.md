@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 17:47 | P3 | Humana | [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) | Ohio |
+| Dec 17 17:47 | P2 | State Street | [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA |
+| Dec 17 17:47 | P2 | The Home Depot | [Business Operations & Management Intern](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) | Atlanta, GA |
 | Dec 17 16:29 | P2 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |
 | Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
 | Dec 17 15:32 | P2 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) | Washington, DC, US |
@@ -199,6 +202,3 @@
 | Dec 14 09:04 | P2 | Royal Bank of Canada | [Quantitative Technology Services Co-op - Capital Markets](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Toronto, ON, Canada |
 | Dec 14 01:21 | P3 | Connellypartners | [New Business Intern](https://connellypartners.bamboohr.com/careers/222) | Boston, Massachusetts |
 | Dec 14 01:21 | P3 | Columbiasportswearcompany | [IDR Marketing Generalist](https://columbiasportswearcompany.wd5.myworkdayjobs.com/columbia_career_site/job/Portland-Oregon-United-States-of-America/IDR-Marketing-Generalist_R-027320-1) | Portland, Oregon, United States of America |
-| Dec 13 22:47 | P3 | Ampersand | [Founder's Associate](https://jobs.ashbyhq.com/Ampersand/ce2a3514-1481-482e-88cd-4788294fc809) | San Francisco |
-| Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
-| Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
