@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 19:24 | P3 | Centene | [2027 Health Equity Data Analyst Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) | Remote-MO |
+| Dec 17 19:24 | P2 | Centene | [2027 Process Improvement Intern, Strategic Initiatives](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/XMLNAME-2027-Process-Improvement-Intern--Strategic-Initiatives_1667723) | Remote-MO |
 | Dec 17 19:15 | P3 | Playﬂy Sports | [Partnership Services Intern (LSU Sports Properties)](https://www.playfly.com/careers?gh_jid=4558719009) | Baton Rouge, Louisiana, United States |
 | Dec 17 18:57 | P3 | Wwecorp | [Business Operations Strategist / Airtable](https://wwecorp.wd5.myworkdayjobs.com/tko/job/Los-Angeles---445-S-Figueroa-St/Business-Operations-Strategist---Airtable_R0009020-2) | 2 Locations |
 | Dec 17 18:53 | P3 | Playﬂy Sports | [Partnership Services Intern (University of Virginia)](https://www.playfly.com/careers?gh_jid=4558615009) | Charlottesville, Virginia, United States |
@@ -200,5 +202,3 @@
 | Dec 14 15:56 | P3 | MUFG Investor Services | [Associate, Client Trading Operations](https://jobs.smartrecruiters.com/MUFGInvestorServices/744000166972589) | Vancouver, BC, Canada |
 | Dec 14 15:51 | P3 | Iterative Health | [Growth Marketing Associate](https://job-boards.greenhouse.io/iterativehealth/jobs/4735440006) | New York City, NY or Cambridge, MA |
 | Dec 14 15:41 | P3 | Centene | [Operational Risk Analyst](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Operational-Risk-Analyst_1661673-1) | Remote-MO |
-| Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
-| Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
