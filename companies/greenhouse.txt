@@ -3344,8 +3344,6 @@ manifoldbio
 manscaped
 mantl
 mantrahealth
-manychat
-manychat-featured
 map
 maplewoodvc
 maplighttherapeutics
