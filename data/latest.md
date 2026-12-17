@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 18:57 | P3 | Wwecorp | [Business Operations Strategist / Airtable](https://wwecorp.wd5.myworkdayjobs.com/tko/job/Los-Angeles---445-S-Figueroa-St/Business-Operations-Strategist---Airtable_R0009020-2) | 2 Locations |
+| Dec 17 18:53 | P3 | Playﬂy Sports | [Partnership Services Intern (University of Virginia)](https://www.playfly.com/careers?gh_jid=4558615009) | Charlottesville, Virginia, United States |
 | Dec 17 18:45 | P3 | MEDS | [Creative Strategist, Growth](https://jobs.lever.co/meds/33311c84-1919-4478-8b9e-af62e7b9a598) | Austin, TX |
 | Dec 17 18:45 | P3 | Veterinary Emergency Group (VEG) | [Summer Business Intern](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6284170004?gh_jid=6284170004) | VEG Headquarters, White Plains, NY |
 | Dec 17 18:15 | P2 | Planet | [Intern, GTM Business Systems & Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | San Francisco, CA |
@@ -200,5 +202,3 @@
 | Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
 | Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
 | Dec 14 15:07 | P2 | Apex Clean Energy | [Assistant Project Manager (APM)](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166950749) | Charlottesville, VA, United States |
-| Dec 14 14:50 | P2 | AECOM | [Program & Project Management Intern](https://jobs.smartrecruiters.com/aecom2/744000166961372) | Austin, TX, United States |
-| Dec 14 14:34 | P2 | Centene | [Enterprise Risk Management & Corporate Sustainability Intern (Graduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Enterprise-Risk-Management---Corporate-Sustainability-Intern--Graduate---Summer-_1659617) | Remote-MO |
