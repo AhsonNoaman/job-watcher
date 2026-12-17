@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 06:03 | P3 | Thomson Reuters | [Venture Analyst, Thomson Reuters Ventures](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-New-York-New-York/Venture-Analyst--Thomson-Reuters-Ventures_JREQ206520) |  |
 | Dec 17 05:28 | P3 | Allstate | [Product Marketing Intern](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Product-Marketing-Intern_R36487) | USA - IL (Remote) |
 | Dec 17 04:19 | P3 | Aradigm | [Associate, Network Strategy](https://apply.workable.com/j/75F3109903) | New York, NY, US |
 | Dec 17 04:19 | P2 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 12 20:58 | P3 | Pimacounty | [Court Case Management Generalist - Ajo Justice Court](https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/Tucson-AZ/Court-Case-Management-Generalist---Ajo-Justice-Court_JR105010) | Tucson, AZ |
 | Dec 12 17:24 | P3 | Alphabe Insight Inc | [Marketing Strategy Coordinator](https://jobs.smartrecruiters.com/alphabeinsightinc/744000166790849) | San Antonio, TX, United States |
 | Dec 12 15:10 | P3 | TVC | [Gastroenterologist - Generalist](https://tvc.wd1.myworkdayjobs.com/tvc_medical_affairs/job/Vancouver-WA/Gastroenterologist---Generalist_REQ0014586-1) | Vancouver, WA |
-| Dec 12 09:19 | P3 | Tiffany & Co. | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | NYC |
