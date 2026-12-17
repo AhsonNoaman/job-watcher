@@ -1739,7 +1739,6 @@ loopio
 loot-labs
 lorikeet
 lottie
-lotushealth
 loula
 lovable
 loveholidays
@@ -2450,7 +2449,6 @@ psi
 publiccloudgroup
 pulse
 pure-app
-puzzle-consulting-services
 pylon
 pylon-labs
 pytho-ai
