@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 22:28 | P3 | Rivet | [Deployment Strategist, International](https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f) | Washington, DC / Los Angeles, CA / Bellevue, WA /  |
+| Dec 17 22:28 | P3 | Realmalliance | [GTM Associate](https://jobs.ashbyhq.com/realmalliance/4ad2abd6-e1d2-4da9-abfa-3896ac4a126e) | Remote |
 | Dec 17 22:20 | P2 | Aaaie | [Insurance Product Analyst Intern](https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) | Arizona - Home Teleworkers |
 | Dec 17 22:04 | P3 | Bonfireanalytics | [Forward Deployed Strategist, Healthcare](https://jobs.ashbyhq.com/bonfireanalytics/b04afeae-7181-4d57-8f35-2fca567a9523) | New York City |
 | Dec 17 21:56 | P2 | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
@@ -200,5 +202,3 @@
 | Dec 14 18:14 | P2 | Climate Corps | [Development & Strategic Growth Fellow](https://job-boards.greenhouse.io/cc/jobs/5507738008) | 2705 E Burnside St, Portland, OR 97214 (Remote, Lo |
 | Dec 14 18:09 | P3 | Bobyard | [Product Analyst](https://jobs.ashbyhq.com/bobyard/f2b5dc3a-0b8c-454b-acf9-13510e5bc980) | San Francisco |
 | Dec 14 17:54 | P3 | Oshkoshcorporation | [Finance Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Oshkosh-Wisconsin-United-States/Finance-Intern_R52699) | Oshkosh, Wisconsin, United States |
-| Dec 14 18:00 | P3 | Hebbia Ai | [GTM Associate](https://jobs.ashbyhq.com/hebbia-ai/dbf22dda-8706-4f44-b48c-7f9e17a92aee) | NYC |
-| Dec 14 17:53 | P3 | Jobgether | [Specialist, Custody Product Operations](https://jobs.lever.co/jobgether/7c95c263-9c11-42e2-86d5-be54649e5c82) | US |
