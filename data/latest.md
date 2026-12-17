@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 09:33 | P3 | Highmarkhealth | [Associate Strategy Analyst](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Strategy-Analyst_J291247) | 51 Locations |
 | Dec 17 07:43 | P2 | Workday | [Go To Market Associate, Dutch Speaking - Sana Learn](https://workday.wd5.myworkdayjobs.com/workday/job/United-Kingdom-London/Go-To-Market-Associate--Dutch-Speaking---Sana-Learn_JR-0111506) | 2 Locations |
 | Dec 17 06:03 | P3 | Thomson Reuters | [Venture Analyst, Thomson Reuters Ventures](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-New-York-New-York/Venture-Analyst--Thomson-Reuters-Ventures_JREQ206520) |  |
 | Dec 17 05:28 | P3 | Allstate | [Product Marketing Intern](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Product-Marketing-Intern_R36487) | USA - IL (Remote) |
@@ -201,4 +202,3 @@
 | Dec 13 01:35 | P3 | Originbank | [Financial Crimes Risk Analyst](https://originbank.wd1.myworkdayjobs.com/careers/job/West-Monroe-LA/Financial-Crimes-Risk-Analyst_R-2511) | 6 Locations |
 | Dec 12 23:15 | P3 | Centene | [School Liaison Product Operations Specialist](https://centene.wd5.myworkdayjobs.com/centene_external/job/Tallahassee-Florida32303/Product-Operations-Specialist--School-Liaison-_1674534) | 2 Locations |
 | Dec 12 20:58 | P3 | Pimacounty | [Court Case Management Generalist - Ajo Justice Court](https://pimacounty.wd5.myworkdayjobs.com/pimacareers/job/Tucson-AZ/Court-Case-Management-Generalist---Ajo-Justice-Court_JR105010) | Tucson, AZ |
-| Dec 12 17:24 | P3 | Alphabe Insight Inc | [Marketing Strategy Coordinator](https://jobs.smartrecruiters.com/alphabeinsightinc/744000166790849) | San Antonio, TX, United States |
