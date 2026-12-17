@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
+| Dec 17 15:32 | P2 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) | Washington, DC, US |
 | Dec 17 15:25 | P3 | Clickhouse | [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) | United States |
 | Dec 17 15:18 | P3 | Jbhunt | [Operations Internship, May 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Joliet-IL---Centerpoint-Way/Operations-Internship--May-2027_00656520) | Joliet, IL - Centerpoint Way |
 | Dec 17 14:24 | P3 | Weekday AI | [Generalist AI trainer (Visual Evaluator)](https://apply.workable.com/j/B479FCC76D) | US |
@@ -200,5 +202,3 @@
 | Dec 13 17:28 | P2 | Clera | [Strategy & Operations Working Student](https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977) | San Francisco |
 | Dec 13 17:28 | P2 | Clera | [Strategic Operations Intern](https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427) | San Francisco |
 | Dec 13 17:13 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/027793ae-6421-4eed-b57f-f2a7ff181696) | remote |
-| Dec 13 16:49 | P3 | EliseAI | [GTM Strategy and Operations Associate / Housing](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) | New York City |
-| Dec 13 06:06 | P3 | Solcoa | [Special Projects](https://jobs.ashbyhq.com/solcoa/0c16ed9f-ea82-454b-9d5f-eecaf0b4b0d3) | Alameda, California |
