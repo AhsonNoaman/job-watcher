@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 21:00 | P1 | Schonfeld | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Greenwich, Connecticut, United States |
 | Dec 17 20:26 | P2 | Peoplegrove | [Student Project Manager](https://jobs.lever.co/peoplegrove/c250dbe1-7e93-4042-ac17-a84a1a947ddb) | Remote |
 | Dec 17 20:03 | P3 | Prointegrate | [Generalist AI trainer](https://apply.workable.com/j/CE170C5367) | US |
 | Dec 17 20:05 | P3 | Jbhunt | [DCS Operations Internship, Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Salt-Lake-City-UT---450-5700-W/DCS-Operations-Internship--Summer-2027_00650423) | Salt Lake City, UT - 450 5700 W |
@@ -201,4 +202,3 @@
 | Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Mexico](https://jobs.ashbyhq.com/axion/84c31d65-6a6f-4c77-9fb6-1d3ff900e749) | Remote / Guadalajara, Mexico / Mexico City, Mexico |
 | Dec 14 16:36 | P3 | Axion | [AI Deployment Strategist - Canada](https://jobs.ashbyhq.com/axion/ffdbbb24-5aad-4a95-ac29-ec8ebc73e939) | Remote / Toronto, Canada / Montreal, Canada |
 | Dec 14 16:02 | P3 | Massachusetts Life Sciences Center | [Intern, Educational Partnerships and Workforce Investments Programs](https://apply.workable.com/j/289FA69208) | Waltham, MA, US |
-| Dec 14 16:01 | P2 | Royal Bank of Canada | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Toronto, ON, Canada |
