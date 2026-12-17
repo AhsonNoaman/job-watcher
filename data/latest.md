@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 05:28 | P3 | Allstate | [Product Marketing Intern](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Product-Marketing-Intern_R36487) | USA - IL (Remote) |
 | Dec 17 04:19 | P3 | Aradigm | [Associate, Network Strategy](https://apply.workable.com/j/75F3109903) | New York, NY, US |
 | Dec 17 04:19 | P2 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
 | Dec 17 03:15 | P3 | AERO | [2027 Flight Loads Structural Dynamics Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) | El Segundo, CA |
@@ -201,4 +202,3 @@
 | Dec 12 17:24 | P3 | Alphabe Insight Inc | [Marketing Strategy Coordinator](https://jobs.smartrecruiters.com/alphabeinsightinc/744000166790849) | San Antonio, TX, United States |
 | Dec 12 15:10 | P3 | TVC | [Gastroenterologist - Generalist](https://tvc.wd1.myworkdayjobs.com/tvc_medical_affairs/job/Vancouver-WA/Gastroenterologist---Generalist_REQ0014586-1) | Vancouver, WA |
 | Dec 12 09:19 | P3 | Tiffany & Co. | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | NYC |
-| Dec 12 09:06 | P3 | Prosper Ai | [GTM Strategy & Operations Associate](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d) | New York City / Barcelona / Madrid |
