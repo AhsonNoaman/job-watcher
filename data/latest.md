@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 19:15 | P3 | Playﬂy Sports | [Partnership Services Intern (LSU Sports Properties)](https://www.playfly.com/careers?gh_jid=4558719009) | Baton Rouge, Louisiana, United States |
 | Dec 17 18:57 | P3 | Wwecorp | [Business Operations Strategist / Airtable](https://wwecorp.wd5.myworkdayjobs.com/tko/job/Los-Angeles---445-S-Figueroa-St/Business-Operations-Strategist---Airtable_R0009020-2) | 2 Locations |
 | Dec 17 18:53 | P3 | Playﬂy Sports | [Partnership Services Intern (University of Virginia)](https://www.playfly.com/careers?gh_jid=4558615009) | Charlottesville, Virginia, United States |
 | Dec 17 18:45 | P3 | MEDS | [Creative Strategist, Growth](https://jobs.lever.co/meds/33311c84-1919-4478-8b9e-af62e7b9a598) | Austin, TX |
@@ -201,4 +202,3 @@
 | Dec 14 15:41 | P3 | Centene | [Operational Risk Analyst](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Operational-Risk-Analyst_1661673-1) | Remote-MO |
 | Dec 14 15:33 | P3 | Jbhunt | [Operations Internship, Spring 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/West-Haven-CT---4-Industry-Drive-Ext/Operations-Internship--Spring-2027_00655568) | West Haven, CT - 4 Industry Drive Ext |
 | Dec 14 15:40 | P2 | NBCUniversal | [Revenue Integrations & Strategy Coordinator](https://jobs.smartrecruiters.com/NBCUniversal3/744000166960434) | Universal City, CALIFORNIA, United States |
-| Dec 14 15:07 | P2 | Apex Clean Energy | [Assistant Project Manager (APM)](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166950749) | Charlottesville, VA, United States |
