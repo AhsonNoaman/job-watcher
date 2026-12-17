@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 02:05 | P3 | Ncratleos | [Business Analyst Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_atleos_us/job/Frisco-Hall-Park-Office/Business-Analyst-Intern_R1154685-2) | 2 Locations |
+| Dec 17 02:05 | P2 | Clarios | [Operations Excellence Intern (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Operations-Excellence-Intern--Summer-2027-_WD50757) | United States, Wisconsin, Milwaukee |
 | Dec 17 01:36 | P3 | CloudKitchens | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/css/jobs/8965764002) | San Francisco, CA |
 | Dec 17 01:15 | P3 | CIRI | [Intern- Finance](https://recruiting.paylocity.com/recruiting/Jobs/Details/4686022) | Bridgeport, CT |
 | Dec 17 01:15 | P3 | Cartech | [Operations Finance Intern](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) | Latrobe, PA |
@@ -200,5 +202,3 @@
 | Dec 12 04:08 | P3 | United Talent Agency | [Analyst, Talent Strategy](https://jobs.ashbyhq.com/united-talent-agency/611b6163-022d-4f08-a540-3e32922a4c0c) | Los Angeles Office |
 | Dec 12 01:08 | P3 | Royal Bank of Canada | [Data Analyst Intern - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011) | Toronto, ON, Canada |
 | Dec 12 01:08 | P2 | Royal Bank of Canada | [Product Manager Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Toronto, ON, Canada |
-| Dec 12 01:08 | P2 | Royal Bank of Canada | [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) | Mississauga, ON, Canada |
-| Dec 12 00:34 | P1 | Pinterest | [Product Manager Intern 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | San Francisco, CA, US |
