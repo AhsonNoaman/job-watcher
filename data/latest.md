@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 17 04:19 | P3 | Aradigm | [Associate, Network Strategy](https://apply.workable.com/j/75F3109903) | New York, NY, US |
+| Dec 17 04:19 | P2 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
 | Dec 17 03:15 | P3 | AERO | [2027 Flight Loads Structural Dynamics Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) | El Segundo, CA |
 | Dec 17 02:57 | P1 | Lucid Motors | [Intern, IT Strategy Analyst, Summer 2027](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | Newark, CA |
 | Dec 17 02:10 | P3 | Torchdental | [Strategy and Operations Associate](https://jobs.lever.co/torchdental/ad789ce5-1033-42bb-947a-c47394b9e08f) | New York, New York |
@@ -200,5 +202,3 @@
 | Dec 12 15:10 | P3 | TVC | [Gastroenterologist - Generalist](https://tvc.wd1.myworkdayjobs.com/tvc_medical_affairs/job/Vancouver-WA/Gastroenterologist---Generalist_REQ0014586-1) | Vancouver, WA |
 | Dec 12 09:19 | P3 | Tiffany & Co. | [Product Marketing Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168) | NYC |
 | Dec 12 09:06 | P3 | Prosper Ai | [GTM Strategy & Operations Associate](https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d) | New York City / Barcelona / Madrid |
-| Dec 12 08:10 | P2 | Tiffany & Co. | [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | NYC |
-| Dec 12 07:01 | P2 | Proofpoint | [Technical Program Manager Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116) | Sunnyvale, CA |
