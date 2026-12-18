@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 10:41 | P2 | Arup | [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) | NYC |
 | Dec 18 10:31 | P3 | commercetools | [Security Specialist for Go-To-Market support](https://job-boards.greenhouse.io/commercetools/jobs/8238465003) | North Carolina, United States |
 | Dec 18 05:03 | P1 | Vanguard | [College to Corporate IT Internship - Technical Product Manager](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | 3 Locations |
 | Dec 18 02:48 | P3 | Tinuiti | [TV, Video, Audio & Display Strategist (Youtube Strategy))](https://tinuiti.wd12.myworkdayjobs.com/tinuiti/job/New-York-City/TV--Video--Audio---Display-Strategist--Youtube-Focused-_R26_919-1) | New York City |
@@ -201,4 +202,3 @@
 | Dec 14 23:00 | P3 | ATOMS Careers page | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8986090002) | Los Angeles, CA |
 | Dec 14 22:43 | P2 | Salesforce | [GTM Strategy and Operations Associate Analyst](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698) | Indiana - Indianapolis |
 | Dec 14 22:02 | P3 | LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616) | Livermore, CA, United States |
-| Dec 14 21:36 | P3 | Baxter | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, Illinois |
