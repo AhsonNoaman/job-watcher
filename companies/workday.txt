@@ -127,7 +127,6 @@ adient|wd3|equest
 adient|wd3|external
 admiralbeverage|wd5|external
 admiralbeverage|wd5|teton_external_career
-adobe|wd5|adobe_careers
 adobe|wd5|external_experienced
 adobe|wd5|external_university
 adtran|wd3|adtran
