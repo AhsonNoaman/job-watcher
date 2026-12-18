@@ -24,7 +24,6 @@ adhoclabs
 adidevelopments
 adora
 advancedagrilytics
-adventus
 adverum
 advocate
 ae-2
