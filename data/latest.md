@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 20:54 | P3 | American Income Life | [Entry Level Growth Representative](https://apply.workable.com/j/5A3D0EE9E5) | TX, US |
+| Dec 18 20:53 | P2 | MillerKnoll | [Product Data Intern](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) | Holland, MI |
 | Dec 18 20:32 | P3 | Learfield | [Corporate Partnership Management Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-Partnership-Management-Intern_R101679-1) | Dallas, TX |
 | Dec 18 20:15 | P2 | Salesforce | [Analyst, Central Strategy - GPS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169) | Virginia - Mclean |
 | Dec 18 20:09 | P2 | Eulerity | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York |
@@ -200,5 +202,3 @@
 | Dec 15 17:09 | P2 | Bestow | [Business Operations and AI Intern](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) | Dallas, TX |
 | Dec 15 16:33 | P3 | Mackenzie Investments | [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | Montreal, QC, Canada |
 | Dec 15 16:11 | P1 | Anduril Industries | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States |
-| Dec 15 15:32 | P3 | Wireless Logic | [Revenue Operations Specialist](https://job-boards.eu.greenhouse.io/wirelesslogic/jobs/5047135101) | United States |
-| Dec 15 15:27 | P3 | Fnbcorp | [Summer 2027 Treasury Intern](https://fnbcorp.wd501.myworkdayjobs.com/fnbcorp/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928) | Pittsburgh, PA |
