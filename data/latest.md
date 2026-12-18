@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 21:09 | P2 | Rubrik Job Board | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA |
 | Dec 18 21:00 | P3 | DoorDash USA | [Associate, Strategy and Operations Fraud](https://job-boards.greenhouse.io/doordashusa/jobs/8502135) | United States - Remote |
 | Dec 18 20:54 | P3 | American Income Life | [Entry Level Growth Representative](https://apply.workable.com/j/5A3D0EE9E5) | TX, US |
 | Dec 18 20:53 | P2 | MillerKnoll | [Product Data Intern](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) | Holland, MI |
@@ -201,4 +202,3 @@
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Development Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) | Redwood City, California, United States |
 | Dec 15 17:17 | P3 | Kontakt | [Revenue Operations Associate](https://jobs.ashbyhq.com/kontakt/70bbdc9b-bb48-4f85-844d-359bf1d42e91) | New York City |
 | Dec 15 17:09 | P2 | Bestow | [Business Operations and AI Intern](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) | Dallas, TX |
-| Dec 15 16:33 | P3 | Mackenzie Investments | [Investment Management Intern - AI Fixed Income](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) | Montreal, QC, Canada |
