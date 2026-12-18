@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 15:15 | P3 | Learfield | [Corporate FP&A Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-FP-A-Intern_R101676) | Dallas, TX |
+| Dec 18 15:15 | P2 | Learfield | [Brand Strategy Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Brand-Strategy-Intern_R101678-1) | Dallas, TX |
+| Dec 18 15:15 | P2 | Thgrp | [Data Analyst Operations Intern](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) | Remote |
 | Dec 18 15:00 | P3 | Baxter | [Digital Trust & Risk Analyst](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Digital-Trust---Risk-Analyst_JR-212976-1) | 2 Locations |
 | Dec 18 11:51 | P3 | Openlane | [Revenue Operations Analyst - Independent](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Revenue-Operations-Analyst---Independent_R-255479) | Remote, United States |
 | Dec 18 11:44 | P3 | City of New York | [Special Projects Advisor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529946) | New York City, NY, United States |
@@ -199,6 +202,3 @@
 | Dec 15 02:05 | P2 | Manulife | [Digital Product Analyst](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Boston-Massachusetts/Digital-Product-Analyst_JR26090926-1) | 2 Locations |
 | Dec 15 00:57 | P2 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |
 | Dec 15 00:57 | P2 | Bank of Montreal | [MFE Summer Associate Intern - Global Markets](https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1) | NYC |
-| Dec 15 00:59 | P2 | Ryansg | [RT / Brokerage Operations Intern / Summer 2027](https://ryansg.wd5.myworkdayjobs.com/ryan_specialty_career_site/job/Chicago---Illinois---Madison/RT---Brokerage-Operations-Intern---Summer-2027_JR26-5653) | 18 Locations |
-| Dec 14 23:47 | P2 | Xtract One | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada |
-| Dec 14 23:29 | P3 | Lab37 | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/lab37/jobs/8979350002) | Los Angeles, CA |
