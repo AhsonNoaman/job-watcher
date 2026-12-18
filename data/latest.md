@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 22:04 | P2 | Emerysapp | [Project Manager Intern](https://emerysapp.wd501.myworkdayjobs.com/ess/job/Springdale-AR/Project-Manager-Intern_JR3315) | Springdale, AR |
+| Dec 18 22:04 | P1 | Accenture | [Consultor(a) SAP PS/PP/PM/QM/APM/PLM](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pernambuco---Recife/Pessoa-Analista-e-Consultora--SAP-PP-PM-QM_R00253057) |  |
 | Dec 18 21:31 | P1 | Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | 2 Locations |
 | Dec 18 21:30 | P3 | Agentmail | [Founding Strategy & Operations Associate](https://jobs.ashbyhq.com/agentmail/6dd66701-ba88-47a9-a497-b6f23585d26e) | San Francisco |
 | Dec 18 21:22 | P2 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289) | Charlottesville, VA, United States |
@@ -200,5 +202,3 @@
 | Dec 15 18:46 | P3 | CesiumAstro | [Strategy Analyst](https://jobs.lever.co/CesiumAstro/23873935-7bc5-458f-8328-69f204ce2418) | Austin, TX |
 | Dec 15 18:49 | P2 | SEC | [Product Management Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 17:35 | P2 | Centene | [Quality Strategy Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Quality-Strategy-Undergraduate-Summer-Intern_1667826) | Remote-MO |
-| Dec 15 17:30 | P2 | Corcept Therapeutics | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States |
-| Dec 15 17:30 | P2 | Corcept Therapeutics | [Emerging Markets Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | Redwood City, California, United States |
