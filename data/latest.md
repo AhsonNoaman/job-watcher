@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 22:47 | P2 | Opusclip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |
+| Dec 18 22:55 | P2 | Paradigm | [Business Operations Associate](https://jobs.ashbyhq.com/paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8) | San Francisco, CA |
 | Dec 18 22:29 | P2 | Crusoe | [Procurement / Strategic Sourcing Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) | Denver, CO - US |
 | Dec 18 22:18 | P3 | Seed | [Strategy & Operations Associate](https://job-boards.greenhouse.io/seed/jobs/8239177003) | Remote |
 | Dec 18 22:04 | P2 | Emerysapp | [Project Manager Intern](https://emerysapp.wd501.myworkdayjobs.com/ess/job/Springdale-AR/Project-Manager-Intern_JR3315) | Springdale, AR |
@@ -200,5 +202,3 @@
 | Dec 15 18:50 | P3 | Racetrac | [Supply Chain Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Supply-Chain-Intern_R10021027) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 15 18:50 | P3 | Racetrac | [Strategic Sourcing Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Strategic-Sourcing-Intern_R10021024) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
 | Dec 15 18:49 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Toronto/ASSOCIATE--GROWTH---TRANSITION-CAPITAL_R-8587) | Toronto |
-| Dec 15 18:47 | P3 | Eventellect | [Analyst, Execution Strategy](https://apply.workable.com/j/6F62D1FA4B) | Houston, TX, US |
-| Dec 15 18:46 | P3 | CesiumAstro | [Strategy Analyst](https://jobs.lever.co/CesiumAstro/23873935-7bc5-458f-8328-69f204ce2418) | Austin, TX |
