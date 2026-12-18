@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 17:49 | P2 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA |
 | Dec 18 17:20 | P2 | Unanet | [Marketing Operations Intern](https://job-boards.greenhouse.io/unanet/jobs/8236321003) | Remote |
 | Dec 18 17:20 | P2 | Unanet | [AI Data Strategy Intern](https://job-boards.greenhouse.io/unanet/jobs/8234884003) | Remote |
 | Dec 18 16:32 | P3 | M Booth | [Summer 2027 Intern, Corporate](https://job-boards.greenhouse.io/mbooth/jobs/8987696002) | New York, NY |
@@ -201,4 +202,3 @@
 | Dec 15 05:25 | P3 | AVAV | [Finance Intern](https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA |
 | Dec 15 04:40 | P3 | Sila | [Intern - Finance](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | Alameda, CA |
 | Dec 15 04:19 | P3 | WYND | [Coordinator I, Business Operations](https://wynd.wd5.myworkdayjobs.com/external/job/San-Diego-area/Coordinator-I--Business-Operations_R-133314) | San Diego area |
-| Dec 15 03:50 | P3 | Buildkite | [GTM & Sales Development Specialist](https://job-boards.greenhouse.io/buildkite/jobs/5510920008) | United States - West Coast |
