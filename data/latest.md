@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 16:06 | P3 | Fernstone | [Founding Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/1ed69830-8609-4111-9479-0dd0a20db99a) | New York City |
 | Dec 18 15:15 | P3 | Learfield | [Corporate FP&A Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-FP-A-Intern_R101676) | Dallas, TX |
 | Dec 18 15:15 | P2 | Learfield | [Brand Strategy Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Brand-Strategy-Intern_R101678-1) | Dallas, TX |
 | Dec 18 15:15 | P2 | Thgrp | [Data Analyst Operations Intern](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) | Remote |
@@ -201,4 +202,3 @@
 | Dec 15 02:05 | P3 | Markelcorp | [2027 Finance Internship Program](https://markelcorp.wd5.myworkdayjobs.com/globalcareers/job/Richmond-VA/XMLNAME-2027-Finance-Internship-Program_R0023773-1) | Richmond, VA |
 | Dec 15 02:05 | P2 | Manulife | [Digital Product Analyst](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Boston-Massachusetts/Digital-Product-Analyst_JR26090926-1) | 2 Locations |
 | Dec 15 00:57 | P2 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |
-| Dec 15 00:57 | P2 | Bank of Montreal | [MFE Summer Associate Intern - Global Markets](https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1) | NYC |
