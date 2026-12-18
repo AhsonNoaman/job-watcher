@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 11:51 | P3 | Openlane | [Revenue Operations Analyst - Independent](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Revenue-Operations-Analyst---Independent_R-255479) | Remote, United States |
+| Dec 18 11:44 | P3 | City of New York | [Special Projects Advisor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529946) | New York City, NY, United States |
 | Dec 18 10:41 | P2 | Arup | [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) | NYC |
 | Dec 18 10:31 | P3 | commercetools | [Security Specialist for Go-To-Market support](https://job-boards.greenhouse.io/commercetools/jobs/8238465003) | North Carolina, United States |
 | Dec 18 05:03 | P1 | Vanguard | [College to Corporate IT Internship - Technical Product Manager](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | 3 Locations |
@@ -200,5 +202,3 @@
 | Dec 14 23:47 | P2 | Xtract One | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada |
 | Dec 14 23:29 | P3 | Lab37 | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/lab37/jobs/8979350002) | Los Angeles, CA |
 | Dec 14 23:00 | P3 | ATOMS Careers page | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/cssmerge/jobs/8986090002) | Los Angeles, CA |
-| Dec 14 22:43 | P2 | Salesforce | [GTM Strategy and Operations Associate Analyst](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/GTM-Strategy-and-Operations-Associate-Analyst_JR368698) | Indiana - Indianapolis |
-| Dec 14 22:02 | P3 | LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616) | Livermore, CA, United States |
