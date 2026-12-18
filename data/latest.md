@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 00:48 | P1 | Roblox | [[2027] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States |
 | Dec 18 00:32 | P2 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |
 | Dec 17 23:27 | P3 | Labcorp | [Intern - IT Business Analyst](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) | 2 Locations |
 | Dec 17 23:24 | P3 | Boulevard | [Customer Growth Specialist](https://job-boards.greenhouse.io/boulevard/jobs/4737309006) | Remote - USA |
@@ -201,4 +202,3 @@
 | Dec 14 19:20 | P3 | Indianapolis Colts | [Business Analytics Intern](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis, IN |
 | Dec 14 19:21 | P3 | Charles IT | [Revenue Operations Associate](https://apply.workable.com/j/4A833CA068) | Middletown, CT, US |
 | Dec 14 19:20 | P3 | Vontier | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC |
-| Dec 14 18:43 | P2 | HP | [Imaging and Print Business Internship](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States/Imaging-and-Print-Business-Internship_3168144) | Corvallis, Oregon, United States |
