@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 02:15 | P2 | PIKA | [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Palo Alto HQ |
 | Dec 18 01:41 | P3 | Saxobank | [Trading Risk Analyst for The Electronic Trading & Risk Support team](https://saxobank.wd3.myworkdayjobs.com/careeratsaxobank/job/Headquarters/Trading-Risk-Analyst-for-The-Electronic-Trading---Risk-Support-team_R-19375) | Headquarters |
 | Dec 18 01:41 | P3 | Sandoz | [2027 Rotational Program (Corporate Functions)](https://sandoz.wd103.myworkdayjobs.com/sandoz_careers/job/Plainsboro-New-Jersey/P-O-Associate_REQ-10033457-1) | Plainsboro (New Jersey) |
 | Dec 18 01:41 | P2 | Compass | [Pricing Intern (Summer 2027) Must sit 1-2 days in office within Greater Philadelphia](https://compass.wd501.myworkdayjobs.com/radian_external_career_site/job/Wayne-PA/Pricing-Intern--Summer-2027--Must-sit-1-2-days-in-office-within-Greater-Philadelphia_R20260112) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 14 21:36 | P3 | Publicmedia | [Project Finance Internship-Spring 2027](https://publicmedia.wd1.myworkdayjobs.com/private/job/Boston/Project-Finance-Internship-Spring-2027_R003433) | Boston |
 | Dec 14 21:08 | P2 | TRI | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |
 | Dec 14 20:30 | P3 | Airliquidehr | [Data Product Analyst](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411) | Radnor, PA (Airgas HO) |
-| Dec 14 20:30 | P2 | Abbott | [Associate Product Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2) | United States > Madison : 1 Exact Lane |
