@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 20:15 | P2 | Salesforce | [Analyst, Central Strategy - GPS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169) | Virginia - Mclean |
 | Dec 18 20:09 | P2 | Eulerity | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York |
 | Dec 18 20:09 | P2 | Addepar | [Product Analyst](https://job-boards.greenhouse.io/addepar1/jobs/8985761002) | Remote, Canada |
 | Dec 18 19:48 | P3 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
@@ -201,4 +202,3 @@
 | Dec 15 15:32 | P3 | Wireless Logic | [Revenue Operations Specialist](https://job-boards.eu.greenhouse.io/wirelesslogic/jobs/5047135101) | United States |
 | Dec 15 15:27 | P3 | Fnbcorp | [Summer 2027 Treasury Intern](https://fnbcorp.wd501.myworkdayjobs.com/fnbcorp/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928) | Pittsburgh, PA |
 | Dec 15 15:08 | P3 | Habitat Health | [Growth Field Marketing Associate](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) | California |
-| Dec 15 15:04 | P3 | WYND | [Coordinator, Business Operations I](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-area/Coordinator--Business-Operations-I_R-131972-1) | Orlando area |
