@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 20:09 | P2 | Eulerity | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York |
+| Dec 18 20:09 | P2 | Addepar | [Product Analyst](https://job-boards.greenhouse.io/addepar1/jobs/8985761002) | Remote, Canada |
 | Dec 18 19:48 | P3 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 | Dec 18 19:30 | P3 | Protege | [Strategy & Business Development Associate](https://jobs.ashbyhq.com/protege/69fe8475-714d-4028-9b0a-e8ee7cdf5091) | Remote |
 | Dec 18 19:18 | P3 | Faropoint | [Fund Finance Internship - Summer 2027](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) | Hoboken, New Jersey |
@@ -200,5 +202,3 @@
 | Dec 15 15:27 | P3 | Fnbcorp | [Summer 2027 Treasury Intern](https://fnbcorp.wd501.myworkdayjobs.com/fnbcorp/job/Pittsburgh-PA/Summer-2027-Treasury-Intern_2026-02928) | Pittsburgh, PA |
 | Dec 15 15:08 | P3 | Habitat Health | [Growth Field Marketing Associate](https://job-boards.greenhouse.io/habitathealth/jobs/5510573008) | California |
 | Dec 15 15:04 | P3 | WYND | [Coordinator, Business Operations I](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-area/Coordinator--Business-Operations-I_R-131972-1) | Orlando area |
-| Dec 15 15:11 | P3 | Red Bull | [2027 Internship, Summer - Corporate Partnerships](https://jobs.smartrecruiters.com/RedBull/744000167090939) | Harrison, NJ, United States |
-| Dec 15 13:12 | P3 | Right Hook Digital | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Nashville, TN, US |
