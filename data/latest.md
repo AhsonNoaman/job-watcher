@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 01:41 | P3 | Saxobank | [Trading Risk Analyst for The Electronic Trading & Risk Support team](https://saxobank.wd3.myworkdayjobs.com/careeratsaxobank/job/Headquarters/Trading-Risk-Analyst-for-The-Electronic-Trading---Risk-Support-team_R-19375) | Headquarters |
+| Dec 18 01:41 | P3 | Sandoz | [2027 Rotational Program (Corporate Functions)](https://sandoz.wd103.myworkdayjobs.com/sandoz_careers/job/Plainsboro-New-Jersey/P-O-Associate_REQ-10033457-1) | Plainsboro (New Jersey) |
+| Dec 18 01:41 | P2 | Compass | [Pricing Intern (Summer 2027) Must sit 1-2 days in office within Greater Philadelphia](https://compass.wd501.myworkdayjobs.com/radian_external_career_site/job/Wayne-PA/Pricing-Intern--Summer-2027--Must-sit-1-2-days-in-office-within-Greater-Philadelphia_R20260112) | 2 Locations |
 | Dec 18 01:07 | P2 | Themixglobal | [Assistant Project Manager (Co-Op program)](https://themixglobal.bamboohr.com/careers/83) | New York, New York |
 | Dec 18 00:48 | P1 | Roblox | [[2027] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States |
 | Dec 18 00:32 | P2 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |
@@ -199,6 +202,3 @@
 | Dec 14 21:08 | P2 | TRI | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |
 | Dec 14 20:30 | P3 | Airliquidehr | [Data Product Analyst](https://airliquidehr.wd3.myworkdayjobs.com/airgasexternalcareer/job/Radnor-PA-Airgas-HO/Data-Product-Analyst_R10106411) | Radnor, PA (Airgas HO) |
 | Dec 14 20:30 | P2 | Abbott | [Associate Product Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-2) | United States > Madison : 1 Exact Lane |
-| Dec 14 20:26 | P2 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI |
-| Dec 14 19:20 | P3 | Indianapolis Colts | [Business Analytics Intern](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Indianapolis, IN |
-| Dec 14 19:21 | P3 | Charles IT | [Revenue Operations Associate](https://apply.workable.com/j/4A833CA068) | Middletown, CT, US |
