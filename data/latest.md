@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 18:49 | P2 | Salesforce | [Analyst, Sales Strategy (AMER)](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166) | Virginia - Mclean |
 | Dec 18 18:37 | P3 | Gridium | [GTM Associate](https://apply.workable.com/j/B9E347B743) | US |
 | Dec 18 18:37 | P3 | QbDVision, Inc. | [Commercial Operations Specialist](https://apply.workable.com/j/021C91B506) | Rochester, NY, US |
 | Dec 18 17:49 | P2 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA |
@@ -201,4 +202,3 @@
 | Dec 15 07:39 | P3 | Donaldson | [Supply Chain Intern](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Dixon-IL-USA/Supply-Chain-Intern_JR-27951) | Dixon, IL (USA) |
 | Dec 15 07:39 | P3 | Americanfidelity | [Product Strategy Analyst I](https://americanfidelity.wd5.myworkdayjobs.com/external/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178) | Oklahoma City, Oklahoma |
 | Dec 15 07:39 | P3 | RYAN | [Summer 2027 Intern, Business Solutions](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020812-1) | Plano TX |
-| Dec 15 05:25 | P3 | AVAV | [Finance Intern](https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA |
