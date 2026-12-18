@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 19:48 | P3 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
 | Dec 18 19:30 | P3 | Protege | [Strategy & Business Development Associate](https://jobs.ashbyhq.com/protege/69fe8475-714d-4028-9b0a-e8ee7cdf5091) | Remote |
 | Dec 18 19:18 | P3 | Faropoint | [Fund Finance Internship - Summer 2027](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) | Hoboken, New Jersey |
 | Dec 18 19:14 | P3 | AERO | [2027 Thermostructures Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) | El Segundo, CA |
@@ -201,4 +202,3 @@
 | Dec 15 15:04 | P3 | WYND | [Coordinator, Business Operations I](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-area/Coordinator--Business-Operations-I_R-131972-1) | Orlando area |
 | Dec 15 15:11 | P3 | Red Bull | [2027 Internship, Summer - Corporate Partnerships](https://jobs.smartrecruiters.com/RedBull/744000167090939) | Harrison, NJ, United States |
 | Dec 15 13:12 | P3 | Right Hook Digital | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Nashville, TN, US |
-| Dec 15 13:06 | P3 | Atira | [Founding Deployment Strategist US](https://jobs.ashbyhq.com/atira/43d5b973-6956-47c7-9386-fb5d066e7a11) | New York |
