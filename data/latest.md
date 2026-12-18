@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 19:18 | P3 | Faropoint | [Fund Finance Internship - Summer 2027](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) | Hoboken, New Jersey |
+| Dec 18 19:14 | P3 | AERO | [2027 Thermostructures Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) | El Segundo, CA |
 | Dec 18 19:01 | P2 | Toast | [Product Analyst](https://careers.toasttab.com/jobs?gh_jid=8494905) | Remote, US |
 | Dec 18 18:49 | P2 | Salesforce | [Analyst, Sales Strategy (AMER)](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166) | Virginia - Mclean |
 | Dec 18 18:37 | P3 | Gridium | [GTM Associate](https://apply.workable.com/j/B9E347B743) | US |
@@ -200,5 +202,3 @@
 | Dec 15 13:12 | P3 | Right Hook Digital | [Growth Strategist - Remote](https://apply.workable.com/j/5F0667098B) | Nashville, TN, US |
 | Dec 15 13:06 | P3 | Atira | [Founding Deployment Strategist US](https://jobs.ashbyhq.com/atira/43d5b973-6956-47c7-9386-fb5d066e7a11) | New York |
 | Dec 15 10:09 | P3 | N8N | [Deployment Strategist / Remote / US East Coast](https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a) | Massachusetts, United States / California, United  |
-| Dec 15 07:39 | P3 | Donaldson | [Supply Chain Intern](https://donaldson.wd115.myworkdayjobs.com/donaldsoncareers/job/Dixon-IL-USA/Supply-Chain-Intern_JR-27951) | Dixon, IL (USA) |
-| Dec 15 07:39 | P3 | Americanfidelity | [Product Strategy Analyst I](https://americanfidelity.wd5.myworkdayjobs.com/external/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178) | Oklahoma City, Oklahoma |
