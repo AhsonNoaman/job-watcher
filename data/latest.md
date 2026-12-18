@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 05:03 | P1 | Vanguard | [College to Corporate IT Internship - Technical Product Manager](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | 3 Locations |
 | Dec 18 02:48 | P3 | Tinuiti | [TV, Video, Audio & Display Strategist (Youtube Strategy))](https://tinuiti.wd12.myworkdayjobs.com/tinuiti/job/New-York-City/TV--Video--Audio---Display-Strategist--Youtube-Focused-_R26_919-1) | New York City |
 | Dec 18 02:15 | P2 | PIKA | [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Palo Alto HQ |
 | Dec 18 01:41 | P3 | Saxobank | [Trading Risk Analyst for The Electronic Trading & Risk Support team](https://saxobank.wd3.myworkdayjobs.com/careeratsaxobank/job/Headquarters/Trading-Risk-Analyst-for-The-Electronic-Trading---Risk-Support-team_R-19375) | Headquarters |
@@ -201,4 +202,3 @@
 | Dec 14 22:02 | P3 | LLNL | [Biosciences and Biotechnology Division Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017440616) | Livermore, CA, United States |
 | Dec 14 21:36 | P3 | Baxter | [Intern - Commercial Analytics](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, Illinois |
 | Dec 14 21:36 | P3 | Publicmedia | [Project Finance Internship-Spring 2027](https://publicmedia.wd1.myworkdayjobs.com/private/job/Boston/Project-Finance-Internship-Spring-2027_R003433) | Boston |
-| Dec 14 21:08 | P2 | TRI | [Robotics Intern, Program Management and Operations](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8) | Cambridge, MA |
