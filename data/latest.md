@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 16:15 | P3 | Western Digital | [Undergraduate Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321162) | San Jose, CA, United States |
+| Dec 18 16:15 | P3 | Expeditors | [Strategic Account Operations Analyst - Export](https://jobs.smartrecruiters.com/expeditors/744000167674669) | Ellenwood, GA, United States |
+| Dec 18 16:15 | P3 | Expeditors | [Strategic Account Operations Analyst - Import](https://jobs.smartrecruiters.com/expeditors/744000167677989) | Ellenwood, GA, United States |
+| Dec 18 16:15 | P2 | Harvard University | [Strategic Analytics Fellow](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636) | Cambridge, MA, United States |
 | Dec 18 16:06 | P3 | Fernstone | [Founding Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/1ed69830-8609-4111-9479-0dd0a20db99a) | New York City |
 | Dec 18 15:15 | P3 | Learfield | [Corporate FP&A Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-FP-A-Intern_R101676) | Dallas, TX |
 | Dec 18 15:15 | P2 | Learfield | [Brand Strategy Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Brand-Strategy-Intern_R101678-1) | Dallas, TX |
@@ -198,7 +202,3 @@
 | Dec 15 03:12 | P3 | Jobgether | [Strategy Account Coordinator](https://jobs.lever.co/jobgether/f7766067-c64c-481d-b3df-3aca6aba2778) | Canada |
 | Dec 15 03:11 | P3 | Empower | [Client Experience Specialist - Personal Strategy](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Client-Experience-Specialist---Personal-Strategy_R0062971) | Nationwide Remote |
 | Dec 15 03:09 | P3 | Celestica | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto, ON, Canada |
-| Dec 15 03:09 | P2 | Carnival Corporation | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Fort Lauderdale, FL |
-| Dec 15 02:05 | P3 | Markelcorp | [2027 Finance Internship Program](https://markelcorp.wd5.myworkdayjobs.com/globalcareers/job/Richmond-VA/XMLNAME-2027-Finance-Internship-Program_R0023773-1) | Richmond, VA |
-| Dec 15 02:05 | P2 | Manulife | [Digital Product Analyst](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Boston-Massachusetts/Digital-Product-Analyst_JR26090926-1) | 2 Locations |
-| Dec 15 00:57 | P2 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |
