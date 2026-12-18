@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 21:31 | P1 | Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | 2 Locations |
 | Dec 18 21:30 | P3 | Agentmail | [Founding Strategy & Operations Associate](https://jobs.ashbyhq.com/agentmail/6dd66701-ba88-47a9-a497-b6f23585d26e) | San Francisco |
 | Dec 18 21:22 | P2 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289) | Charlottesville, VA, United States |
 | Dec 18 21:09 | P2 | Rubrik Job Board | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA |
@@ -201,4 +202,3 @@
 | Dec 15 17:35 | P2 | Centene | [Quality Strategy Undergraduate Summer Intern](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Quality-Strategy-Undergraduate-Summer-Intern_1667826) | Remote-MO |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Oncology Data Strategy, Digital & Infrastructure Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States |
 | Dec 15 17:30 | P2 | Corcept Therapeutics | [Emerging Markets Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | Redwood City, California, United States |
-| Dec 15 17:30 | P2 | Corcept Therapeutics | [Development Operations Intern](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) | Redwood City, California, United States |
