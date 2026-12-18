@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 18 18:37 | P3 | Gridium | [GTM Associate](https://apply.workable.com/j/B9E347B743) | US |
+| Dec 18 18:37 | P3 | QbDVision, Inc. | [Commercial Operations Specialist](https://apply.workable.com/j/021C91B506) | Rochester, NY, US |
 | Dec 18 17:49 | P2 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA |
 | Dec 18 17:20 | P2 | Unanet | [Marketing Operations Intern](https://job-boards.greenhouse.io/unanet/jobs/8236321003) | Remote |
 | Dec 18 17:20 | P2 | Unanet | [AI Data Strategy Intern](https://job-boards.greenhouse.io/unanet/jobs/8234884003) | Remote |
@@ -200,5 +202,3 @@
 | Dec 15 07:39 | P3 | Americanfidelity | [Product Strategy Analyst I](https://americanfidelity.wd5.myworkdayjobs.com/external/job/Oklahoma-City-Oklahoma/Product-Strategy-Analyst-I_JR1178) | Oklahoma City, Oklahoma |
 | Dec 15 07:39 | P3 | RYAN | [Summer 2027 Intern, Business Solutions](https://ryan.wd1.myworkdayjobs.com/ryancareers/job/Plano/Summer-2027-Intern--Business-Solutions_R0020812-1) | Plano TX |
 | Dec 15 05:25 | P3 | AVAV | [Finance Intern](https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Finance-Intern_9606) | Simi Valley, CA |
-| Dec 15 04:40 | P3 | Sila | [Intern - Finance](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | Alameda, CA |
-| Dec 15 04:19 | P3 | WYND | [Coordinator I, Business Operations](https://wynd.wd5.myworkdayjobs.com/external/job/San-Diego-area/Coordinator-I--Business-Operations_R-133314) | San Diego area |
