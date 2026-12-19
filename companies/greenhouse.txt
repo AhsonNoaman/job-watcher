@@ -5127,7 +5127,6 @@ specialtydentalbrands
 specterops
 spectrumvascular
 speechify
-speechmatics
 speedbaywarehousesolutions
 spektrum
 sphereentertainment
