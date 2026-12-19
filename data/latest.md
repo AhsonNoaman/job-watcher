@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
+| Dec 19 13:50 | P3 | Carmax | [Business Operations Associate](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Office-Associate_JR-120064-1) | CO - Colorado Springs |
+| Dec 19 13:50 | P3 | Carmax | [Business Operations Associate (Part-Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Operations-Associate--Part-Time-_JR-185262-1) | CO - Colorado Springs |
 | Dec 19 12:42 | P3 | Americanredcross | [Business Operations Coordinator](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Abilene-TX/Business-Operations-Coordinator_RC92508) | 2 Locations |
 | Dec 19 11:34 | P2 | Generac | [Operations Strategy & Transformation Intern](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR19431) | Waukesha, WI - USA |
 | Dec 19 10:26 | P2 | Manningnapier | [Portfolio Operations Intern](https://manningnapier.wd1.myworkdayjobs.com/manning-napier/job/Fairport-NY/Portfolio-Operations-Intern_R254) | Fairport, NY |
@@ -199,6 +202,3 @@
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (LATAM)](https://jobs.ashbyhq.com/august/f2be9684-b215-4e70-b610-4f620232b576) | New York City |
 | Dec 15 21:03 | P3 | Empower | [Brokerage Product Operations Analyst](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Brokerage-Product-Operations-Analyst_R0064164) | Nationwide Remote |
 | Dec 15 21:01 | P3 | DaVita | [Hospital Services Strategy and Operations Analyst](https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Hospital-Services-Strategy-and-Operations-Analyst_R0490033) | Denver, CO |
-| Dec 15 21:01 | P3 | Royal Bank of Canada | [Procurement Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1) | Toronto, ON, Canada |
-| Dec 15 21:01 | P2 | Akamai Technologies | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Remote in USA |
-| Dec 15 21:00 | P1 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
