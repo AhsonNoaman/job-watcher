@@ -2,6 +2,13 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 01:07 | P3 | WEG Electric Corp | [Logistics & Supply Chain Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741601) | Duluth, GA |
+| Dec 19 01:07 | P3 | Corteva | [Intern - Commercial Excellence - Centurion & Paarl](https://corteva.wd5.myworkdayjobs.com/corteva/job/Centurion-Gauteng-South-Africa/Intern---Commercial-Excellence---Centurion---Paarl_248529W) | 2 Locations |
+| Dec 19 01:07 | P3 | The Rose | [Part-Time Human Resource Generalist](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741466) | Houston, TX |
+| Dec 19 01:05 | P3 | Jamcity | [HRIS Generalist](https://jobs.lever.co/jamcity/d514ca9e-a3bb-45fc-8de1-74c873cba180) | Culver City, CA |
+| Dec 19 01:07 | P3 | Whisker | [Sourcing & Logistics Summer Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4742733) | Auburn Hills, MI |
+| Dec 19 01:07 | P2 | WEG Electric Corp | [Project Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741552) | Duluth, GA |
+| Dec 19 01:07 | P2 | WEG Electric Corp | [Product Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741273) | Duluth, GA |
 | Dec 18 22:47 | P2 | Opusclip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |
 | Dec 18 22:55 | P2 | Paradigm | [Business Operations Associate](https://jobs.ashbyhq.com/paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8) | San Francisco, CA |
 | Dec 18 22:29 | P2 | Crusoe | [Procurement / Strategic Sourcing Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) | Denver, CO - US |
@@ -195,10 +202,3 @@
 | Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
 | Dec 15 19:54 | P2 | Caterpillar | [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) | Nashville, TN |
-| Dec 15 19:54 | P2 | GE Vernova | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Schenectady, NY |
-| Dec 15 19:40 | P2 | Spoton | [Associate Product Manager-Menus](https://jobs.ashbyhq.com/spoton/3444e76f-dcd5-4768-a09b-e25e18a985c5) | Chicago, IL / New York, NY / Austin, TX |
-| Dec 15 19:24 | P3 | Bfsaul | [Investment Intern (Summer 2027)](https://jobs.lever.co/bfsaul/4b833ebc-24a2-4366-b8af-7fda425414ac) | Bethesda, Maryland |
-| Dec 15 19:07 | P2 | AECOM | [Risk Management Intern](https://jobs.smartrecruiters.com/aecom2/744000167290089) | New York, NY, United States |
-| Dec 15 18:50 | P3 | Racetrac | [Supply Chain Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Supply-Chain-Intern_R10021027) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
-| Dec 15 18:50 | P3 | Racetrac | [Strategic Sourcing Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Strategic-Sourcing-Intern_R10021024) | 200 Galleria Parkway SE Suite 900 Atlanta, GA 3033 |
-| Dec 15 18:49 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Toronto/ASSOCIATE--GROWTH---TRANSITION-CAPITAL_R-8587) | Toronto |
