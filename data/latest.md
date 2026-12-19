@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 05:54 | P3 | CSWG | [Mezzanine Generalist Nights](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/York-PA/Mezzanine-Generalist-Nights_R-269755-1) | York, PA |
 | Dec 19 04:47 | P3 | BIRD | [Project Risk Analyst - Industrial East](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Project-Risk-Analyst---Industrial-East_JR-10091) | Mississauga, ON |
 | Dec 19 03:37 | P2 | Revolution Medicines | [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Redwood City, CA |
 | Dec 19 02:30 | P3 | Sentient Industries | [Business Operations Associate](https://apply.workable.com/j/A0735A6D20) | Austin, TX, US |
@@ -201,4 +202,3 @@
 | Dec 15 21:01 | P1 | CrowdStrike | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | Sunnyvale, CA |
 | Dec 15 20:52 | P3 | Samsung Research America Internship | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View,  CA, USA |
 | Dec 15 20:39 | P3 | AVAV | [People & Culture Generalist](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/People---Culture-Generalist_9621) | Albuquerque, NM |
-| Dec 15 20:47 | P2 | Handshake | [Data Partnerships Associate, Generalist](https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc) | Nashville, TN |
