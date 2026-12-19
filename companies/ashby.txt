@@ -2108,7 +2108,6 @@ oh
 Ohr
 oktoberagency
 old-well-labs
-oligo
 olix
 ollama
 olly-olly
