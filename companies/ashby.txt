@@ -155,7 +155,6 @@ Ampersand
 amplify
 Amplitude
 amplo
-anagram
 anam
 anara
 andela
