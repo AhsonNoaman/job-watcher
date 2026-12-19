@@ -2662,7 +2662,6 @@ rwazi
 rwx
 rxvantage
 s2
-sabi
 sable
 Safe
 safelease
