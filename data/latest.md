@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 03:37 | P2 | Revolution Medicines | [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Redwood City, CA |
 | Dec 19 02:30 | P3 | Sentient Industries | [Business Operations Associate](https://apply.workable.com/j/A0735A6D20) | Austin, TX, US |
 | Dec 19 01:28 | P1 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | Hybrid |
 | Dec 19 01:21 | P2 | Santander | [Digital Product Management & Transformation Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | Miami, FL / NYC |
@@ -201,4 +202,3 @@
 | Dec 15 20:39 | P3 | AVAV | [People & Culture Generalist](https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/People---Culture-Generalist_9621) | Albuquerque, NM |
 | Dec 15 20:47 | P2 | Handshake | [Data Partnerships Associate, Generalist](https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc) | Nashville, TN |
 | Dec 15 20:21 | P2 | AbbVie | [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/abbvie/3743990017461776) | North Chicago, IL, United States |
-| Dec 15 20:12 | P3 | Voldex | [3D Art Generalist - Brookhaven](https://jobs.ashbyhq.com/voldex/dfe89ccb-1873-4fb5-af16-33fa6eeb12ef) | Remote - Canada / Remote - Philippines / Remote -  |
