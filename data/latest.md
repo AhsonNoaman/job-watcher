@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 01:21 | P2 | Santander | [Digital Product Management & Transformation Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | Miami, FL / NYC |
 | Dec 19 01:07 | P3 | WEG Electric Corp | [Logistics & Supply Chain Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741601) | Duluth, GA |
 | Dec 19 01:07 | P3 | Corteva | [Intern - Commercial Excellence - Centurion & Paarl](https://corteva.wd5.myworkdayjobs.com/corteva/job/Centurion-Gauteng-South-Africa/Intern---Commercial-Excellence---Centurion---Paarl_248529W) | 2 Locations |
 | Dec 19 01:07 | P3 | The Rose | [Part-Time Human Resource Generalist](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741466) | Houston, TX |
@@ -201,4 +202,3 @@
 | Dec 15 20:12 | P3 | Voldex | [3D Art Generalist - Brookhaven](https://jobs.ashbyhq.com/voldex/dfe89ccb-1873-4fb5-af16-33fa6eeb12ef) | Remote - Canada / Remote - Philippines / Remote -  |
 | Dec 15 19:57 | P2 | SEC | [Mobile Networks Marketing & Strategy Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864) | 6625 Excellence Way, Plano, TX, USA |
 | Dec 15 19:54 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/CECA95C658) | New York, NY, US |
-| Dec 15 19:54 | P2 | Caterpillar | [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729) | Nashville, TN |
