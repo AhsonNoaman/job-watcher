@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 21:45 | P3 | Doterra | [Project Coordinator, Business Strategy and Training (North America market)](https://doterra.wd1.myworkdayjobs.com/doterracareers/job/Pleasant-Grove-UT/Project-Coordinator_JR2710) | Pleasant Grove, UT |
 | Dec 19 16:05 | P2 | BlackRock | [Associate, Corporate Strategy & Planning](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1) | New York, NY |
 | Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
 | Dec 19 13:50 | P3 | Carmax | [Business Operations Associate](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Office-Associate_JR-120064-1) | CO - Colorado Springs |
@@ -201,4 +202,3 @@
 | Dec 15 22:01 | P3 | Matia | [Business Operations Associate](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) | Miami |
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | UK / Remote |
 | Dec 15 21:44 | P3 | August | [AI Deployment Strategist (LATAM)](https://jobs.ashbyhq.com/august/f2be9684-b215-4e70-b610-4f620232b576) | New York City |
-| Dec 15 21:03 | P3 | Empower | [Brokerage Product Operations Analyst](https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Brokerage-Product-Operations-Analyst_R0064164) | Nationwide Remote |
