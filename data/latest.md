@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 19 11:34 | P2 | Generac | [Operations Strategy & Transformation Intern](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR19431) | Waukesha, WI - USA |
 | Dec 19 10:26 | P2 | Manningnapier | [Portfolio Operations Intern](https://manningnapier.wd1.myworkdayjobs.com/manning-napier/job/Fairport-NY/Portfolio-Operations-Intern_R254) | Fairport, NY |
 | Dec 19 05:54 | P3 | CSWG | [Mezzanine Generalist Nights](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/York-PA/Mezzanine-Generalist-Nights_R-269755-1) | York, PA |
 | Dec 19 04:47 | P3 | BIRD | [Project Risk Analyst - Industrial East](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Project-Risk-Analyst---Industrial-East_JR-10091) | Mississauga, ON |
@@ -201,4 +202,3 @@
 | Dec 15 21:01 | P2 | Akamai Technologies | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Remote in USA |
 | Dec 15 21:00 | P1 | Oscar Health | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | New York, New York, United States |
 | Dec 15 21:01 | P1 | CrowdStrike | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | Sunnyvale, CA |
-| Dec 15 20:52 | P3 | Samsung Research America Internship | [2027 Summer Intern, Open Innovation, Visual Display Partnerships](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 665 Clyde Avenue, Mountain View,  CA, USA |
