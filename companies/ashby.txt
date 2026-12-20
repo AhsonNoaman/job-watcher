@@ -1334,7 +1334,6 @@ haystacknews
 hcompany
 Headstart
 headway
-healthaxis
 healthleap
 HealthMatch
 healthsherpa
@@ -3221,7 +3220,6 @@ trm-labs
 trovehq
 troveo
 trovy
-trucksmarter
 true-talent-solutions-partners
 truelinkfinancial
 truelogic
