@@ -3858,7 +3858,6 @@ mattioliwoods|wd3|careers
 mattressfirm|wd1|corporatecareers
 mattressfirm|wd1|mattressfirmcareers
 mattressfirm|wd1|operationscareers
-mattressfirm|wd1|salescareers
 mattressfirm|wd1|sleepexpertscareers
 maurices|wd5|us_retail_jobs
 mavenir|wd1|mavenir_careers
