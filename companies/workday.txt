@@ -3706,7 +3706,6 @@ lnw|wd5|lightwonderexternalcareershttp
 lnw|wd5|sciplayexternalcareerssite
 loewscorp|wd1|loewscorp
 loewshotels|wd5|loewshotels
-loganhealth|wd1|logan_careers
 logicalis|wd3|izenocareers
 logicalis|wd3|logicaliscareers
 logitech|wd5|logitech
