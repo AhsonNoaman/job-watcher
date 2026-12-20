@@ -279,7 +279,6 @@ allegion|wd5|careers_gps
 allegion|wd5|careers_gps-germany
 allegion|wd5|careers_gps_dutch
 allegion|wd5|careers_gps_poland
-allegion|wd5|careers_interflex
 allegion|wd5|careers_normbau
 allegion|wd5|careers_normbau_france
 allegion|wd5|careers_normbau_germany
