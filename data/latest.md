@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 20 01:07 | P3 | Amherst | [Investment Analyst (Boston, MA)](https://amherst.wd5.myworkdayjobs.com/amherst_jobs/job/Amherst-Campus/Investment-Analyst--Boston--MA-_JR7154) | Amherst Campus |
+| Dec 20 01:07 | P3 | WLFN | [Special Projects Coordinator](https://wlfn.bamboohr.com/careers/305) | Williams Lake, British Columbia |
+| Dec 20 01:07 | P3 | Hambletonhandyman | [Business Operations Analyst](https://hambletonhandyman.bamboohr.com/careers/95) | Manassas, Virginia |
+| Dec 20 01:07 | P2 | Legacy National Bank | [Credit Analyst Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4746082) | Springdale, AR |
 | Dec 19 21:45 | P3 | Doterra | [Project Coordinator, Business Strategy and Training (North America market)](https://doterra.wd1.myworkdayjobs.com/doterracareers/job/Pleasant-Grove-UT/Project-Coordinator_JR2710) | Pleasant Grove, UT |
 | Dec 19 16:05 | P2 | BlackRock | [Associate, Corporate Strategy & Planning](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1) | New York, NY |
 | Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
@@ -198,7 +202,3 @@
 | Dec 15 23:42 | P3 | LLNL | [Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017471976) | Livermore, CA, United States |
 | Dec 15 23:15 | P3 | Evolv Technologies Inc. | [Customer & Product Marketing Intern (Summer 27')](https://apply.workable.com/j/945B71A521) | Waltham, MA, US |
 | Dec 15 23:09 | P2 | Directsupply | [Category Management Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Category-Management-Intern_REQ-2026-2618) | Milwaukee, WI |
-| Dec 15 22:09 | P3 | Cabotcorp | [Undergraduate Intern - Battery Materials](https://cabotcorp.wd12.myworkdayjobs.com/careers/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1) | Billerica, MA |
-| Dec 15 22:01 | P3 | Matia | [Business Operations Associate](https://jobs.ashbyhq.com/matia/b557189c-2da3-4544-8f95-5c355d561a5c) | Miami |
-| Dec 15 21:44 | P3 | August | [AI Deployment Strategist (UK)](https://jobs.ashbyhq.com/august/4ffcceb1-e0e5-4e7c-a064-3edb0588edd8) | UK / Remote |
-| Dec 15 21:44 | P3 | August | [AI Deployment Strategist (LATAM)](https://jobs.ashbyhq.com/august/f2be9684-b215-4e70-b610-4f620232b576) | New York City |
