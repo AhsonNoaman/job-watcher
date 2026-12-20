@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 20 15:41 | P3 | iA Financial Group | [Investment Data Management and Governance Analyst Student Intern](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Montreal, QC, Canada / Québec City, QC, Canada |
 | Dec 20 01:07 | P3 | Amherst | [Investment Analyst (Boston, MA)](https://amherst.wd5.myworkdayjobs.com/amherst_jobs/job/Amherst-Campus/Investment-Analyst--Boston--MA-_JR7154) | Amherst Campus |
 | Dec 20 01:07 | P3 | WLFN | [Special Projects Coordinator](https://wlfn.bamboohr.com/careers/305) | Williams Lake, British Columbia |
 | Dec 20 01:07 | P3 | Hambletonhandyman | [Business Operations Analyst](https://hambletonhandyman.bamboohr.com/careers/95) | Manassas, Virginia |
@@ -201,4 +202,3 @@
 | Dec 16 00:23 | P3 | Pacific Northwest National Laboratory | [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) | Seattle, WA / Richland, WA |
 | Dec 15 23:42 | P3 | LLNL | [Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990017471976) | Livermore, CA, United States |
 | Dec 15 23:15 | P3 | Evolv Technologies Inc. | [Customer & Product Marketing Intern (Summer 27')](https://apply.workable.com/j/945B71A521) | Waltham, MA, US |
-| Dec 15 23:09 | P2 | Directsupply | [Category Management Intern](https://directsupply.wd501.myworkdayjobs.com/direct-supply-careers/job/Milwaukee-WI/Category-Management-Intern_REQ-2026-2618) | Milwaukee, WI |
