@@ -2676,7 +2676,6 @@ Sahara
 sail
 sailorhealth
 sailpeak
-sainapse
 salesape-ai
 salesjack
 SalesPatriot
