@@ -291,7 +291,6 @@ allegion|wd5|de_ch_karriere_interflex
 allegion|wd5|earlytalent_careers
 allegion|wd5|en_career_interflex
 allegion|wd5|engineering_careers
-allegion|wd5|interflex_belgium
 allegion|wd5|interflex_german
 allegion|wd5|manufacturing_careers
 allegion|wd5|plano
