@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 21:17 | P3 | SEC | [Logistics Analyst – Transportation Innovation Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) | 3 MacArthur Place, Santa Ana, CA, USA |
+| Dec 21 21:20 | P3 | Oportun | [Program Strategy Specialist (R14408)](https://job-boards.greenhouse.io/oportun/jobs/4766368005) | Remote - MX |
 | Dec 21 20:54 | P3 | Graham Capital Management, L.P. | [Risk Analyst](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005?gh_jid=4766354005) | Norwalk, Connecticut, United States |
 | Dec 21 20:42 | P3 | Jbhunt | [Operations Internship](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Atlanta-GA---2727-Paces-Ferry-Rd-SE/Operations-Internship_00656571-1) | Atlanta, GA - 2727 Paces Ferry Rd SE |
 | Dec 21 20:29 | P2 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA |
@@ -200,5 +202,3 @@
 | Dec 16 17:09 | P3 | AERO | [2027 Space Industry Market & Business Analyst Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Space-Industry-Market---Business-Analyst-Graduate-Intern_R017491) | 2 Locations |
 | Dec 16 17:07 | P2 | T-Mobile | [AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) | Bellevue, WA |
 | Dec 16 17:09 | P2 | AERO | [2027 Space Policy and Strategy Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370) | Crystal City, VA |
-| Dec 16 17:07 | P2 | CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote in USA |
-| Dec 16 16:55 | P3 | Oshkoshcorporation | [Strategic Sourcing Supply Chain Intern (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756) | Appleton, Wisconsin, United States |
