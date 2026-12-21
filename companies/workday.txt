@@ -3137,7 +3137,6 @@ huntington|wd5|hnbcareers
 huntsman|wd1|huntsman
 huron|wd1|huroncareers
 husqvarnagroup|wd3|external_career_site
-husqvarnagroup|wd3|job
 hydroottawa|wd3|envari_ottawa_careersite
 hydroottawa|wd3|hydro_ottawa_careersite
 hyperiongrp|wd3|broadbean_external
