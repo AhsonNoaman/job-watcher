@@ -847,7 +847,6 @@ distill
 distributed-spectrum
 Distyl
 ditto
-dittoai
 DivineResearch
 dlc-inc
 docebo
