@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 19:29 | P2 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) |
 | Dec 21 19:21 | P3 | Housecall Pro | [Forward Deployed Strategist, Business Operations](https://www.housecallpro.com/careers/open-positions/?gh_jid=6302377004) | United States |
 | Dec 21 19:17 | P2 | NC | [Statewide Apprenticeship Program Manager](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Statewide-Apprenticeship-Program-Manager_JR-131040) | Wake County, NC |
 | Dec 21 18:47 | P2 | Hearst | [Associate Product Manager - Digital Mobile & Streaming](https://job-boards.greenhouse.io/hearst/jobs/4561923009) | TBD |
@@ -201,4 +202,3 @@
 | Dec 16 11:34 | P3 | Yeticoolers | [Technology Business Analyst Intern](https://yeticoolers.wd5.myworkdayjobs.com/yeti/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563) | Austin, Texas |
 | Dec 16 11:34 | P3 | DTNA | [Aftermarket Procurement Intern](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Aftermarket-Procurement-Intern_DT-21103) | Portland, OR US |
 | Dec 16 11:34 | P3 | DTNA | [Supply Chain Artificial Intelligence & Digital Transformation Intern](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | Portland, OR US |
-| Dec 16 10:54 | P3 | Jobgether | [Go-to-Market Strategist, Agentic Marketing](https://jobs.lever.co/jobgether/44fb72f3-e0a0-4c96-beb1-51e5795758f1) | Canada |
