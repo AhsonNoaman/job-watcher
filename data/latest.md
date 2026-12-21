@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 19:51 | P3 | Forus | [Health Systems Deployment Strategist](https://jobs.ashbyhq.com/forus/b7aef078-ce6b-4ed1-968c-e6c9b8c75bab) | New York office |
 | Dec 21 19:29 | P2 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) |
 | Dec 21 19:21 | P3 | Housecall Pro | [Forward Deployed Strategist, Business Operations](https://www.housecallpro.com/careers/open-positions/?gh_jid=6302377004) | United States |
 | Dec 21 19:17 | P2 | NC | [Statewide Apprenticeship Program Manager](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Statewide-Apprenticeship-Program-Manager_JR-131040) | Wake County, NC |
@@ -201,4 +202,3 @@
 | Dec 16 12:41 | P2 | Thomson Reuters | [Associate Product Manager](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Chile-Santiago/Associate-Product-Manager_JREQ206675) |  |
 | Dec 16 11:34 | P3 | Yeticoolers | [Technology Business Analyst Intern](https://yeticoolers.wd5.myworkdayjobs.com/yeti/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563) | Austin, Texas |
 | Dec 16 11:34 | P3 | DTNA | [Aftermarket Procurement Intern](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Aftermarket-Procurement-Intern_DT-21103) | Portland, OR US |
-| Dec 16 11:34 | P3 | DTNA | [Supply Chain Artificial Intelligence & Digital Transformation Intern](https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Portland-OR-US/Supply-Chain-Artificial-Intelligence---Digital-Transformation-Intern_DT-21054-1) | Portland, OR US |
