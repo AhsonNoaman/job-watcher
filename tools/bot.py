@@ -23,6 +23,11 @@ chat until the line is gone, so the code stays in the queue for the engine. It a
     python tools/bot.py listen --stop-file "$RUNNER_TEMP/bot.stop" --max-seconds 800   # watch.yml
     python tools/bot.py ask "/p1"                                                      # print an answer here
 
+Tap-to-submit: the resume engine's "Ready for your tap" cards carry two buttons. A tap on one (a callback
+query from this chat, data "tap:submit|skip:<key>:<fingerprint>") is passed to the resume repository as a
+job-tap dispatch (RESUME_REPO, DISPATCH_TOKEN), the card's buttons are taken off, and Telegram shows a short
+answer. The engine records it and submits on the Mac's next run, only if the form still matches the card.
+
 This repository is public and so are its Actions logs: the listener prints how long it ran and its error
 count, never your applications or when you used it.
 """
@@ -55,17 +60,18 @@ CHUNK = 3800             # Telegram's limit is 4096 characters a message
 
 ALIASES = {"p1": "p1", "p2": "p2", "recent": "recent", "list": "recent", "applied": "applied", "submitted": "applied",
            "todo": "todo", "stats": "stats", "status": "stats", "help": "help", "start": "help", "commands": "help"}
-OPEN = ("needs_you", "needs_local", "error")   # what /todo lists: waiting for him, or given up on by the engine
+OPEN = ("needs_you", "needs_local", "error", "awaiting_tap")   # what /todo lists: waiting for him, or given up on by the engine
 DEFAULT_DAYS = {"p1": 7, "p2": 3, "recent": 2, "applied": 7, "todo": 0}
 MENU = [("p1", "P1 matches, last 7 days (add a number for more days)"), ("p2", "P2 matches, last 3 days"),
         ("recent", "P1 and P2, last 2 days"), ("applied", "applications submitted, last 7 days"),
         ("todo", "everything waiting for you"), ("stats", "counts for today and the week"), ("help", "what I answer")]
 
 ICON = {"submitted": "✅", "needs_you": "✋", "needs_local": "💻", "ready": "⏳", "check": "⏳", "capped": "⏸",
-        "closed": "🚫", "duplicate": "↩️", "skipped": "⏭", "deferred": "🕓", "error": "⚠️", "filled": "📝", "new": "🆕"}
+        "closed": "🚫", "duplicate": "↩️", "skipped": "⏭", "deferred": "🕓", "error": "⚠️", "filled": "📝", "new": "🆕", "awaiting_tap": "👆"}
 WORD = {"submitted": "applied", "needs_you": "need you", "needs_local": "for your computer", "ready": "waiting",
         "capped": "cap reached", "closed": "closed", "duplicate": "already applied", "skipped": "skipped",
-        "deferred": "tomorrow", "error": "error", "filled": "rehearsed", "new": "just found"}
+        "deferred": "tomorrow", "error": "error", "filled": "rehearsed", "new": "just found",
+        "awaiting_tap": "waiting for your tap"}
 
 
 # ------------------------------------------------------------------ data
@@ -368,17 +374,65 @@ class Board:
         return (None if self.problem else self.rows), self.problem
 
 
+TAP_RX = re.compile(r"^tap:(submit|skip):([A-Za-z0-9:_\-.]{1,40}):([0-9a-f]{8})$")
+
+
+def parse_tap(cq: dict, chat: str) -> dict | None:
+    """A tap on a card's button, from this chat only: {"id", "action", "key", "fp", "message_id"}; None otherwise."""
+    msg = cq.get("message") or {}
+    if str((msg.get("chat") or {}).get("id")) != str(chat):
+        return None
+    m = TAP_RX.match(cq.get("data") or "")
+    if not m:
+        return None
+    return {"id": cq.get("id"), "action": m.group(1), "key": m.group(2), "fp": m.group(3), "message_id": msg.get("message_id")}
+
+
+def dispatch_tap(t: dict) -> bool:
+    """The tap, to the resume repository (its tap workflow records it). Needs RESUME_REPO and DISPATCH_TOKEN."""
+    repo, token = os.environ.get("RESUME_REPO", "").strip(), os.environ.get("DISPATCH_TOKEN", "").strip()
+    if not (repo and token):
+        return False
+    try:
+        r = requests.post(f"https://api.github.com/repos/{repo}/dispatches", timeout=20,
+                          headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                          json={"event_type": "job-tap", "client_payload": {"key": t["key"], "fp": t["fp"], "action": t["action"]}})
+        return r.status_code == 204
+    except requests.RequestException:
+        return False
+
+
+def handle_tap(tg: "Telegram", t: dict, send=None) -> bool:
+    """Pass the tap on; on success take the card's buttons off so it cannot be tapped twice, and say so briefly."""
+    ok = (send or dispatch_tap)(t)
+    if ok:
+        text = "Got it. It goes on your Mac's next run, if the form still matches this card." if t["action"] == "submit" else "Skipped."
+        if t.get("message_id"):
+            tg.call("editMessageReplyMarkup", chat_id=tg.chat, message_id=t["message_id"], reply_markup={"inline_keyboard": []})
+    else:
+        text = "That tap did not go through. Tap again in a minute."
+    tg.call("answerCallbackQuery", callback_query_id=t["id"], text=text)
+    return ok
+
+
 class Listener:
     """Which updates to answer, and the offset that confirms every update seen."""
 
     def __init__(self, chat: str):
         self.chat, self.offset, self.stats = str(chat), None, Counter()
+        self.taps: list[dict] = []   # taps on cards seen by the last process() call
 
     def process(self, updates: list[dict], now: float) -> list[str]:
-        """The texts to answer, oldest first; moves self.offset past every update given."""
-        todo = []
+        """The texts to answer, oldest first; moves self.offset past every update given. Taps on cards go to
+        self.taps."""
+        todo, self.taps = [], []
         for u in sorted(updates, key=lambda u: u["update_id"]):
             self.offset = max(self.offset or 0, u["update_id"] + 1)
+            if u.get("callback_query"):
+                t = parse_tap(u["callback_query"], self.chat)
+                if t:
+                    self.taps.append(t)
+                continue
             msg = u.get("message") or u.get("edited_message")
             if not msg or str((msg.get("chat") or {}).get("id")) != self.chat:
                 continue    # another chat, a channel post: nothing to answer
@@ -422,7 +476,7 @@ def listen(tg: Telegram, stop_file: str | None, max_seconds: int, hits_path: Pat
             lis.stats["stood_down"] += 1
             time.sleep(5)
             continue
-        params = {"timeout": POLL_SECONDS}
+        params = {"timeout": POLL_SECONDS, "allowed_updates": ["message", "edited_message", "callback_query"]}
         if lis.offset is not None:
             params["offset"] = lis.offset
         res = tg.call("getUpdates", http_timeout=POLL_SECONDS + 30, **params)
@@ -457,6 +511,11 @@ def listen(tg: Telegram, stop_file: str | None, max_seconds: int, hits_path: Pat
                 lis.stats["conflict" if c.get("error_code") == 409 else "error"] += 1
                 time.sleep(2)
                 continue
+        for t in lis.taps:
+            try:
+                lis.stats["tapped" if handle_tap(tg, t) else "error"] += 1
+            except Exception:  # noqa: BLE001
+                lis.stats["error"] += 1
         for text in todo:
             try:
                 reply(tg, board, text, hits_path)

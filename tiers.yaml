@@ -43,7 +43,13 @@ tier2: >
   S&P Global, Moody's, MSCI, FactSet, PitchBook, Deloitte, EY, PwC, KPMG, Accenture, Strategy&, EY-Parthenon,
   Roland Berger, Alvarez & Marsal, FTI Consulting, Analysis Group, Cornerstone Research, ZS, Simon-Kucher,
   United Airlines, Delta, Air Canada, Boeing, General Motors, Ford, Tempus, Flatiron Health, Oscar Health,
-  Hims & Hers, Ro, Cedar, Zocdoc, Spring Health, Abridge, OpenEvidence
+  Hims & Hers, Ro, Cedar, Zocdoc, Spring Health, Abridge, OpenEvidence,
+  Thinking Machines Lab, Safe Superintelligence, Reflection AI, Poolside, Magic, Cognition, Windsurf, Codeium,
+  Sakana AI, World Labs, Luma AI, Pika, Suno, Black Forest Labs, Midjourney, Hebbia, Rogo, Abridge, Writer,
+  Supabase, Neon, ClickHouse, Pinecone, Weaviate, LangChain, LlamaIndex, Anyscale, Temporal, Nscale, Fluidstack,
+  Vast Data, SambaNova, Lightmatter, Tenstorrent, d-Matrix, Ayar Labs, Lambda Labs, Prime Intellect, Mercor,
+  Turing, Invisible Technologies, Labelbox, Snorkel AI, Arize AI, Braintrust, Statsig, PostHog, Warp, Zed,
+  Graphite, Sourcegraph, Tailscale, Fly.io, Render, Railway, Cloudsmith, Descript, Gamma, Tome, Granola, Attio
 
 # Workday tenants (the first part of a companies/workday.txt line) that belong to a listed
 # company. The tenant token is what the API shows; the name is what alerts, tiering and the
