@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 15:50 | P3 | Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) | Boca Raton, FL, US |
+| Dec 21 15:49 | P2 | The New York Times | [Program Operations Intern, Global Security](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) | New York, NY |
+| Dec 21 15:50 | P2 | Marsh | [Government Health Consulting Financial Intern](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) | Seattle, WA / Phoenix, AZ / Minneapolis, MN |
 | Dec 21 15:27 | P3 | KIN | [Revenue Operations Analyst, AI Agents](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Remote |
 | Dec 21 14:23 | P2 | SharkNinja | [Summer 2027: Product Development Intern, Ninja (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States |
 | Dec 21 01:00 | P3 | Setpoint Medical Corporation | [Operations Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4745891) | Valencia, CA |
@@ -199,6 +202,3 @@
 | Dec 16 01:16 | P3 | Oneacadiana | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana |
 | Dec 16 01:16 | P3 | Invenergyllc | [Intern, Treasury](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Treasury_R11886) | Chicago, IL |
 | Dec 16 01:16 | P3 | Blueowl | [Blue Owl Technology Solutions, Technology Growth Investing, Associate](https://blueowl.wd1.myworkdayjobs.com/blueowl/job/Menlo-Park-CA/Blue-Owl-Technology-Solutions--Technology-Growth-Investing--Associate_R-102504-1) | Menlo Park, CA |
-| Dec 16 01:16 | P3 | MTJF | [Summer Business Intern](https://mtjf.bamboohr.com/careers/232) | Strathmore, Alberta |
-| Dec 16 01:16 | P3 | Barings | [Private Equity Solutions Summer Internship](https://barings.wd1.myworkdayjobs.com/barings/job/Charlotte--NC-United-States/Private-Equity-Solutions-Summer-Internship_JR_006689) | Charlotte,  NC, United States |
-| Dec 16 01:16 | P3 | Affiniuscapital | [2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
