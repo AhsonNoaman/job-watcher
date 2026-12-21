@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 21:29 | P2 | Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas / Florida / Remote in UK / Remote in Mexico  |
+| Dec 21 21:29 | P2 | T-Mobile | [Product Manager Intern - AI Consumer Services](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, WA |
 | Dec 21 21:17 | P3 | SEC | [Logistics Analyst – Transportation Innovation Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) | 3 MacArthur Place, Santa Ana, CA, USA |
 | Dec 21 21:20 | P3 | Oportun | [Program Strategy Specialist (R14408)](https://job-boards.greenhouse.io/oportun/jobs/4766368005) | Remote - MX |
 | Dec 21 20:54 | P3 | Graham Capital Management, L.P. | [Risk Analyst](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005?gh_jid=4766354005) | Norwalk, Connecticut, United States |
@@ -200,5 +202,3 @@
 | Dec 16 19:07 | P3 | Go Augment | [Special Projects, Manufacturers](https://jobs.ashbyhq.com/go-augment/5dd09730-6be8-4952-865e-14fbcb6af71c) | United States |
 | Dec 16 18:59 | P1 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, |
 | Dec 16 17:09 | P3 | AERO | [2027 Space Industry Market & Business Analyst Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Space-Industry-Market---Business-Analyst-Graduate-Intern_R017491) | 2 Locations |
-| Dec 16 17:07 | P2 | T-Mobile | [AI Product Innovation Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) | Bellevue, WA |
-| Dec 16 17:09 | P2 | AERO | [2027 Space Policy and Strategy Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370) | Crystal City, VA |
