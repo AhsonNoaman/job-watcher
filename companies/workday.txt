@@ -5473,7 +5473,6 @@ sok|wd3|s-ryhman-avoimet-tyopaikat
 sok|wd502|s-ryhman-avoimet-tyopaikat
 solenis|wd1|solenis
 solera|wd5|global_career_site
-solera|wd5|north_america_career_site
 solina|wd3|sol_ext_car
 solutionhealth|wd1|careers
 solvenergy|wd1|solv_external_career
