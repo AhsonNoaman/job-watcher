@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 20:54 | P3 | Graham Capital Management, L.P. | [Risk Analyst](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005?gh_jid=4766354005) | Norwalk, Connecticut, United States |
 | Dec 21 20:42 | P3 | Jbhunt | [Operations Internship](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Atlanta-GA---2727-Paces-Ferry-Rd-SE/Operations-Internship_00656571-1) | Atlanta, GA - 2727 Paces Ferry Rd SE |
 | Dec 21 20:29 | P2 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA |
 | Dec 21 20:22 | P2 | Santander | [Risk Model Development Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Boston, MA |
@@ -201,4 +202,3 @@
 | Dec 16 17:09 | P2 | AERO | [2027 Space Policy and Strategy Graduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370) | Crystal City, VA |
 | Dec 16 17:07 | P2 | CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote in USA |
 | Dec 16 16:55 | P3 | Oshkoshcorporation | [Strategic Sourcing Supply Chain Intern (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756) | Appleton, Wisconsin, United States |
-| Dec 16 15:55 | P1 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations |
