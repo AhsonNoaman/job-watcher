@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 20:29 | P2 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA |
 | Dec 21 20:22 | P2 | Santander | [Risk Model Development Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Boston, MA |
 | Dec 21 20:22 | P2 | Santander | [Digital Product Management Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Boston, MA |
 | Dec 21 20:16 | P3 | Dr Reddy's Laboratories Limited | [Associate - Portfolio Strategy Planning, North America](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000168243191) | Princeton, NJ, United States |
@@ -201,4 +202,3 @@
 | Dec 16 16:55 | P3 | Oshkoshcorporation | [Strategic Sourcing Supply Chain Intern (Summer 2027)](https://oshkoshcorporation.wd5.myworkdayjobs.com/oshkosh/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756) | Appleton, Wisconsin, United States |
 | Dec 16 15:55 | P1 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations |
 | Dec 16 14:55 | P3 | NREL | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/nlr/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO |
-| Dec 16 13:48 | P3 | Highmarkhealth | [Associate Strategy Analyst - Engen](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836) | Pittsburgh PA, 15222, PAP, Penn Avenue Place |
