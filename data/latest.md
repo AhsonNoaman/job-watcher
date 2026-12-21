@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 16:58 | P2 | Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada |
+| Dec 21 16:58 | P2 | Paccar | [Pricing & Sales Analytics Intern](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) | Bellevue, WA |
 | Dec 21 16:14 | P2 | Roark Capital | [Associate Product Manager](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) | Atlanta, GA |
 | Dec 21 16:00 | P3 | Wix | [GTM Analyst, Enterprise](https://jobs.smartrecruiters.com/Wix2/744000167536744) | New York, , United States |
 | Dec 21 15:50 | P3 | Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) | Boca Raton, FL, US |
@@ -200,5 +202,3 @@
 | Dec 16 02:38 | P2 | Westernunion | [Associate Product Manager](https://westernunion.wd5.myworkdayjobs.com/westernunionjobs/job/USA---CO---Denver/Associate-Product-Manager_JR0132190) | USA - CO - Denver |
 | Dec 16 02:36 | P1 | NVIDIA | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada / Santa Clara, CA / United States |
 | Dec 16 01:36 | P3 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Philadelphia, Pennsylvania, United States |
-| Dec 16 01:29 | P2 | QTS | [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Duluth, GA |
-| Dec 16 01:16 | P3 | Oneacadiana | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana |
