@@ -235,5 +235,16 @@ def main():
     return 1 if failed else 0
 
 
+
+def test_health_and_manufacturing_companies_are_never_alerted():
+    m = Matcher()
+    for company in ("Oscar Health", "Corcept Therapeutics", "Centene", "CareSource", "Elevance Health", "Baxter",
+                    "Setpoint Medical Corporation", "Jacksonhealthcare", "Viking Forest Products", "Central United Cooperative"):
+        assert m.classify(job("k", "Product Manager Intern", "New York, NY", company=company), NOW) is None, company
+    for company in ("Anduril Industries", "Whoop", "Stripe", "Wealthsimple", "Anthropic", "Thinking Machines Lab", "Lucid Motors"):
+        assert m.classify(job("k", "Product Manager Intern", "New York, NY", company=company), NOW), company
+
+
 if __name__ == "__main__":
     sys.exit(main())
+

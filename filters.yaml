@@ -214,6 +214,12 @@ soft_override:
 # EXCLUDE_COMPANY repository secret (a regular expression) instead of here.
 exclude_company:
   - '\b(staffing|recruit(ing|ment)|talent (partners|solutions)|consultants? group)\b'
+  # Healthcare, pharma, insurance and medical devices: never alerted, whatever the title (the title rules alone let
+  # Oscar Health, Corcept Therapeutics, Centene and others through).
+  - '\b(health|healthcare|health ?system|medical|medicine|med ?tech|pharma\w*|therapeutics?|biosciences?|biotech\w*|bio|biologics|biopharma\w*|clinic(al|s)?|hospitals?|diagnostics?|oncology|genomics|life sciences|dental|surgical|orthopa?edics?|cardio\w*|insurance|assurance|care ?source|caresource)\b'
+  - '^(centene|elevance|cigna|humana|aetna|anthem|kaiser|optum|unitedhealth\w*|baxter|medtronic|abbott|stryker|pfizer|merck|novartis|sanofi|astrazeneca|bristol|amgen|gilead|biogen|regeneron|moderna|corcept|setpoint|jackson ?healthcare|oscar)\b'
+  # Manufacturing and industrial supply: off target for strategy, APM and deployment roles.
+  - '\b(manufacturing|fabrication|foundry|steel|plastics|packaging|chemicals?|agronomy|cooperative|forest products|lumber)\b'
 
 term_bonus:
   - '\b(20)?27\b'
