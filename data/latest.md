@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 18:47 | P2 | Hearst | [Associate Product Manager - Digital Mobile & Streaming](https://job-boards.greenhouse.io/hearst/jobs/4561923009) | TBD |
 | Dec 21 18:26 | P3 | Highmarkhealth | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategy-Analyst---Risk-Adjustment-Accuracy_J292838) | 51 Locations |
 | Dec 21 18:26 | P3 | BIRD | [Generalist, People & Culture - Canem Systems](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Generalist--People---Culture---Canem-Systems_JR-9791-1) | Mississauga, ON |
 | Dec 21 18:06 | P3 | The Chicago Community Trust | [Program Specialist, Fund for Equitable Business Growth](https://apply.workable.com/j/274E421C5C) | Chicago, IL, US |
@@ -201,4 +202,3 @@
 | Dec 16 10:54 | P3 | Jobgether | [Go-to-Market Strategist, Agentic Marketing](https://jobs.lever.co/jobgether/44fb72f3-e0a0-4c96-beb1-51e5795758f1) | Canada |
 | Dec 16 09:13 | P3 | Jobgether | [Customer Service, Commercial Operations Portal Specialist](https://jobs.lever.co/jobgether/446e96bc-05bb-4e96-b915-fbae829c71eb) | US |
 | Dec 16 06:57 | P3 | Endava | [Data Analyst (Product Operations Analyst)](https://jobs.smartrecruiters.com/Endava/744000167236956) | Colorado, , United States |
-| Dec 16 03:54 | P3 | Jobgether | [3D Art Generalist - Brookhaven](https://jobs.lever.co/jobgether/bdfddce4-b518-4e78-95df-5515788961ca) | Canada |
