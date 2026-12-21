@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 23:45 | P3 | Huntington | [Ventures Fintech Partnerships Intern](https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Columbus-OH/Ventures-Fintech-Partnerships-Intern_R0076598) | Columbus, OH |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Tech](https://jobs.ashbyhq.com/omnea/fd893654-c58b-43e2-8b73-f8b07a14d6a9) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Retail](https://jobs.ashbyhq.com/omnea/6e6902e3-26a1-4d54-b562-639d8c0ef490) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Healthcare](https://jobs.ashbyhq.com/omnea/4ee9ca22-26ac-4374-a9dc-6eb81f6781ed) | New York |
@@ -201,4 +202,3 @@
 | Dec 16 20:29 | P3 | OLI Systems | [Finance Summer Intern](https://apply.workable.com/j/159424EEC1) | Parsippany, NJ, US |
 | Dec 16 20:30 | P2 | Neogen | [EHS Internship - EHS Risk Mgt. & Compliance Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226) | Lansing, MI |
 | Dec 16 20:28 | P2 | Royal Bank of Canada | [2027 Capital Markets Intern - COO Group - Data Analyst](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) | Toronto, ON, Canada |
-| Dec 16 20:20 | P3 | Michels Corporation | [Business Operations Analyst - Michels Power Group, Inc.](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5078362101) | Neenah, WI |
