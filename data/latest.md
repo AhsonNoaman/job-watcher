@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Tech](https://jobs.ashbyhq.com/omnea/fd893654-c58b-43e2-8b73-f8b07a14d6a9) | New York |
+| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Retail](https://jobs.ashbyhq.com/omnea/6e6902e3-26a1-4d54-b562-639d8c0ef490) | New York |
+| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Healthcare](https://jobs.ashbyhq.com/omnea/4ee9ca22-26ac-4374-a9dc-6eb81f6781ed) | New York |
+| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Financial Services](https://jobs.ashbyhq.com/omnea/2d858657-b82d-4c54-a067-023ed1b76326) | New York |
+| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate](https://jobs.ashbyhq.com/omnea/91e8807d-0cb1-4e5f-b9a0-576393af913c) | New York |
 | Dec 21 22:30 | P2 | CapTech Consulting | [User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168305709) | Richmond, VA, United States |
 | Dec 21 21:29 | P2 | Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas / Florida / Remote in UK / Remote in Mexico  |
 | Dec 21 21:29 | P2 | T-Mobile | [Product Manager Intern - AI Consumer Services](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, WA |
@@ -197,8 +202,3 @@
 | Dec 16 20:30 | P2 | Neogen | [EHS Internship - EHS Risk Mgt. & Compliance Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226) | Lansing, MI |
 | Dec 16 20:28 | P2 | Royal Bank of Canada | [2027 Capital Markets Intern - COO Group - Data Analyst](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) | Toronto, ON, Canada |
 | Dec 16 20:20 | P3 | Michels Corporation | [Business Operations Analyst - Michels Power Group, Inc.](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5078362101) | Neenah, WI |
-| Dec 16 20:15 | P2 | MongoDB | [Business Operations Analyst](https://www.mongodb.com/careers/job/?gh_jid=8488379) | New York City |
-| Dec 16 19:46 | P3 | Nextiva | [XBert AI Customer Expansion Sales Specialist](https://www.nextiva.com/company/careers-listing?gh_jid=8985777002) | Scottsdale, Onsite |
-| Dec 16 19:40 | P2 | Modal | [GTM Associate](https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281) | New York |
-| Dec 16 19:07 | P3 | Go Augment | [Special Projects, Manufacturers](https://jobs.ashbyhq.com/go-augment/5dd09730-6be8-4952-865e-14fbcb6af71c) | United States |
-| Dec 16 18:59 | P1 | Anduril Industries | [2027 New Grad Product Manager](https://boards.greenhouse.io/andurilindustries/jobs/5277788007?gh_jid=5277788007) | Costa Mesa, California, United States; Washington, |
