@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 16:14 | P2 | Roark Capital | [Associate Product Manager](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) | Atlanta, GA |
 | Dec 21 16:00 | P3 | Wix | [GTM Analyst, Enterprise](https://jobs.smartrecruiters.com/Wix2/744000167536744) | New York, , United States |
 | Dec 21 15:50 | P3 | Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) | Boca Raton, FL, US |
 | Dec 21 15:49 | P2 | The New York Times | [Program Operations Intern, Global Security](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) | New York, NY |
@@ -201,4 +202,3 @@
 | Dec 16 01:36 | P3 | ParetoHealth | [Product Manager Summer Intern](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Philadelphia, Pennsylvania, United States |
 | Dec 16 01:29 | P2 | QTS | [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Duluth, GA |
 | Dec 16 01:16 | P3 | Oneacadiana | [Intern, Business & Education Connections](https://oneacadiana.bamboohr.com/careers/30) | Lafayette, Louisiana |
-| Dec 16 01:16 | P3 | Invenergyllc | [Intern, Treasury](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Treasury_R11886) | Chicago, IL |
