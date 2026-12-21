@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 18:26 | P3 | Highmarkhealth | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategy-Analyst---Risk-Adjustment-Accuracy_J292838) | 51 Locations |
+| Dec 21 18:26 | P3 | BIRD | [Generalist, People & Culture - Canem Systems](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Generalist--People---Culture---Canem-Systems_JR-9791-1) | Mississauga, ON |
 | Dec 21 18:06 | P3 | The Chicago Community Trust | [Program Specialist, Fund for Equitable Business Growth](https://apply.workable.com/j/274E421C5C) | Chicago, IL, US |
 | Dec 21 18:01 | P3 | USAA | [Quantitative Risk Analyst I – Stress Testing and Scenario Design](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236) | 3 Locations |
 | Dec 21 17:44 | P3 | Conveo | [Deployment Strategist  - New York](https://jobs.ashbyhq.com/conveo/7ba30b7f-848e-476c-9e08-90f409655075) | New York |
@@ -200,5 +202,3 @@
 | Dec 16 09:13 | P3 | Jobgether | [Customer Service, Commercial Operations Portal Specialist](https://jobs.lever.co/jobgether/446e96bc-05bb-4e96-b915-fbae829c71eb) | US |
 | Dec 16 06:57 | P3 | Endava | [Data Analyst (Product Operations Analyst)](https://jobs.smartrecruiters.com/Endava/744000167236956) | Colorado, , United States |
 | Dec 16 03:54 | P3 | Jobgether | [3D Art Generalist - Brookhaven](https://jobs.lever.co/jobgether/bdfddce4-b518-4e78-95df-5515788961ca) | Canada |
-| Dec 16 03:45 | P3 | SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://swbc.wd1.myworkdayjobs.com/informationtechnology/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917) | San Antonio, TX |
-| Dec 16 03:43 | P2 | Cheiron | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA |
