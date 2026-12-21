@@ -41,6 +41,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RESUME_REPO: ${{ secrets.RESUME_REPO }}        # a tap on a "Ready for your tap" card goes there (job-tap)
+          DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
         run: |
           if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then echo "no Telegram bot: not listening"; exit 0; fi
           # its log stays in the runner's temp folder (this repository's logs are public); the last step prints a count line

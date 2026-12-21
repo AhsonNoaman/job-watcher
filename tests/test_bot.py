@@ -248,3 +248,48 @@ def test_a_confirm_that_applied_but_lost_its_reply_still_answers_once(tmp_path):
     assert stats["answered"] == 1 and len(tg.sent) == 1 and tg.updates == []
     tg2 = FakeTG(tg.updates)
     assert _run(tg2, tmp_path, 1.5)["answered"] == 0
+
+
+# ------------------------------------------------------------------ tap-to-submit
+
+def cq(uid, data, chat=CHAT, message_id=42):
+    return {"update_id": uid, "callback_query": {"id": f"cb{uid}", "data": data,
+                                                 "message": {"message_id": message_id, "chat": {"id": int(chat)}}}}
+
+
+def test_parse_tap_only_from_this_chat_and_well_formed():
+    t = bot.parse_tap(cq(1, "tap:submit:gh:123:ab12cd34")["callback_query"], CHAT)
+    assert t == {"id": "cb1", "action": "submit", "key": "gh:123", "fp": "ab12cd34", "message_id": 42}
+    assert bot.parse_tap(cq(1, "tap:skip:ab:0f-1:ab12cd34")["callback_query"], CHAT)["action"] == "skip"
+    assert bot.parse_tap(cq(1, "tap:submit:gh:1:ab12cd34", chat="999")["callback_query"], CHAT) is None
+    for bad in ("tap:delete:gh:1:ab12cd34", "tap:submit:gh 1:ab12cd34", "tap:submit:gh:1:XYZ", "hello", ""):
+        assert bot.parse_tap(cq(1, bad)["callback_query"], CHAT) is None, bad
+
+
+def test_handle_tap_passes_it_on_and_takes_the_buttons_off():
+    tg, got = FakeTG([]), []
+    t = bot.parse_tap(cq(1, "tap:submit:gh:1:ab12cd34")["callback_query"], CHAT)
+    assert bot.handle_tap(tg, t, send=lambda x: got.append(x) or True)
+    assert got == [t]
+    assert [c[0] for c in tg.calls] == ["editMessageReplyMarkup", "answerCallbackQuery"]
+    tg2 = FakeTG([])
+    assert not bot.handle_tap(tg2, t, send=lambda x: False)
+    assert [c[0] for c in tg2.calls] == ["answerCallbackQuery"], "a tap that did not go through keeps its buttons"
+
+
+def test_dispatch_tap_needs_the_repo_and_token(monkeypatch):
+    monkeypatch.delenv("RESUME_REPO", raising=False)
+    monkeypatch.delenv("DISPATCH_TOKEN", raising=False)
+    assert bot.dispatch_tap({"key": "gh:1", "fp": "ab12cd34", "action": "submit"}) is False
+
+
+def test_listen_passes_taps_on_once_and_still_answers_commands(tmp_path, monkeypatch):
+    now = time.time()
+    seen = []
+    monkeypatch.setattr(bot, "dispatch_tap", lambda t: seen.append(t) or True)
+    tg = FakeTG([cq(1, "tap:submit:gh:1:ab12cd34"), msg(2, "/p1", now=now), cq(3, "tap:submit:gh:9:ab12cd34", chat="999")])
+    stats = _run(tg, tmp_path)
+    assert [t["key"] for t in seen] == ["gh:1"], "only this chat's tap, once"
+    assert stats["tapped"] == 1 and stats["answered"] == 1
+    assert tg.updates == []
+    assert any(c[0] == "getUpdates" for c in tg.calls)
