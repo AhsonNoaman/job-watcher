@@ -4428,7 +4428,6 @@ ofs|wd3|external_career_site
 ohiohealth|wd5|ohiohealthjobs
 ohmium|wd12|ohmium_careers
 okgov|wd1|okgovjobs
-okgov|wd1|okgovjobsrobots
 olatheks|wd1|olatheks
 oldmutual|wd3|emple_careers
 oldmutual|wd3|old_mutual_careers
