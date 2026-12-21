@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 18:06 | P3 | The Chicago Community Trust | [Program Specialist, Fund for Equitable Business Growth](https://apply.workable.com/j/274E421C5C) | Chicago, IL, US |
+| Dec 21 18:01 | P3 | USAA | [Quantitative Risk Analyst I – Stress Testing and Scenario Design](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236) | 3 Locations |
 | Dec 21 17:44 | P3 | Conveo | [Deployment Strategist  - New York](https://jobs.ashbyhq.com/conveo/7ba30b7f-848e-476c-9e08-90f409655075) | New York |
 | Dec 21 16:58 | P2 | Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada |
 | Dec 21 16:58 | P2 | Paccar | [Pricing & Sales Analytics Intern](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) | Bellevue, WA |
@@ -200,5 +202,3 @@
 | Dec 16 03:54 | P3 | Jobgether | [3D Art Generalist - Brookhaven](https://jobs.lever.co/jobgether/bdfddce4-b518-4e78-95df-5515788961ca) | Canada |
 | Dec 16 03:45 | P3 | SWBC | [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://swbc.wd1.myworkdayjobs.com/informationtechnology/job/San-Antonio-TX/IT-Intern---Business-Continuity---Disaster-Recovery--Spring-2027-_R0015917) | San Antonio, TX |
 | Dec 16 03:43 | P2 | Cheiron | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA |
-| Dec 16 02:38 | P2 | Westernunion | [Associate Product Manager](https://westernunion.wd5.myworkdayjobs.com/westernunionjobs/job/USA---CO---Denver/Associate-Product-Manager_JR0132190) | USA - CO - Denver |
-| Dec 16 02:36 | P1 | NVIDIA | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada / Santa Clara, CA / United States |
