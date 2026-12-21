@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 15:27 | P3 | KIN | [Revenue Operations Analyst, AI Agents](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Remote |
 | Dec 21 14:23 | P2 | SharkNinja | [Summer 2027: Product Development Intern, Ninja (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States |
 | Dec 21 01:00 | P3 | Setpoint Medical Corporation | [Operations Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4745891) | Valencia, CA |
 | Dec 21 01:00 | P2 | Setpoint Medical Corporation | [Program Management Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4746023) | Valencia, CA |
@@ -201,4 +202,3 @@
 | Dec 16 01:16 | P3 | MTJF | [Summer Business Intern](https://mtjf.bamboohr.com/careers/232) | Strathmore, Alberta |
 | Dec 16 01:16 | P3 | Barings | [Private Equity Solutions Summer Internship](https://barings.wd1.myworkdayjobs.com/barings/job/Charlotte--NC-United-States/Private-Equity-Solutions-Summer-Internship_JR_006689) | Charlotte,  NC, United States |
 | Dec 16 01:16 | P3 | Affiniuscapital | [2027 Rotational Analyst Program (San Antonio, Tx)](https://careers-affiniuscapital.icims.com/jobs/2278/2027-rotational-analyst-program-%28san-antonio%2c-tx%29/job) | Not specified |
-| Dec 16 00:25 | P3 | Procore | [Pricing Strategy Analyst (Remote)](https://procore.wd12.myworkdayjobs.com/procore_external_careers/job/US---New-York/Pricing-Strategy-Analyst_R0018916) | US - New York |
