@@ -2626,7 +2626,6 @@ horizonsurgicalsystems
 horizontradingsolutions
 hostanalytics
 hotmartcareersbr
-hotmartcareersen
 hotmartcareersesp
 hourglasscosmetics
 housebuyersofamerica
@@ -5365,7 +5364,6 @@ tbwawh
 tdg
 tdinternational
 tds
-teachablecareers
 teachforall
 teachinglab
 teachinglabstudio
