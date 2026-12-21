@@ -5996,8 +5996,6 @@ trafigura|wd3|trafiguracareersite
 trafigura|wd3|trafigurafoundationcareersite
 transamerica|wd5|aegonam
 transamerica|wd5|auk_jobsite
-transamerica|wd5|hongkong
-transamerica|wd5|singapore
 transamerica|wd5|spain
 transamerica|wd5|tlb
 transformingage|wd108|joinus
