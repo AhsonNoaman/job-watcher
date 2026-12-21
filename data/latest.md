@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 21 20:22 | P2 | Santander | [Risk Model Development Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Boston, MA |
+| Dec 21 20:22 | P2 | Santander | [Digital Product Management Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Boston, MA |
 | Dec 21 20:16 | P3 | Dr Reddy's Laboratories Limited | [Associate - Portfolio Strategy Planning, North America](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000168243191) | Princeton, NJ, United States |
 | Dec 21 19:51 | P3 | Forus | [Health Systems Deployment Strategist](https://jobs.ashbyhq.com/forus/b7aef078-ce6b-4ed1-968c-e6c9b8c75bab) | New York office |
 | Dec 21 19:29 | P2 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) |
@@ -200,5 +202,3 @@
 | Dec 16 15:55 | P1 | Salesforce | [Summer 2027 Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) | 2 Locations |
 | Dec 16 14:55 | P3 | NREL | [Post-Undergraduate Intern (Year-Round) Chemist](https://nrel.wd5.myworkdayjobs.com/nlr/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemist_R14699) | Golden, CO |
 | Dec 16 13:48 | P3 | Highmarkhealth | [Associate Strategy Analyst - Engen](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Associate-Strategy-Analyst---Engen_J292836) | Pittsburgh PA, 15222, PAP, Penn Avenue Place |
-| Dec 16 12:41 | P2 | Thomson Reuters | [Associate Product Manager](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Chile-Santiago/Associate-Product-Manager_JREQ206675) |  |
-| Dec 16 11:34 | P3 | Yeticoolers | [Technology Business Analyst Intern](https://yeticoolers.wd5.myworkdayjobs.com/yeti/job/Austin-Texas/Technology-Business-Analyst-Intern_JR102563) | Austin, Texas |
