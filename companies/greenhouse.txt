@@ -892,7 +892,6 @@ bravo
 braze
 breakthroughenergy
 breakwatercorp
-breezecash
 breezeway
 brennan
 brevium
@@ -3005,7 +3004,6 @@ kidscountry
 kidscove
 kidsdiscovery
 kikoff
-kimbal
 kimballequipmentcompany
 kincellbio
 kindbridgecorporation
@@ -5812,7 +5810,6 @@ velocityelectronics
 velora
 veniceai
 venncity
-ventiva
 venturatravel
 ventureglobal
 venturewell

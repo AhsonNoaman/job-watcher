@@ -2501,7 +2501,6 @@ rasa
 raspberry
 ravenna
 ravio
-raycast
 raylu-ai
 re-cap
 reach
