@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 00:49 | P3 | Acuity | [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Atlanta, GA |
+| Dec 22 00:49 | P3 | exacare ai | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada |
+| Dec 22 00:49 | P2 | Western Midstream | [Operations Intern](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Longmont, CO |
 | Dec 21 23:45 | P3 | Huntington | [Ventures Fintech Partnerships Intern](https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Columbus-OH/Ventures-Fintech-Partnerships-Intern_R0076598) | Columbus, OH |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Tech](https://jobs.ashbyhq.com/omnea/fd893654-c58b-43e2-8b73-f8b07a14d6a9) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Retail](https://jobs.ashbyhq.com/omnea/6e6902e3-26a1-4d54-b562-639d8c0ef490) | New York |
@@ -199,6 +202,3 @@
 | Dec 16 20:46 | P3 | Alljoined | [Workplace & Operations Generalist](https://jobs.ashbyhq.com/alljoined/773e86c4-8eb3-4a93-9ba0-889ed12fe798) | San Francisco |
 | Dec 16 20:34 | P3 | M Booth | [Winter/Spring Intern, Corporate Affairs](https://job-boards.greenhouse.io/mbooth/jobs/8989103002) | New York, NY |
 | Dec 16 20:29 | P3 | talentpluto | [Strategy & Operations Associate](https://apply.workable.com/j/47B097CB3D) | New York, NY, US |
-| Dec 16 20:29 | P3 | OLI Systems | [Finance Summer Intern](https://apply.workable.com/j/159424EEC1) | Parsippany, NJ, US |
-| Dec 16 20:30 | P2 | Neogen | [EHS Internship - EHS Risk Mgt. & Compliance Support](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Lansing-MI/EHS-Internship---EHS-Risk-Mgt---Compliance-Support_REQ-11226) | Lansing, MI |
-| Dec 16 20:28 | P2 | Royal Bank of Canada | [2027 Capital Markets Intern - COO Group - Data Analyst](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403) | Toronto, ON, Canada |
