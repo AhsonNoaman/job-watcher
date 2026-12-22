@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 00:51 | P2 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States |
 | Dec 22 00:49 | P3 | Acuity | [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Atlanta, GA |
 | Dec 22 00:49 | P3 | exacare ai | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada |
 | Dec 22 00:49 | P2 | Western Midstream | [Operations Intern](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Longmont, CO |
@@ -201,4 +202,3 @@
 | Dec 16 20:59 | P3 | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
 | Dec 16 20:46 | P3 | Alljoined | [Workplace & Operations Generalist](https://jobs.ashbyhq.com/alljoined/773e86c4-8eb3-4a93-9ba0-889ed12fe798) | San Francisco |
 | Dec 16 20:34 | P3 | M Booth | [Winter/Spring Intern, Corporate Affairs](https://job-boards.greenhouse.io/mbooth/jobs/8989103002) | New York, NY |
-| Dec 16 20:29 | P3 | talentpluto | [Strategy & Operations Associate](https://apply.workable.com/j/47B097CB3D) | New York, NY, US |
