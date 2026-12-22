@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 01:24 | P3 | Cowboyspace | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) | Kent, Washington |
+| Dec 22 01:21 | P3 | Divergent | [Summer 2027 Business Development (Aerospace & Defense) Intern](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | Washington, District of Columbia, United States |
 | Dec 22 00:51 | P2 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States |
 | Dec 22 00:49 | P3 | Acuity | [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Atlanta, GA |
 | Dec 22 00:49 | P3 | exacare ai | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada |
@@ -200,5 +202,3 @@
 | Dec 16 21:12 | P3 | Robinhood | [Associate Product Manager](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | New York, NY |
 | Dec 16 21:04 | P2 | Thomson Reuters | [Associate Sales Specialist - MLF Growth Team](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Associate-Sales-Specialist---MLF-Growth-Team_JREQ204790) |  |
 | Dec 16 20:59 | P3 | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
-| Dec 16 20:46 | P3 | Alljoined | [Workplace & Operations Generalist](https://jobs.ashbyhq.com/alljoined/773e86c4-8eb3-4a93-9ba0-889ed12fe798) | San Francisco |
-| Dec 16 20:34 | P3 | M Booth | [Winter/Spring Intern, Corporate Affairs](https://job-boards.greenhouse.io/mbooth/jobs/8989103002) | New York, NY |
