@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 19:32 | P2 | Selfhelp | [Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/WA-Pasco/Community-Engagement-Strategy---Research-Intern-_R-100581) | WA-Pasco |
 | Dec 22 18:54 | P3 | Robeaute | [MedTech Go-to-Market Specialist](https://apply.workable.com/j/80FCFC3169) | San Francisco, CA, US |
 | Dec 22 17:11 | P2 | ZOOX | [Strategic Operations Analyst](https://jobs.lever.co/zoox/8918884d-4ea5-45da-9634-84e57e4fa5b3) | Foster City, CA |
 | Dec 22 17:07 | P1 | RBC | [Summer 2027 – GRM, Financial Crimes Reporting Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | TORONTO, Ontario, Canada |
@@ -201,4 +202,3 @@
 | Dec 17 01:15 | P2 | Hrone | [Project Management Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Project-Management-Intern_JR134745) | PAM-TONTITOWN, AR |
 | Dec 17 01:15 | P2 | Hrone | [Operations Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR134920) | PAM-TONTITOWN, AR |
 | Dec 17 01:15 | P2 | Central United Cooperative | [Agronomy Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4738400) | Sleepy Eye, MN |
-| Dec 17 00:59 | P3 | Livenation | [Brand Partnerships Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Brand-Partnerships-Intern_JR-94960) | 2 Locations |
