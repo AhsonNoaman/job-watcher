@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 21:10 | P3 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX |
+| Dec 22 21:10 | P3 | Vallourec | [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) | Houston, TX |
+| Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) | Chicago, IL |
+| Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Cincinnati, OH](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398) | Cincinnati, OH |
 | Dec 22 20:57 | P3 | WYND | [Finance Intern](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-Corporate-Headquarters/Finance-Intern_R-133682) | Orlando Corporate Headquarters |
 | Dec 22 20:56 | P3 | Sila | [Finance Leadership Rotational Analyst](https://job-boards.greenhouse.io/silananotechnologies/jobs/8499020) | Alameda, CA |
 | Dec 22 21:04 | P3 | MEOW | [GTM Associate](https://jobs.ashbyhq.com/meow/24e08b09-f7fe-4271-863c-ecc3d73d9fba) | New York City |
@@ -198,7 +202,3 @@
 | Dec 17 14:24 | P3 | Weekday AI | [Generalist AI trainer (Visual Evaluator)](https://apply.workable.com/j/B479FCC76D) | US |
 | Dec 17 09:33 | P3 | Highmarkhealth | [Associate Strategy Analyst](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Strategy-Analyst_J291247) | 51 Locations |
 | Dec 17 07:43 | P2 | Workday | [Go To Market Associate, Dutch Speaking - Sana Learn](https://workday.wd5.myworkdayjobs.com/workday/job/United-Kingdom-London/Go-To-Market-Associate--Dutch-Speaking---Sana-Learn_JR-0111506) | 2 Locations |
-| Dec 17 06:03 | P3 | Thomson Reuters | [Venture Analyst, Thomson Reuters Ventures](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-New-York-New-York/Venture-Analyst--Thomson-Reuters-Ventures_JREQ206520) |  |
-| Dec 17 05:28 | P3 | Allstate | [Product Marketing Intern](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Product-Marketing-Intern_R36487) | USA - IL (Remote) |
-| Dec 17 04:19 | P3 | Aradigm | [Associate, Network Strategy](https://apply.workable.com/j/75F3109903) | New York, NY, US |
-| Dec 17 04:19 | P2 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
