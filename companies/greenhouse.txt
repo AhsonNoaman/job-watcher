@@ -1544,7 +1544,6 @@ deeplocal
 deepwatchinc
 deepwatchindia
 defcon
-defenseunicorns
 definian
 definitivehc
 definitivehcindia
@@ -2450,7 +2449,6 @@ gtb
 gtcr
 gtslivingfoods
 gtv
-guardianrestoration
 guardsquare
 guerrilla-games
 guidde
@@ -2805,7 +2803,6 @@ interpayments
 interstellarlab
 intersystems
 interviewengineering
-interwellhealth
 interworks
 inthepocket
 intowngolfclub
@@ -4035,7 +4032,6 @@ osano
 oscar
 oshihealth
 osmosis
-ossiumhealth
 otrcapital1
 otter
 otterai
