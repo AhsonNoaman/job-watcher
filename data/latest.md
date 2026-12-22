@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 01:58 | P2 | Selfhelp | [DEI Program Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577) | NC-Durham-301 W Main |
+| Dec 22 01:58 | P2 | Selfhelp | [Community Engagement Strategy and Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Deland/Community-Engagement-Strategy-and-Research-Intern_R-100594) | FL-Deland |
 | Dec 22 01:50 | P3 | Comun | [Growth Operations Associate](https://jobs.ashbyhq.com/comun/f01c53b4-a490-441e-8ee9-ea12c4d996a6) | NYC Office |
 | Dec 22 01:24 | P3 | Cowboyspace | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) | Kent, Washington |
 | Dec 22 01:21 | P3 | Divergent | [Summer 2027 Business Development (Aerospace & Defense) Intern](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | Washington, District of Columbia, United States |
@@ -200,5 +202,3 @@
 | Dec 16 21:35 | P2 | Ulteig | [Product Management Intern](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) | San Diego, CA / United States |
 | Dec 16 21:33 | P2 | Point72 | [Product Strategy Associate](https://boards.greenhouse.io/point72/jobs/8981328002?gh_jid=8981328002) | New York, New York |
 | Dec 16 21:17 | P3 | Decilegroup | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793) | Remote |
-| Dec 16 21:12 | P3 | Robinhood | [Associate Product Manager](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | New York, NY |
-| Dec 16 21:04 | P2 | Thomson Reuters | [Associate Sales Specialist - MLF Growth Team](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Associate-Sales-Specialist---MLF-Growth-Team_JREQ204790) |  |
