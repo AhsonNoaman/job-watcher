@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 17:11 | P2 | ZOOX | [Strategic Operations Analyst](https://jobs.lever.co/zoox/8918884d-4ea5-45da-9634-84e57e4fa5b3) | Foster City, CA |
+| Dec 22 17:07 | P1 | RBC | [Summer 2027 – GRM, Financial Crimes Reporting Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | TORONTO, Ontario, Canada |
 | Dec 22 16:37 | P3 | PNC Financial Services | [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Cleveland, OH / Birmingham, AL / Dallas, TX / Pitt |
 | Dec 22 16:24 | P3 | DoorDash USA | [Associate,  DashMart - Growth & Retention S&O](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) | Chicago, IL; Los Angeles, CA; New York City, NY; S |
 | Dec 22 16:24 | P2 | Selfhelp | [CRL Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/DC-Washington/CRL-Community-Engagement-Strategy---Research-Intern_R-100608) | DC-Washington |
@@ -200,5 +202,3 @@
 | Dec 17 01:15 | P2 | Central United Cooperative | [Agronomy Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4738400) | Sleepy Eye, MN |
 | Dec 17 00:59 | P3 | Livenation | [Brand Partnerships Intern](https://livenation.wd503.myworkdayjobs.com/lnexternalsite/job/Beverly-Hills-CA-USA/Brand-Partnerships-Intern_JR-94960) | 2 Locations |
 | Dec 17 00:57 | P3 | Premium Merchant Funding | [Part-Time Finance Intern - Fresh Meadows, Queens](https://apply.workable.com/j/46C731A4A8) | Flushing, NY, US |
-| Dec 17 00:52 | P3 | EliseAI | [Marketing Specialist, Strategy](https://jobs.ashbyhq.com/EliseAI/b03f6cf5-3129-40d8-a263-ef2c4fab9a6e) | New York City |
-| Dec 17 00:56 | P2 | Royal Bank of Canada | [Summer Markets Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Toronto, ON, Canada |
