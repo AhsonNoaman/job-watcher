@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 22:19 | P3 | POOLHOUSE | [Intern, Operations](https://apply.workable.com/j/9F9F324ED1) | Washington, DC, US |
+| Dec 22 22:19 | P3 | Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, MA, US |
+| Dec 22 22:17 | P2 | Margaux | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York |
 | Dec 22 22:05 | P2 | Selfhelp | [Real Estate Project Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/CA-Oakland-1970-Broadway/Real-Estate-Project-Management-Intern_R-100619) | CA-Oakland-1970 Broadway |
 | Dec 22 21:47 | P3 | Alphabe Insight Inc | [Brand Growth Specialist](https://jobs.smartrecruiters.com/alphabeinsightinc/744000168622584) | Austin, TX, United States |
 | Dec 22 21:10 | P3 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX |
@@ -199,6 +202,3 @@
 | Dec 17 16:29 | P2 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |
 | Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
 | Dec 17 15:32 | P2 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) | Washington, DC, US |
-| Dec 17 15:25 | P3 | Clickhouse | [Commercial Operations Analyst](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) | United States |
-| Dec 17 15:18 | P3 | Jbhunt | [Operations Internship, May 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Joliet-IL---Centerpoint-Way/Operations-Internship--May-2027_00656520) | Joliet, IL - Centerpoint Way |
-| Dec 17 14:24 | P3 | Weekday AI | [Generalist AI trainer (Visual Evaluator)](https://apply.workable.com/j/B479FCC76D) | US |
