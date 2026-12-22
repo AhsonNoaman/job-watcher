@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 23:37 | P2 | Hadrian Automation | [Strategy & Operations Intern](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210) | Los Angeles, CA |
 | Dec 22 23:21 | P3 | Labcorp | [Intern - Commercial Sales](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Intern---Commercial-Sales_2645174) | 2 Locations |
 | Dec 22 22:19 | P3 | POOLHOUSE | [Intern, Operations](https://apply.workable.com/j/9F9F324ED1) | Washington, DC, US |
 | Dec 22 22:19 | P3 | Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, MA, US |
@@ -201,4 +202,3 @@
 | Dec 17 17:47 | P2 | State Street | [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA |
 | Dec 17 17:47 | P2 | The Home Depot | [Business Operations & Management Intern](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) | Atlanta, GA |
 | Dec 17 16:29 | P2 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |
-| Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
