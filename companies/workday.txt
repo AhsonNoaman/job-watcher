@@ -3335,7 +3335,6 @@ ironmountain|wd5|iron-mountain-jobs
 irsc|wd5|external
 irvingoil|wd3|iol_careers_primary
 irvingoil|wd3|iol_retailsite
-irvingoil|wd3|iolcareers-refining-terminals
 irvingoil|wd3|iolcareers_allotherpositions
 irvingoil|wd3|iolcareers_profdrivers-hst
 irvingoil|wd3|iolcareers_refineryoperationsandengineers
