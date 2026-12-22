@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 20:57 | P3 | WYND | [Finance Intern](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-Corporate-Headquarters/Finance-Intern_R-133682) | Orlando Corporate Headquarters |
+| Dec 22 20:56 | P3 | Sila | [Finance Leadership Rotational Analyst](https://job-boards.greenhouse.io/silananotechnologies/jobs/8499020) | Alameda, CA |
+| Dec 22 21:04 | P3 | MEOW | [GTM Associate](https://jobs.ashbyhq.com/meow/24e08b09-f7fe-4271-863c-ecc3d73d9fba) | New York City |
+| Dec 22 20:57 | P2 | Vanguard | [Investment Strategy Analyst, Specialist](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Investment-Strategy-Analyst--Specialist_184711-1) | 3 Locations |
 | Dec 22 20:34 | P3 | Amp Americas | [Regulatory and Commercial Operations Analyst](https://job-boards.greenhouse.io/ampamericas/jobs/5518839008) | Chicago, IL |
 | Dec 22 20:26 | P3 | Movable Ink | [GTM Enablement Specialist](https://movableink.com/job-listing?gh_jid=8496278) | Movable Ink - Toronto, Canada |
 | Dec 22 20:06 | P3 | Acehardware | [Supply Chain Replenishment Planning Internship – Summer 2027, Full Time/Paid/12 Weeks](https://acehardware.wd1.myworkdayjobs.com/external/job/IL---Oak-Brook/Inventory-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-34900) | IL - Oak Brook |
@@ -198,7 +202,3 @@
 | Dec 17 05:28 | P3 | Allstate | [Product Marketing Intern](https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Product-Marketing-Intern_R36487) | USA - IL (Remote) |
 | Dec 17 04:19 | P3 | Aradigm | [Associate, Network Strategy](https://apply.workable.com/j/75F3109903) | New York, NY, US |
 | Dec 17 04:19 | P2 | Bank of Montreal | [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) | Toronto, ON, Canada |
-| Dec 17 03:15 | P3 | AERO | [2027 Flight Loads Structural Dynamics Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Flight-Loads-Structural-Dynamics-Undergraduate-Intern_R016671) | El Segundo, CA |
-| Dec 17 02:57 | P1 | Lucid Motors | [Intern, IT Strategy Analyst, Summer 2027](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | Newark, CA |
-| Dec 17 02:10 | P3 | Torchdental | [Strategy and Operations Associate](https://jobs.lever.co/torchdental/ad789ce5-1033-42bb-947a-c47394b9e08f) | New York, New York |
-| Dec 17 02:05 | P3 | Ncratleos | [Business Analyst Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_atleos_us/job/Frisco-Hall-Park-Office/Business-Analyst-Intern_R1154685-2) | 2 Locations |
