@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 19:44 | P3 | KoBold Metals | [Project Strategy Associate, Mingomba Mine](https://job-boards.greenhouse.io/koboldmetals/jobs/4766602005) | Remote |
 | Dec 22 19:32 | P2 | Selfhelp | [Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/WA-Pasco/Community-Engagement-Strategy---Research-Intern-_R-100581) | WA-Pasco |
 | Dec 22 18:54 | P3 | Robeaute | [MedTech Go-to-Market Specialist](https://apply.workable.com/j/80FCFC3169) | San Francisco, CA, US |
 | Dec 22 17:11 | P2 | ZOOX | [Strategic Operations Analyst](https://jobs.lever.co/zoox/8918884d-4ea5-45da-9634-84e57e4fa5b3) | Foster City, CA |
@@ -201,4 +202,3 @@
 | Dec 17 01:15 | P3 | Cartech | [Operations Finance Intern](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) | Latrobe, PA |
 | Dec 17 01:15 | P2 | Hrone | [Project Management Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Project-Management-Intern_JR134745) | PAM-TONTITOWN, AR |
 | Dec 17 01:15 | P2 | Hrone | [Operations Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR134920) | PAM-TONTITOWN, AR |
-| Dec 17 01:15 | P2 | Central United Cooperative | [Agronomy Operations Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4738400) | Sleepy Eye, MN |
