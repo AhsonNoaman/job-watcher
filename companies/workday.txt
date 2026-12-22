@@ -2852,7 +2852,6 @@ guestservices|wd5|mtr
 guggenheiminvestment|wd5|external
 guggenheim|wd1|guggenheim_careers
 guggenheim|wd1|guggenheim_careers_campus
-guggenheim|wd1|guggenheim_diversity_and_inclusion_programs
 guggenheim|wd1|guggenheim_partners
 guggenheim|wd1|guggenheim_undergraduate_programs
 guidehouse|wd1|external

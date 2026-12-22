@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 14:16 | P3 | Audax Private Equity | [2028 Private Equity Deal Summer Analyst - Dartmouth](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4765177005) | Boston |
+| Dec 22 14:23 | P2 | RBC | [Finance Intern, Regulatory Reporting](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Finance-Intern--Regulatory-Reporting_R-0000194601-1) | PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ON |
+| Dec 22 14:23 | P1 | RBC | [2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560-1) | TORONTO, Ontario, Canada |
+| Dec 22 14:23 | P1 | RBC | [2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--4-Months_R-0000195811-1) | 3 Locations |
+| Dec 22 14:23 | P1 | RBC | [2027 Summer Student Opportunities Technology & Operations - Operations Associate, 8-12 Months](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--8-12-Months_R-0000195857-1) | 2 Locations |
 | Dec 22 14:07 | P3 | Michels Corporation | [Risk Analyst](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5085902101) | Brownsville, WI Corporate Office  ; Fond du Lac, W |
 | Dec 22 07:38 | P2 | KBI | [Summer Intern - Wrangler Special Projects & Collabs Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/Greensboro-NC/Summer-Intern---Wrangler-Special-Projects---Collabs-Design_R-20261218-0007) | Greensboro, NC |
 | Dec 22 01:59 | P3 | Torchdental | [Strategic Growth Associate](https://jobs.lever.co/torchdental/630d3117-64a4-418f-b5cd-4f3b6c00feec) | Austin, Texas |
@@ -197,8 +202,3 @@
 | Dec 16 23:34 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL - Calgary, Edmonton, and Winnipeg](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Calgary/ASSOCIATE--GROWTH---TRANSITION-CAPITAL---Calgary--Edmonton--and-Winnipeg_R-8289-1) | 3 Locations |
 | Dec 16 22:44 | P1 | Manulife | [Associate Product Manager](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/Associate-Product-Manager_JR26121074-1) | 2 Locations |
 | Dec 16 22:40 | P3 | Nourish | [Provider Growth Associate](https://job-boards.greenhouse.io/usenourish/jobs/5491806008) | New York, NY or Remote |
-| Dec 16 22:43 | P3 | Alliancedata | [Intern - Client Partnerships](https://alliancedata.wd5.myworkdayjobs.com/comenitybanks/job/Columbus-OH/Intern---Client-Partnerships_R1013434) | Columbus, OH |
-| Dec 16 22:43 | P1 | Micron | [New College Grad - Project Manager, GP CHIPS COMPLIANCE](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---North-Office/New-College-Grad---Project-Manager--GP-CHIPS-COMPLIANCE_JR117978) | Boise, ID - North Office |
-| Dec 16 22:43 | P1 | Micron | [New College Grad - Project Manager, CONSTRUCTION TRADES WFD](https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---North-Office/New-College-Grad---Project-Manager--CONSTRUCTION-TRADES-WFD_JR117963) | Boise, ID - North Office |
-| Dec 16 21:35 | P3 | Milliman | [Product Analyst](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=8091571a-beb5-4212-a893-b26177f3af7f) | Seattle, WA |
-| Dec 16 21:35 | P3 | Coinflow | [Strategy & Operations Analyst, Bank Partnerships](https://jobs.ashbyhq.com/Coinflow/bc60e105-6cc5-4d56-8ee8-b071394378e2) | Chicago |
