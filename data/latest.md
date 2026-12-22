@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 01:50 | P3 | Comun | [Growth Operations Associate](https://jobs.ashbyhq.com/comun/f01c53b4-a490-441e-8ee9-ea12c4d996a6) | NYC Office |
 | Dec 22 01:24 | P3 | Cowboyspace | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) | Kent, Washington |
 | Dec 22 01:21 | P3 | Divergent | [Summer 2027 Business Development (Aerospace & Defense) Intern](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | Washington, District of Columbia, United States |
 | Dec 22 00:51 | P2 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States |
@@ -201,4 +202,3 @@
 | Dec 16 21:17 | P3 | Decilegroup | [Agentic Growth & Conversion Specialist (Remote)](https://jobs.lever.co/decilegroup/9e83d6f7-5d32-4a70-a4d9-6821afefa793) | Remote |
 | Dec 16 21:12 | P3 | Robinhood | [Associate Product Manager](https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698) | New York, NY |
 | Dec 16 21:04 | P2 | Thomson Reuters | [Associate Sales Specialist - MLF Growth Team](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Associate-Sales-Specialist---MLF-Growth-Team_JREQ204790) |  |
-| Dec 16 20:59 | P3 | Robinhood | [Finance & Strategy Analyst](https://boards.greenhouse.io/robinhood/jobs/8469660?t=gh_src=&gh_jid=8469660) | New York, NY |
