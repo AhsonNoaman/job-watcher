@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 23:21 | P3 | Labcorp | [Intern - Commercial Sales](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Intern---Commercial-Sales_2645174) | 2 Locations |
 | Dec 22 22:19 | P3 | POOLHOUSE | [Intern, Operations](https://apply.workable.com/j/9F9F324ED1) | Washington, DC, US |
 | Dec 22 22:19 | P3 | Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, MA, US |
 | Dec 22 22:17 | P2 | Margaux | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York |
@@ -201,4 +202,3 @@
 | Dec 17 17:47 | P2 | The Home Depot | [Business Operations & Management Intern](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) | Atlanta, GA |
 | Dec 17 16:29 | P2 | InterSystems | [Sales Operations Intern](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | Boston, MA |
 | Dec 17 15:32 | P3 | Rockstar | [Founding Deployment Strategist](https://apply.workable.com/j/E7F55A85FB) | San Francisco, CA, US |
-| Dec 17 15:32 | P2 | Consigli Construction | [Project Management Intern (Summer 2027)](https://apply.workable.com/j/7A2F2370AB) | Washington, DC, US |
