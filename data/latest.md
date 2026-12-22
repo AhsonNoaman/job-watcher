@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 15:59 | P2 | RBC | [2027 CAE, Summer Model Risk Analyst (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Model-Risk-Analyst--4-months-_R-0000195800) | TORONTO, Ontario, Canada |
+| Dec 22 15:59 | P1 | RBC | [2027 Summer  - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673-1) | TORONTO, Ontario, Canada |
 | Dec 22 15:03 | P3 | Toshiba Global Commerce Solutions - External | [Strategy & Business Development Associate](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5331121007) | Durham, NC |
 | Dec 22 14:16 | P3 | Audax Private Equity | [2028 Private Equity Deal Summer Analyst - Dartmouth](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4765177005) | Boston |
 | Dec 22 14:23 | P2 | RBC | [Finance Intern, Regulatory Reporting](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Finance-Intern--Regulatory-Reporting_R-0000194601-1) | PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ON |
@@ -200,5 +202,3 @@
 | Dec 17 00:56 | P2 | Trimble | [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Westminster, CO |
 | Dec 16 23:48 | P3 | Quilt Software | [Merchant Risk Analyst](https://apply.workable.com/j/EDE036DA90) | Provo, UT, US |
 | Dec 16 23:49 | P2 | Nationalindemnity | [Pricing Intern](https://nationalindemnity.wd5.myworkdayjobs.com/nico/job/Remote---Georgia/Pricing-Intern_R15039-1) | Remote - Georgia |
-| Dec 16 23:34 | P3 | BDC | [ASSOCIATE, GROWTH & TRANSITION CAPITAL - Calgary, Edmonton, and Winnipeg](https://bdc.wd10.myworkdayjobs.com/bdc_careers/job/Calgary/ASSOCIATE--GROWTH---TRANSITION-CAPITAL---Calgary--Edmonton--and-Winnipeg_R-8289-1) | 3 Locations |
-| Dec 16 22:44 | P1 | Manulife | [Associate Product Manager](https://manulife.wd3.myworkdayjobs.com/mfcjh_jobs/job/Toronto-Ontario/Associate-Product-Manager_JR26121074-1) | 2 Locations |
