@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 20:06 | P3 | Acehardware | [Supply Chain Replenishment Planning Internship – Summer 2027, Full Time/Paid/12 Weeks](https://acehardware.wd1.myworkdayjobs.com/external/job/IL---Oak-Brook/Inventory-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-34900) | IL - Oak Brook |
 | Dec 22 20:02 | P3 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) | Saint-Hubert, Longueuil, QC, Canada |
 | Dec 22 20:02 | P2 | Marvell | [Accelerated Computing Solutions Analyst – Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165) | Santa Clara, CA |
 | Dec 22 20:02 | P2 | Genentech | [Bioanalytical Sciences Intern - RBIO Project Management & AI Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) | South SF |
@@ -201,4 +202,3 @@
 | Dec 17 02:05 | P3 | Ncratleos | [Business Analyst Intern](https://ncratleos.wd1.myworkdayjobs.com/ext_atleos_us/job/Frisco-Hall-Park-Office/Business-Analyst-Intern_R1154685-2) | 2 Locations |
 | Dec 17 02:05 | P2 | Clarios | [Operations Excellence Intern (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Operations-Excellence-Intern--Summer-2027-_WD50757) | United States, Wisconsin, Milwaukee |
 | Dec 17 01:36 | P3 | CloudKitchens | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/css/jobs/8965764002) | San Francisco, CA |
-| Dec 17 01:15 | P3 | CIRI | [Intern- Finance](https://recruiting.paylocity.com/recruiting/Jobs/Details/4686022) | Bridgeport, CT |
