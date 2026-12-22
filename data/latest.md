@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 16:37 | P3 | PNC Financial Services | [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Cleveland, OH / Birmingham, AL / Dallas, TX / Pitt |
 | Dec 22 16:24 | P3 | DoorDash USA | [Associate,  DashMart - Growth & Retention S&O](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) | Chicago, IL; Los Angeles, CA; New York City, NY; S |
 | Dec 22 16:24 | P2 | Selfhelp | [CRL Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/DC-Washington/CRL-Community-Engagement-Strategy---Research-Intern_R-100608) | DC-Washington |
 | Dec 22 15:59 | P2 | RBC | [2027 CAE, Summer Model Risk Analyst (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Model-Risk-Analyst--4-months-_R-0000195800) | TORONTO, Ontario, Canada |
@@ -201,4 +202,3 @@
 | Dec 17 00:57 | P3 | Premium Merchant Funding | [Part-Time Finance Intern - Fresh Meadows, Queens](https://apply.workable.com/j/46C731A4A8) | Flushing, NY, US |
 | Dec 17 00:52 | P3 | EliseAI | [Marketing Specialist, Strategy](https://jobs.ashbyhq.com/EliseAI/b03f6cf5-3129-40d8-a263-ef2c4fab9a6e) | New York City |
 | Dec 17 00:56 | P2 | Royal Bank of Canada | [Summer Markets Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Toronto, ON, Canada |
-| Dec 17 00:56 | P2 | Trimble | [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Westminster, CO |

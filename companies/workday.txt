@@ -269,7 +269,6 @@ alirahealth|wd3|alirahealth
 alkami|wd12|alkami
 alkegen|wd5|alkegen
 allcatclaims|wd1|allcat_external
-allcatclaims|wd1|careersatcas
 allegion|wd5|careers
 allegion|wd5|careers_api
 allegion|wd5|careers_bricard
