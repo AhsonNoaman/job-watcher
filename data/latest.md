@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 21:47 | P3 | Alphabe Insight Inc | [Brand Growth Specialist](https://jobs.smartrecruiters.com/alphabeinsightinc/744000168622584) | Austin, TX, United States |
 | Dec 22 21:10 | P3 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX |
 | Dec 22 21:10 | P3 | Vallourec | [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) | Houston, TX |
 | Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) | Chicago, IL |
@@ -201,4 +202,3 @@
 | Dec 17 15:18 | P3 | Jbhunt | [Operations Internship, May 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Joliet-IL---Centerpoint-Way/Operations-Internship--May-2027_00656520) | Joliet, IL - Centerpoint Way |
 | Dec 17 14:24 | P3 | Weekday AI | [Generalist AI trainer (Visual Evaluator)](https://apply.workable.com/j/B479FCC76D) | US |
 | Dec 17 09:33 | P3 | Highmarkhealth | [Associate Strategy Analyst](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Strategy-Analyst_J291247) | 51 Locations |
-| Dec 17 07:43 | P2 | Workday | [Go To Market Associate, Dutch Speaking - Sana Learn](https://workday.wd5.myworkdayjobs.com/workday/job/United-Kingdom-London/Go-To-Market-Associate--Dutch-Speaking---Sana-Learn_JR-0111506) | 2 Locations |
