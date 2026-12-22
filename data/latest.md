@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 07:38 | P2 | KBI | [Summer Intern - Wrangler Special Projects & Collabs Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/Greensboro-NC/Summer-Intern---Wrangler-Special-Projects---Collabs-Design_R-20261218-0007) | Greensboro, NC |
 | Dec 22 01:59 | P3 | Torchdental | [Strategic Growth Associate](https://jobs.lever.co/torchdental/630d3117-64a4-418f-b5cd-4f3b6c00feec) | Austin, Texas |
 | Dec 22 01:58 | P2 | Selfhelp | [DEI Program Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577) | NC-Durham-301 W Main |
 | Dec 22 01:58 | P2 | Selfhelp | [Community Engagement Strategy and Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Deland/Community-Engagement-Strategy-and-Research-Intern_R-100594) | FL-Deland |
@@ -201,4 +202,3 @@
 | Dec 16 21:35 | P3 | Milliman | [Product Analyst](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=8091571a-beb5-4212-a893-b26177f3af7f) | Seattle, WA |
 | Dec 16 21:35 | P3 | Coinflow | [Strategy & Operations Analyst, Bank Partnerships](https://jobs.ashbyhq.com/Coinflow/bc60e105-6cc5-4d56-8ee8-b071394378e2) | Chicago |
 | Dec 16 21:35 | P2 | Ulteig | [Product Management Intern](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) | San Diego, CA / United States |
-| Dec 16 21:33 | P2 | Point72 | [Product Strategy Associate](https://boards.greenhouse.io/point72/jobs/8981328002?gh_jid=8981328002) | New York, New York |
