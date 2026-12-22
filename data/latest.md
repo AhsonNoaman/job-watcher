@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 22 20:02 | P3 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) | Saint-Hubert, Longueuil, QC, Canada |
+| Dec 22 20:02 | P2 | Marvell | [Accelerated Computing Solutions Analyst – Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165) | Santa Clara, CA |
+| Dec 22 20:02 | P2 | Genentech | [Bioanalytical Sciences Intern - RBIO Project Management & AI Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) | South SF |
 | Dec 22 19:44 | P3 | KoBold Metals | [Project Strategy Associate, Mingomba Mine](https://job-boards.greenhouse.io/koboldmetals/jobs/4766602005) | Remote |
 | Dec 22 19:32 | P2 | Selfhelp | [Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/WA-Pasco/Community-Engagement-Strategy---Research-Intern-_R-100581) | WA-Pasco |
 | Dec 22 18:54 | P3 | Robeaute | [MedTech Go-to-Market Specialist](https://apply.workable.com/j/80FCFC3169) | San Francisco, CA, US |
@@ -199,6 +202,3 @@
 | Dec 17 02:05 | P2 | Clarios | [Operations Excellence Intern (Summer 2027)](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Operations-Excellence-Intern--Summer-2027-_WD50757) | United States, Wisconsin, Milwaukee |
 | Dec 17 01:36 | P3 | CloudKitchens | [GTM Strategy & Business Development Associate](https://job-boards.greenhouse.io/css/jobs/8965764002) | San Francisco, CA |
 | Dec 17 01:15 | P3 | CIRI | [Intern- Finance](https://recruiting.paylocity.com/recruiting/Jobs/Details/4686022) | Bridgeport, CT |
-| Dec 17 01:15 | P3 | Cartech | [Operations Finance Intern](https://cartech.wd5.myworkdayjobs.com/ctcexternal/job/Latrobe-PA/Operations-Finance-Intern_27115) | Latrobe, PA |
-| Dec 17 01:15 | P2 | Hrone | [Project Management Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Project-Management-Intern_JR134745) | PAM-TONTITOWN, AR |
-| Dec 17 01:15 | P2 | Hrone | [Operations Intern](https://hrone.wd1.myworkdayjobs.com/pam_transport/job/PAM-TONTITOWN-AR/Operations-Intern_JR134920) | PAM-TONTITOWN, AR |
