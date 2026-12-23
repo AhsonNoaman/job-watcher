@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 00:32 | P2 | Crane Co. | [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) | Lynnwood, WA |
 | Dec 22 23:38 | P3 | Carmax | [Business Operations Associate - Full Time](https://carmax.wd1.myworkdayjobs.com/external/job/CA---San-Diego/Business-Operations-Associate---Full-Time_JR-177842) | CA - San Diego |
 | Dec 22 23:38 | P3 | Carmax | [Auction Services Business Operations Associate (Part Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CA---Los-Angeles---Murrieta/Business-Office-Associate_JR-076490) | CA - Los Angeles - Murrieta |
 | Dec 22 23:37 | P2 | Hadrian Automation | [Strategy & Operations Intern](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210) | Los Angeles, CA |
@@ -201,4 +202,3 @@
 | Dec 17 17:59 | P3 | Jbhunt | [Operations Internship Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Operations-Internship-Summer-2027_00656363) | 2 Locations |
 | Dec 17 17:58 | P2 | Planet | [Intern, Talent Management & Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | San Francisco, CA |
 | Dec 17 17:47 | P3 | Humana | [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) | Ohio |
-| Dec 17 17:47 | P2 | State Street | [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA |
