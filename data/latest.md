@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 22:03 | P3 | Dexcom | [Finance Rotational Program 2027](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/San-Diego-California/Accountant-II_JR122506) | San Diego, California |
+| Dec 23 22:03 | P3 | BDO | [Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Business-Analyst--BizApps--New-Grad----May-2027-or-September-2027_JR7561) | 2 Locations |
+| Dec 23 22:00 | P3 | Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) | Frederick, MD |
+| Dec 23 22:03 | P2 | BDO | [Co-op or Intern, Management Consulting - May 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Management-Consulting---May-2027_JR7562) | 2 Locations |
+| Dec 23 22:00 | P2 | Attain Sports | [Summer 2027 Stadium Operations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519817008) | Frederick, MD |
 | Dec 23 21:39 | P2 | OceanX | [Business Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301919004) | New York City, NY |
 | Dec 23 21:39 | P2 | DFO Referrals | [Business Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301920004) | New York City, NY |
 | Dec 23 21:30 | P2 | OceanX | [Media Asset Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301915004) | New York City, NY |
@@ -197,8 +202,3 @@
 | Dec 21 18:26 | P3 | Highmarkhealth | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategy-Analyst---Risk-Adjustment-Accuracy_J292838) | 51 Locations |
 | Dec 21 18:26 | P3 | BIRD | [Generalist, People & Culture - Canem Systems](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Generalist--People---Culture---Canem-Systems_JR-9791-1) | Mississauga, ON |
 | Dec 21 18:06 | P3 | The Chicago Community Trust | [Program Specialist, Fund for Equitable Business Growth](https://apply.workable.com/j/274E421C5C) | Chicago, IL, US |
-| Dec 21 18:01 | P3 | USAA | [Quantitative Risk Analyst I – Stress Testing and Scenario Design](https://usaa.wd1.myworkdayjobs.com/usaajobswd/job/San-Antonio-Home-Office-I/Quantitative-Risk-Analyst-I---Stress-Testing-and-Scenario-Design_R0123236) | 3 Locations |
-| Dec 21 17:44 | P3 | Conveo | [Deployment Strategist  - New York](https://jobs.ashbyhq.com/conveo/7ba30b7f-848e-476c-9e08-90f409655075) | New York |
-| Dec 21 16:58 | P2 | Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada |
-| Dec 21 16:58 | P2 | Paccar | [Pricing & Sales Analytics Intern](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) | Bellevue, WA |
-| Dec 21 16:14 | P2 | Roark Capital | [Associate Product Manager](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) | Atlanta, GA |
