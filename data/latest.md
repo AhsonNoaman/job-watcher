@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 10:36 | P3 | Qdrant.Tech | [GTM Operations Specialist](https://jobs.ashbyhq.com/qdrant.tech/76e08a5d-222f-4ace-af9c-7ea9212b973d) | Remote - United States |
 | Dec 23 09:37 | P2 | Olemiss | [Program Manager, Student Leadership Programs](https://olemiss.wd12.myworkdayjobs.com/external__staff/job/University-MS/Program-Manager--Student-Leadership-Programs_JR103673) | University, MS |
 | Dec 23 08:51 | P2 | AppLovin | [Creator Operations Intern](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) | San Francisco, CA |
 | Dec 23 08:28 | P3 | Equifax | [Business Strategy Analyst](https://equifax.wd5.myworkdayjobs.com/external/job/USA-Missouri---St-Louis---Clayton/Business-Strategy-Analyst_J00180851) | USA-Missouri - St. Louis - Clayton |
@@ -201,4 +202,3 @@
 | Dec 19 01:07 | P2 | WEG Electric Corp | [Project Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741552) | Duluth, GA |
 | Dec 19 01:07 | P2 | WEG Electric Corp | [Product Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741273) | Duluth, GA |
 | Dec 18 22:47 | P2 | Opusclip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |
-| Dec 18 22:55 | P2 | Paradigm | [Business Operations Associate](https://jobs.ashbyhq.com/paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8) | San Francisco, CA |
