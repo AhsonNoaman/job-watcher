@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 19:36 | P3 | GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote |
+| Dec 23 19:33 | P2 | Crusoe | [FP&A Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) | San Francisco, CA - US |
 | Dec 23 18:39 | P3 | Aretum | [Cyber Program Strategy and Governance Analyst](https://apply.workable.com/j/1252F8C3A8) | Arlington, VA, US |
 | Dec 23 18:20 | P3 | OceanX | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301298004) | New York City, NY |
 | Dec 23 18:20 | P2 | OceanX | [Office of the CEO Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | New York City, NY |
@@ -200,5 +202,3 @@
 | Dec 20 01:07 | P3 | Hambletonhandyman | [Business Operations Analyst](https://hambletonhandyman.bamboohr.com/careers/95) | Manassas, Virginia |
 | Dec 20 01:07 | P2 | Legacy National Bank | [Credit Analyst Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4746082) | Springdale, AR |
 | Dec 19 21:45 | P3 | Doterra | [Project Coordinator, Business Strategy and Training (North America market)](https://doterra.wd1.myworkdayjobs.com/doterracareers/job/Pleasant-Grove-UT/Project-Coordinator_JR2710) | Pleasant Grove, UT |
-| Dec 19 16:05 | P2 | BlackRock | [Associate, Corporate Strategy & Planning](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1) | New York, NY |
-| Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
