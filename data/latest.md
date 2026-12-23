@@ -2,6 +2,79 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 00:59 | P3 | Neurohire.Ai | [Risk and Investment Analyst](https://apply.workable.com/j/DA28DE4593) | Remote, United States (+1 more) |
+| Dec 23 00:59 | P3 | CCaventus Asset Management | [Summer Investment Analyst 2028](https://apply.workable.com/j/134D6A3454) | Dallas, TX, United States |
+| Dec 23 00:59 | P3 | Capital Factory | [Venture Associate](https://apply.workable.com/j/BD171C8EDF) | St. Petersburg, FL, United States |
+| Dec 23 00:59 | P3 | PURIS | [Supply Chain & Procurement Systems Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4748240) | Minneapolis, MN |
+| Dec 23 00:59 | P3 | Kids in the Game | [Operations Internship](https://apply.workable.com/j/584A10E095) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Enfinity Global | [Corporate Finance Intern](https://apply.workable.com/j/3E1C73D782) | Miami, FL, United States |
+| Dec 23 00:59 | P3 | DAYBREAKER | [Partnerships Intern (Operations & Activation)](https://apply.workable.com/j/D52379845E) | Brooklyn, NY, United States |
+| Dec 23 00:59 | P3 | DAYBREAKER | [Partnerships Intern (EA & Account Management)](https://apply.workable.com/j/7B85FDDE83) | Brooklyn, NY, United States |
+| Dec 23 00:59 | P3 | Workana | [Business Operations Analyst](https://apply.workable.com/j/49BB1E63DE) | Remote, CR (+5 more) |
+| Dec 23 00:59 | P3 | Weekday AI | [Generalist (Canada)](https://apply.workable.com/j/60CCCB206F) | Remote, Canada |
+| Dec 23 00:59 | P3 | Weekday AI | [Business Operations Specialist, AI Expert](https://apply.workable.com/j/2B2FF1A4A9) | Remote, United States |
+| Dec 23 00:59 | P3 | Valsoft Corporation | [Partnership & Growth Associate](https://apply.workable.com/j/73A76CFD11) | Remote, BC, Canada (+2 more) |
+| Dec 23 00:59 | P3 | StradIT | [Risk Analyst](https://apply.workable.com/j/C197DDA894) | Tampa, FL, United States |
+| Dec 23 00:59 | P3 | Rockstar | [Product Operations Analyst](https://apply.workable.com/j/5706153822) | San Francisco, CA, United States |
+| Dec 23 00:59 | P3 | Rockstar | [GTM Associate](https://apply.workable.com/j/927F3377D7) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Rockstar | [Business Operations Coordinator](https://apply.workable.com/j/35EE864A38) | Remote, United States |
+| Dec 23 00:59 | P3 | Rendever | [Implementation Support Specialist - Special Projects](https://apply.workable.com/j/487713BC75) | Remote, MA, United States (+4 more) |
+| Dec 23 00:59 | P3 | Raydar | [Forward Deployed Strategist](https://apply.workable.com/j/9E0B7DFA6B) | San Francisco, CA, United States |
+| Dec 23 00:59 | P3 | Raydar | [Associate Deployment Strategist](https://apply.workable.com/j/D55E77ED50) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Perry Homes | [Insurance & Risk Analyst](https://apply.workable.com/j/1534520870) | Houston, TX, United States |
+| Dec 23 00:59 | P3 | Pavago | [Risk Analyst](https://apply.workable.com/j/FE0BFAE8C5) | Remote, United States |
+| Dec 23 00:59 | P3 | Pavago | [Content & Growth Marketing Specialist](https://apply.workable.com/j/CB0ADD3269) | Remote, PK |
+| Dec 23 00:59 | P3 | Pavago | [Business Operations Coordinator](https://apply.workable.com/j/A7BF3600E3) | Remote, BZ |
+| Dec 23 00:59 | P3 | PASHA Financial | [Associate (Portfolio Strategy and Investments)](https://apply.workable.com/j/901E555234) | Baku, AZ |
+| Dec 23 00:59 | P3 | Parallelz | [Founder's Office: Strategy & AI Operations](https://apply.workable.com/j/5735EE935C) | Toronto, ON, Canada |
+| Dec 23 00:59 | P3 | Panthera Grid Partners, LLC | [Strategy & Planning Analyst](https://apply.workable.com/j/B5C4BC2DF8) | Houston, TX, United States |
+| Dec 23 00:59 | P3 | OneIMS Group | [Sandler-Trained Growth Strategist](https://apply.workable.com/j/DCF2ADEE60) | San Pedro Sula, HN |
+| Dec 23 00:59 | P3 | Oceans | [Business Operations Specialist](https://apply.workable.com/j/DC95637FF6) | Remote, LK |
+| Dec 23 00:59 | P3 | NoGigiddy | [Growth Marketing Specialist](https://apply.workable.com/j/15A5BF0A72) | Bakersfield, CA, United States (+5 more) |
+| Dec 23 00:59 | P3 | Mindex | [Business Operations Analyst - Onsite](https://apply.workable.com/j/560E41D30D) | West Palm Beach, FL, United States |
+| Dec 23 00:59 | P3 | Lovingly | [For the Generalist Who has been told to Pick a Lane](https://apply.workable.com/j/075ADF9303) | Hopewell Junction, NY, United States |
+| Dec 23 00:59 | P3 | Lawyer.com | [Growth Marketing Specialist / Email Marketing, Campaigns & Strategy](https://apply.workable.com/j/74A0F63A1F) | Basking Ridge, NJ, United States |
+| Dec 23 00:59 | P3 | LAGO | [Growth Marketing Specialist / Talent Marketplace](https://apply.workable.com/j/8D023BACA9) | Remote, MK (+5 more) |
+| Dec 23 00:59 | P3 | Innovative Rocket Technologies Inc. | [Investor Relations & Corporate Strategy Associate](https://apply.workable.com/j/7AC5D7D99C) | Hauppauge, NY, United States |
+| Dec 23 00:59 | P3 | Huzzle | [Technical SEO Specialist (Growth Marketing & UX Focus)](https://apply.workable.com/j/C64CAF9B4B) | Remote, GE (+5 more) |
+| Dec 23 00:59 | P3 | Hire Digital | [Growth Strategist (Freelance, Remote)](https://apply.workable.com/j/42DD4E17BE) | Vancouver, BC, Canada (+5 more) |
+| Dec 23 00:59 | P3 | Hire Digital | [Freelance Growth Marketing Strategist](https://apply.workable.com/j/8A19340134) | Westport, CT, United States |
+| Dec 23 00:59 | P3 | Hire Digital | [Digital Marketing & Growth Specialist (Freelance, Remote)](https://apply.workable.com/j/A801D2455C) | New York, NY, United States (+4 more) |
+| Dec 23 00:59 | P3 | Hire Digital | [Digital Growth Strategist (Freelance, Remote)](https://apply.workable.com/j/57B5499DDD) | Remote, NJ, United States (+4 more) |
+| Dec 23 00:59 | P3 | Healthix | [People & Workplace Operations Generalist](https://apply.workable.com/j/BE031DCB81) | New York, NY, United States |
+| Dec 23 00:59 | P3 | GearUp2Success | [Growth and Performance Specialist](https://apply.workable.com/j/A0110414AD) | Dallas, TX, United States (+1 more) |
+| Dec 23 00:59 | P3 | Foresight Works Ltd | [Deployment Strategist](https://apply.workable.com/j/140A0ED73C) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Distalmotion SA | [Commercial Operations Analyst (Central Or Eastern time zone)](https://apply.workable.com/j/5A16E8EE4A) | Remote, NC, United States (+3 more) |
+| Dec 23 00:59 | P3 | Dentons | [Global Client Assurance & Third Party Risk Analyst](https://apply.workable.com/j/560D8FBB45) | San José, San José Province, CR (+2 more) |
+| Dec 23 00:59 | P3 | Collinsongroup | [IT Risk Analyst](https://collinsongroup.wd103.myworkdayjobs.com/the_collinson_group_external/job/London/IT-Risk-Analyst_JR000655) | 2 Locations |
+| Dec 23 00:59 | P3 | BRC Group Inc. | [Marketing Generalist](https://apply.workable.com/j/88F582585F) | Georgetown, ON, Canada (+1 more) |
+| Dec 23 00:59 | P3 | Beneng | [People and Growth Specialist](https://beneng.bamboohr.com/careers/48) | Roseville, California |
+| Dec 23 00:59 | P3 | BEMA3 Partners | [Business Operations Coordinator](https://apply.workable.com/j/C2E1DC9DD5) | Dallas, GA, United States |
+| Dec 23 00:59 | P3 | Banburycrossroads | [Elementary Generalist (Grade One)](https://banburycrossroads.bamboohr.com/careers/50) | Calgary, Alberta |
+| Dec 23 00:59 | P3 | Avint | [Growth Operations Specialist](https://apply.workable.com/j/FCF67C2D7E) | Herndon, VA, United States |
+| Dec 23 00:59 | P3 | Ascera | [Marketing Generalist](https://apply.workable.com/j/BB919260CE) | St. Petersburg, FL, United States |
+| Dec 23 00:59 | P3 | Aradigm | [Strategy & Operations, Special Projects](https://apply.workable.com/j/A83CE96E9C) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Aquaria | [Operations, Strategy & Special Projects](https://apply.workable.com/j/5422B2E131) | Remote, United States |
+| Dec 23 00:59 | P3 | American Income Life | [Entry Level Growth Management](https://apply.workable.com/j/34014F1E64) | Dallas, Texas, United States (+5 more) |
+| Dec 23 00:59 | P3 | Adverity | [Forward Deployed Strategist](https://apply.workable.com/j/32EC12688A) | New York, NY, United States |
+| Dec 23 00:59 | P3 | 900 Stewart Avenue Careers | [Digital Marketing Generalist (Paid Social & AI Video)](https://apply.workable.com/j/2D3C3857F2) | Garden City, NY, United States |
+| Dec 23 00:59 | P3 | Tarte Cosmetics | [Spring 2027 Retail Operations Internship](https://apply.workable.com/j/CE3C85E123) | New York, NY, United States |
+| Dec 23 00:59 | P3 | Kaufman Rossin | [Business Development Intern - Spring 2027](https://apply.workable.com/j/A56A297344) | Miami, FL, United States |
+| Dec 23 00:59 | P2 | Draftkings | [Revenue Operations Associate](https://draftkings.wd1.myworkdayjobs.com/draftkings/job/Plovdiv-BG/Revenue-Operations-Associate_JR15556-3) | Plovdiv, BG |
+| Dec 23 00:59 | P2 | YFC | [Capital Markets Lending Intern](https://yfc.bamboohr.com/careers/71) | Turlock, California |
+| Dec 23 00:59 | P2 | Thebrandguild | [Growth Fellow](https://thebrandguild.bamboohr.com/careers/280) | New York, New York |
+| Dec 23 00:59 | P2 | Super Soccer Stars | [Sports Business Operations Intern](https://apply.workable.com/j/47426562C8) | West Hempstead, NY, United States |
+| Dec 23 00:59 | P2 | Move For Hunger | [Internship: Business Operations Team (rolling application window)](https://apply.workable.com/j/7C8D8AB69A) | Neptune City, NJ, United States |
+| Dec 23 00:59 | P2 | Falcomm | [Operations Intern](https://apply.workable.com/j/156AD9A12B) | Atlanta, GA, United States |
+| Dec 23 00:59 | P2 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Portland, OR, United States (+5 more) |
+| Dec 23 00:59 | P2 | Clean Power Alliance | [Marketing Operations Intern](https://apply.workable.com/j/C7FFF71FEA) | Los Angeles, CA, United States |
+| Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, New Products](https://apply.workable.com/j/758B8CE1EB) | San Francisco, CA, United States |
+| Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, Core Experience](https://apply.workable.com/j/E65A168CB6) | San Francisco, CA, United States |
+| Dec 23 00:59 | P2 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | Remote, United States |
+| Dec 23 00:59 | P2 | Tarte Cosmetics | [Spring 2027 Product Development Internship](https://apply.workable.com/j/EE4FD02D52) | New York, NY, United States |
+| Dec 23 00:59 | P2 | Proper Cloth | [Spring 2027 Product Styling Internship](https://apply.workable.com/j/349ACA9460) | New York, NY, United States |
+| Dec 23 00:59 | P2 | Path Construction | [Project Management Internship - Construction (Summer 2027)](https://apply.workable.com/j/A141E8F2D9) | Phoenix, AZ, United States |
+| Dec 23 00:59 | P2 | Consigli Construction | [Field Operations Intern (Summer 2027)](https://apply.workable.com/j/002ECC8464) | Hamilton, NY, United States |
 | Dec 23 00:32 | P2 | Crane Co. | [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) | Lynnwood, WA |
 | Dec 22 23:38 | P3 | Carmax | [Business Operations Associate - Full Time](https://carmax.wd1.myworkdayjobs.com/external/job/CA---San-Diego/Business-Operations-Associate---Full-Time_JR-177842) | CA - San Diego |
 | Dec 22 23:38 | P3 | Carmax | [Auction Services Business Operations Associate (Part Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CA---Los-Angeles---Murrieta/Business-Office-Associate_JR-076490) | CA - Los Angeles - Murrieta |
@@ -129,76 +202,3 @@
 | Dec 18 21:22 | P2 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289) | Charlottesville, VA, United States |
 | Dec 18 21:09 | P2 | Rubrik Job Board | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA |
 | Dec 18 21:00 | P3 | DoorDash USA | [Associate, Strategy and Operations Fraud](https://job-boards.greenhouse.io/doordashusa/jobs/8502135) | United States - Remote |
-| Dec 18 20:54 | P3 | American Income Life | [Entry Level Growth Representative](https://apply.workable.com/j/5A3D0EE9E5) | TX, US |
-| Dec 18 20:53 | P2 | MillerKnoll | [Product Data Intern](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) | Holland, MI |
-| Dec 18 20:32 | P3 | Learfield | [Corporate Partnership Management Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-Partnership-Management-Intern_R101679-1) | Dallas, TX |
-| Dec 18 20:15 | P2 | Salesforce | [Analyst, Central Strategy - GPS](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169) | Virginia - Mclean |
-| Dec 18 20:09 | P2 | Eulerity | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | New York, New York |
-| Dec 18 20:09 | P2 | Addepar | [Product Analyst](https://job-boards.greenhouse.io/addepar1/jobs/8985761002) | Remote, Canada |
-| Dec 18 19:48 | P3 | Planet | [Intern, Engineering Program Management](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | San Francisco, CA |
-| Dec 18 19:30 | P3 | Protege | [Strategy & Business Development Associate](https://jobs.ashbyhq.com/protege/69fe8475-714d-4028-9b0a-e8ee7cdf5091) | Remote |
-| Dec 18 19:18 | P3 | Faropoint | [Fund Finance Internship - Summer 2027](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) | Hoboken, New Jersey |
-| Dec 18 19:14 | P3 | AERO | [2027 Thermostructures Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Thermostructures-Undergraduate-Intern_R017323) | El Segundo, CA |
-| Dec 18 19:01 | P2 | Toast | [Product Analyst](https://careers.toasttab.com/jobs?gh_jid=8494905) | Remote, US |
-| Dec 18 18:49 | P2 | Salesforce | [Analyst, Sales Strategy (AMER)](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166) | Virginia - Mclean |
-| Dec 18 18:37 | P3 | Gridium | [GTM Associate](https://apply.workable.com/j/B9E347B743) | US |
-| Dec 18 18:37 | P3 | QbDVision, Inc. | [Commercial Operations Specialist](https://apply.workable.com/j/021C91B506) | Rochester, NY, US |
-| Dec 18 17:49 | P2 | Anthropic | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | San Francisco, CA |
-| Dec 18 17:20 | P2 | Unanet | [Marketing Operations Intern](https://job-boards.greenhouse.io/unanet/jobs/8236321003) | Remote |
-| Dec 18 17:20 | P2 | Unanet | [AI Data Strategy Intern](https://job-boards.greenhouse.io/unanet/jobs/8234884003) | Remote |
-| Dec 18 16:32 | P3 | M Booth | [Summer 2027 Intern, Corporate](https://job-boards.greenhouse.io/mbooth/jobs/8987696002) | New York, NY |
-| Dec 18 16:32 | P2 | M Booth | [Summer 2027 Intern, Strategic Partnerships](https://job-boards.greenhouse.io/mbooth/jobs/8987775002) | New York, NY |
-| Dec 18 16:15 | P3 | Western Digital | [Undergraduate Finance Rotational Program](https://jobs.smartrecruiters.com/WesternDigital/744000167321162) | San Jose, CA, United States |
-| Dec 18 16:15 | P3 | Expeditors | [Strategic Account Operations Analyst - Export](https://jobs.smartrecruiters.com/expeditors/744000167674669) | Ellenwood, GA, United States |
-| Dec 18 16:15 | P3 | Expeditors | [Strategic Account Operations Analyst - Import](https://jobs.smartrecruiters.com/expeditors/744000167677989) | Ellenwood, GA, United States |
-| Dec 18 16:15 | P2 | Harvard University | [Strategic Analytics Fellow](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017533636) | Cambridge, MA, United States |
-| Dec 18 16:06 | P3 | Fernstone | [Founding Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/1ed69830-8609-4111-9479-0dd0a20db99a) | New York City |
-| Dec 18 15:15 | P3 | Learfield | [Corporate FP&A Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Corporate-FP-A-Intern_R101676) | Dallas, TX |
-| Dec 18 15:15 | P2 | Learfield | [Brand Strategy Intern](https://learfield.wd5.myworkdayjobs.com/learfield/job/Dallas-TX/Brand-Strategy-Intern_R101678-1) | Dallas, TX |
-| Dec 18 15:15 | P2 | Thgrp | [Data Analyst Operations Intern](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) | Remote |
-| Dec 18 15:00 | P3 | Baxter | [Digital Trust & Risk Analyst](https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Digital-Trust---Risk-Analyst_JR-212976-1) | 2 Locations |
-| Dec 18 11:51 | P3 | Openlane | [Revenue Operations Analyst - Independent](https://openlane.wd115.myworkdayjobs.com/openlane_careers/job/Remote-United-States/Revenue-Operations-Analyst---Independent_R-255479) | Remote, United States |
-| Dec 18 11:44 | P3 | City of New York | [Special Projects Advisor](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529946) | New York City, NY, United States |
-| Dec 18 10:41 | P2 | Arup | [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) | NYC |
-| Dec 18 10:31 | P3 | commercetools | [Security Specialist for Go-To-Market support](https://job-boards.greenhouse.io/commercetools/jobs/8238465003) | North Carolina, United States |
-| Dec 18 05:03 | P1 | Vanguard | [College to Corporate IT Internship - Technical Product Manager](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969) | 3 Locations |
-| Dec 18 02:48 | P3 | Tinuiti | [TV, Video, Audio & Display Strategist (Youtube Strategy))](https://tinuiti.wd12.myworkdayjobs.com/tinuiti/job/New-York-City/TV--Video--Audio---Display-Strategist--Youtube-Focused-_R26_919-1) | New York City |
-| Dec 18 02:15 | P2 | PIKA | [Growth Analytics Intern, Applied AI](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) | Palo Alto HQ |
-| Dec 18 01:41 | P3 | Saxobank | [Trading Risk Analyst for The Electronic Trading & Risk Support team](https://saxobank.wd3.myworkdayjobs.com/careeratsaxobank/job/Headquarters/Trading-Risk-Analyst-for-The-Electronic-Trading---Risk-Support-team_R-19375) | Headquarters |
-| Dec 18 01:41 | P3 | Sandoz | [2027 Rotational Program (Corporate Functions)](https://sandoz.wd103.myworkdayjobs.com/sandoz_careers/job/Plainsboro-New-Jersey/P-O-Associate_REQ-10033457-1) | Plainsboro (New Jersey) |
-| Dec 18 01:41 | P2 | Compass | [Pricing Intern (Summer 2027) Must sit 1-2 days in office within Greater Philadelphia](https://compass.wd501.myworkdayjobs.com/radian_external_career_site/job/Wayne-PA/Pricing-Intern--Summer-2027--Must-sit-1-2-days-in-office-within-Greater-Philadelphia_R20260112) | 2 Locations |
-| Dec 18 01:07 | P2 | Themixglobal | [Assistant Project Manager (Co-Op program)](https://themixglobal.bamboohr.com/careers/83) | New York, New York |
-| Dec 18 00:48 | P1 | Roblox | [[2027] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States |
-| Dec 18 00:32 | P2 | FieldPulse | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX |
-| Dec 17 23:27 | P3 | Labcorp | [Intern - IT Business Analyst](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) | 2 Locations |
-| Dec 17 23:24 | P3 | Boulevard | [Customer Growth Specialist](https://job-boards.greenhouse.io/boulevard/jobs/4737309006) | Remote - USA |
-| Dec 17 23:27 | P2 | Tamus | [Program Manager, Graduate Student Engagement](https://tamus.wd1.myworkdayjobs.com/system-wide_external/job/Kingsville-TX/Program-Manager--Graduate-Student-Engagement_R-099811) | Kingsville, TX |
-| Dec 17 23:21 | P2 | Baxter | [Intern - R&D Project Management](https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---R-D-Project-Management_JR-214290-1) | Round Lake, Illinois |
-| Dec 17 22:28 | P3 | Rivet | [Deployment Strategist, International](https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f) | Washington, DC / Los Angeles, CA / Bellevue, WA /  |
-| Dec 17 22:28 | P3 | Realmalliance | [GTM Associate](https://jobs.ashbyhq.com/realmalliance/4ad2abd6-e1d2-4da9-abfa-3896ac4a126e) | Remote |
-| Dec 17 22:20 | P2 | Aaaie | [Insurance Product Analyst Intern](https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999) | Arizona - Home Teleworkers |
-| Dec 17 22:04 | P3 | Bonfireanalytics | [Forward Deployed Strategist, Healthcare](https://jobs.ashbyhq.com/bonfireanalytics/b04afeae-7181-4d57-8f35-2fca567a9523) | New York City |
-| Dec 17 21:56 | P2 | Oscar Health | [Associate, Insurance Product Strategy & Innovation](https://oscarhealth.com/careers/jobs?gh_jid=8484148) | Remote |
-| Dec 17 21:30 | P3 | Conetic Group | [Content Programming & Strategy Specialist](https://jobs.ashbyhq.com/conetic-group/941de48c-0dd7-47e2-981e-f280c766f05b) | Lisbon / Denmark / Singapore / New Zealand / Calif |
-| Dec 17 21:10 | P2 | SciPlay | [Associate Product Manager](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) | Austin, TX |
-| Dec 17 21:10 | P2 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) | Westminster, CO |
-| Dec 17 21:10 | P2 | Major League Baseball | [Baseball Operations Intern - Development & Analysis](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) | Cleveland, OH |
-| Dec 17 21:10 | P2 | Resources for the Future | [Summer Research Intern - Building a Climate-Related Financial Risk Dashboard](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) | Washington, DC |
-| Dec 17 21:00 | P1 | Schonfeld | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Greenwich, Connecticut, United States |
-| Dec 17 20:26 | P2 | Peoplegrove | [Student Project Manager](https://jobs.lever.co/peoplegrove/c250dbe1-7e93-4042-ac17-a84a1a947ddb) | Remote |
-| Dec 17 20:03 | P3 | Prointegrate | [Generalist AI trainer](https://apply.workable.com/j/CE170C5367) | US |
-| Dec 17 20:05 | P3 | Jbhunt | [DCS Operations Internship, Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Salt-Lake-City-UT---450-5700-W/DCS-Operations-Internship--Summer-2027_00650423) | Salt Lake City, UT - 450 5700 W |
-| Dec 17 19:24 | P3 | Centene | [2027 Health Equity Data Analyst Intern (Undergraduate)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) | Remote-MO |
-| Dec 17 19:24 | P2 | Centene | [2027 Process Improvement Intern, Strategic Initiatives](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/XMLNAME-2027-Process-Improvement-Intern--Strategic-Initiatives_1667723) | Remote-MO |
-| Dec 17 19:15 | P3 | Playﬂy Sports | [Partnership Services Intern (LSU Sports Properties)](https://www.playfly.com/careers?gh_jid=4558719009) | Baton Rouge, Louisiana, United States |
-| Dec 17 18:57 | P3 | Wwecorp | [Business Operations Strategist / Airtable](https://wwecorp.wd5.myworkdayjobs.com/tko/job/Los-Angeles---445-S-Figueroa-St/Business-Operations-Strategist---Airtable_R0009020-2) | 2 Locations |
-| Dec 17 18:53 | P3 | Playﬂy Sports | [Partnership Services Intern (University of Virginia)](https://www.playfly.com/careers?gh_jid=4558615009) | Charlottesville, Virginia, United States |
-| Dec 17 18:45 | P3 | MEDS | [Creative Strategist, Growth](https://jobs.lever.co/meds/33311c84-1919-4478-8b9e-af62e7b9a598) | Austin, TX |
-| Dec 17 18:45 | P3 | Veterinary Emergency Group (VEG) | [Summer Business Intern](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6284170004?gh_jid=6284170004) | VEG Headquarters, White Plains, NY |
-| Dec 17 18:15 | P2 | Planet | [Intern, GTM Business Systems & Automation](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | San Francisco, CA |
-| Dec 17 18:07 | P3 | Centene | [Intern (Undergraduate - Summer)](https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Intern--Undergraduate---Summer-_1680265) | Remote-FL |
-| Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) | San Francisco, New York |
-| Dec 17 18:07 | P1 | Stripe | [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) | San Francisco |
-| Dec 17 17:59 | P3 | Jbhunt | [Operations Internship Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Dallas-TX---3141-S-Walton-Walker-Blvd/Operations-Internship-Summer-2027_00656363) | 2 Locations |
-| Dec 17 17:58 | P2 | Planet | [Intern, Talent Management & Career Growth](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | San Francisco, CA |
-| Dec 17 17:47 | P3 | Humana | [Supply Chain & Business Intelligence Intern](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) | Ohio |
