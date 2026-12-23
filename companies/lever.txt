@@ -26,7 +26,6 @@ advancedagrilytics
 adverum
 advocate
 ae-2
-aechelon
 aeratechnology
 aero
 aerostrat
@@ -879,7 +878,6 @@ liatrio
 life
 lifeforce
 lifestance
-lightci
 lightedge
 lightship
 limitbreak
@@ -976,7 +974,6 @@ mendix
 menta
 merklescience
 merlinlabs
-meroxa
 metabase
 metasite
 metawealth
