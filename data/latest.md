@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 05:14 | P3 | Ivo Inc | [Deployment Strategist](https://jobs.ashbyhq.com/ivo-inc/5022e1ca-6dde-467b-91b9-ed52ccdf4169) | San Francisco, CA |
 | Dec 23 02:50 | P3 | Clark | [Human Resource Generalist](https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Reno-NV/Human-Resource-Generalist_R5026083) | Reno, NV |
 | Dec 23 02:50 | P2 | Valleyhealthlink | [Outcomes Intern, Quality Strategy and Coordination - Part Time First Shift](https://valleyhealthlink.wd115.myworkdayjobs.com/valleyhealthcareers/job/Winchester-VA/Outcomes-Intern--Quality-Strategy-and-Coordination---Part-Time-First-Shift_JR110207) | Winchester, VA |
 | Dec 23 01:51 | P2 | Thomson Reuters | [Revenue Operations Analyst](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606) |  |
@@ -201,4 +202,3 @@
 | Dec 18 22:18 | P3 | Seed | [Strategy & Operations Associate](https://job-boards.greenhouse.io/seed/jobs/8239177003) | Remote |
 | Dec 18 22:04 | P2 | Emerysapp | [Project Manager Intern](https://emerysapp.wd501.myworkdayjobs.com/ess/job/Springdale-AR/Project-Manager-Intern_JR3315) | Springdale, AR |
 | Dec 18 22:04 | P1 | Accenture | [Consultor(a) SAP PS/PP/PM/QM/APM/PLM](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pernambuco---Recife/Pessoa-Analista-e-Consultora--SAP-PP-PM-QM_R00253057) |  |
-| Dec 18 21:31 | P1 | Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | 2 Locations |
