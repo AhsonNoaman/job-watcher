@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 18:20 | P3 | OceanX | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301298004) | New York City, NY |
+| Dec 23 18:20 | P2 | OceanX | [Office of the CEO Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | New York City, NY |
 | Dec 23 18:12 | P3 | DFO Referrals | [Partnerships Intern (NY)](https://job-boards.greenhouse.io/dforeferrals/jobs/6301299004) | New York City, NY |
 | Dec 23 18:12 | P2 | DFO Referrals | [Office of the CEO Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301925004) | New York City, NY |
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Supply Chain Internship](https://apply.workable.com/j/2B006C7FB1) | New York, NY, US |
@@ -200,5 +202,3 @@
 | Dec 19 16:05 | P2 | BlackRock | [Associate, Corporate Strategy & Planning](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1) | New York, NY |
 | Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
 | Dec 19 13:50 | P3 | Carmax | [Business Operations Associate](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Office-Associate_JR-120064-1) | CO - Colorado Springs |
-| Dec 19 13:50 | P3 | Carmax | [Business Operations Associate (Part-Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Operations-Associate--Part-Time-_JR-185262-1) | CO - Colorado Springs |
-| Dec 19 12:42 | P3 | Americanredcross | [Business Operations Coordinator](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Abilene-TX/Business-Operations-Coordinator_RC92508) | 2 Locations |
