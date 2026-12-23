@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 14:59 | P3 | LIO | [Growth Strategist](https://jobs.ashbyhq.com/lio/415f4e69-93f6-4757-92dc-4c78b945ae5a) | New York Office |
 | Dec 23 13:09 | P3 | Jobgether | [Growth Strategist (Fractional)](https://jobs.lever.co/jobgether/c8413e27-2a5c-440b-832d-4714cc5ea696) | Florida |
 | Dec 23 11:52 | P3 | ASU | [Business Operations Specialist, Research Advancement](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Downtown-Phoenix/Business-Operations-Specialist--Research-Advancement_JR126892) | Campus: Downtown Phoenix |
 | Dec 23 10:36 | P3 | Qdrant.Tech | [GTM Operations Specialist](https://jobs.ashbyhq.com/qdrant.tech/76e08a5d-222f-4ace-af9c-7ea9212b973d) | Remote - United States |
@@ -201,4 +202,3 @@
 | Dec 19 01:07 | P3 | The Rose | [Part-Time Human Resource Generalist](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741466) | Houston, TX |
 | Dec 19 01:05 | P3 | Jamcity | [HRIS Generalist](https://jobs.lever.co/jamcity/d514ca9e-a3bb-45fc-8de1-74c873cba180) | Culver City, CA |
 | Dec 19 01:07 | P3 | Whisker | [Sourcing & Logistics Summer Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4742733) | Auburn Hills, MI |
-| Dec 19 01:07 | P2 | WEG Electric Corp | [Project Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741552) | Duluth, GA |
