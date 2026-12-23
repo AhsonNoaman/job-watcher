@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 20:22 | P3 | Standardsubsea | [Growth Associate](https://jobs.ashbyhq.com/standardsubsea/6cf89138-4bb8-4349-9d58-c8bfb1640ab0) | El Segundo, CA |
+| Dec 23 20:22 | P3 | Standardsubsea | [Growth Analyst](https://jobs.ashbyhq.com/standardsubsea/a1d1504c-34b3-4348-af2e-9b8e1fc32c40) | El Segundo, CA |
 | Dec 23 19:46 | P3 | BDO Canada | [Business Analyst New Grad - Data & Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
 | Dec 23 19:46 | P2 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
 | Dec 23 19:46 | P2 | TE Connectivity | [Product Management Intern](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) | Middletown, PA |
@@ -200,5 +202,3 @@
 | Dec 21 01:00 | P3 | Setpoint Medical Corporation | [Operations Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4745891) | Valencia, CA |
 | Dec 21 01:00 | P2 | Setpoint Medical Corporation | [Program Management Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4746023) | Valencia, CA |
 | Dec 20 15:41 | P3 | iA Financial Group | [Investment Data Management and Governance Analyst Student Intern](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Montreal, QC, Canada / Québec City, QC, Canada |
-| Dec 20 01:07 | P3 | Amherst | [Investment Analyst (Boston, MA)](https://amherst.wd5.myworkdayjobs.com/amherst_jobs/job/Amherst-Campus/Investment-Analyst--Boston--MA-_JR7154) | Amherst Campus |
-| Dec 20 01:07 | P3 | WLFN | [Special Projects Coordinator](https://wlfn.bamboohr.com/careers/305) | Williams Lake, British Columbia |
