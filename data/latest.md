@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 22:39 | P3 | ASU | [Business Operations Specialist](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Tempe/Business-Operations-Specialist_JR130663) | Campus: Tempe |
 | Dec 23 22:03 | P3 | Dexcom | [Finance Rotational Program 2027](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/San-Diego-California/Accountant-II_JR122506) | San Diego, California |
 | Dec 23 22:03 | P3 | BDO | [Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Business-Analyst--BizApps--New-Grad----May-2027-or-September-2027_JR7561) | 2 Locations |
 | Dec 23 22:00 | P3 | Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) | Frederick, MD |
@@ -201,4 +202,3 @@
 | Dec 21 18:47 | P2 | Hearst | [Associate Product Manager - Digital Mobile & Streaming](https://job-boards.greenhouse.io/hearst/jobs/4561923009) | TBD |
 | Dec 21 18:26 | P3 | Highmarkhealth | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategy-Analyst---Risk-Adjustment-Accuracy_J292838) | 51 Locations |
 | Dec 21 18:26 | P3 | BIRD | [Generalist, People & Culture - Canem Systems](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Generalist--People---Culture---Canem-Systems_JR-9791-1) | Mississauga, ON |
-| Dec 21 18:06 | P3 | The Chicago Community Trust | [Program Specialist, Fund for Equitable Business Growth](https://apply.workable.com/j/274E421C5C) | Chicago, IL, US |
