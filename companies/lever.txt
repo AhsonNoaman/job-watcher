@@ -105,7 +105,6 @@ appcues-2
 appen
 appen-2
 appfollow
-applike
 applydigital
 appnation
 appsamurai
