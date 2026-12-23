@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 21:22 | P2 | Jbhunt | [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Danville-AR---East-8th-Street/Operations-Intern-Summer-2027_00648469) | 2 Locations |
 | Dec 23 21:00 | P3 | Philadelphia Phillies - Baseball Operations | [Data Operations Specialist, Baseball Strategy](https://job-boards.greenhouse.io/philliesbaseballoperations/jobs/8242708003) | Philadelphia, PA |
 | Dec 23 21:00 | P3 | Path Robotics | [Supply Chain Generalist - HYPR](https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002) | Columbus, Ohio |
 | Dec 23 20:22 | P3 | Standardsubsea | [Growth Associate](https://jobs.ashbyhq.com/standardsubsea/6cf89138-4bb8-4349-9d58-c8bfb1640ab0) | El Segundo, CA |
@@ -201,4 +202,3 @@
 | Dec 21 15:50 | P2 | Marsh | [Government Health Consulting Financial Intern](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) | Seattle, WA / Phoenix, AZ / Minneapolis, MN |
 | Dec 21 15:27 | P3 | KIN | [Revenue Operations Analyst, AI Agents](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Remote |
 | Dec 21 14:23 | P2 | SharkNinja | [Summer 2027: Product Development Intern, Ninja (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States |
-| Dec 21 01:00 | P3 | Setpoint Medical Corporation | [Operations Internship/Co-Op](https://recruiting.paylocity.com/recruiting/Jobs/Details/4745891) | Valencia, CA |
