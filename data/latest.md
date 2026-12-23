@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 18:12 | P3 | DFO Referrals | [Partnerships Intern (NY)](https://job-boards.greenhouse.io/dforeferrals/jobs/6301299004) | New York City, NY |
+| Dec 23 18:12 | P2 | DFO Referrals | [Office of the CEO Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301925004) | New York City, NY |
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Supply Chain Internship](https://apply.workable.com/j/2B006C7FB1) | New York, NY, US |
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Retail Operations Internship](https://apply.workable.com/j/3A1F0C68BB) | New York, NY, US |
 | Dec 23 17:26 | P2 | Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851) | San Francisco |
@@ -200,5 +202,3 @@
 | Dec 19 13:50 | P3 | Carmax | [Business Operations Associate](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Office-Associate_JR-120064-1) | CO - Colorado Springs |
 | Dec 19 13:50 | P3 | Carmax | [Business Operations Associate (Part-Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Operations-Associate--Part-Time-_JR-185262-1) | CO - Colorado Springs |
 | Dec 19 12:42 | P3 | Americanredcross | [Business Operations Coordinator](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Abilene-TX/Business-Operations-Coordinator_RC92508) | 2 Locations |
-| Dec 19 11:34 | P2 | Generac | [Operations Strategy & Transformation Intern](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR19431) | Waukesha, WI - USA |
-| Dec 19 10:26 | P2 | Manningnapier | [Portfolio Operations Intern](https://manningnapier.wd1.myworkdayjobs.com/manning-napier/job/Fairport-NY/Portfolio-Operations-Intern_R254) | Fairport, NY |
