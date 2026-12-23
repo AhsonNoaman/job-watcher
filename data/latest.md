@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 08:51 | P2 | AppLovin | [Creator Operations Intern](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) | San Francisco, CA |
 | Dec 23 08:28 | P3 | Equifax | [Business Strategy Analyst](https://equifax.wd5.myworkdayjobs.com/external/job/USA-Missouri---St-Louis---Clayton/Business-Strategy-Analyst_J00180851) | USA-Missouri - St. Louis - Clayton |
 | Dec 23 06:13 | P2 | Bison | [Associate Product Manager](https://bison.wd3.myworkdayjobs.com/bisonnon-drivingcareers/job/Winnipeg-MB/Associate-Product-Manager_R7808) | Winnipeg, MB |
 | Dec 23 05:14 | P3 | Ivo Inc | [Deployment Strategist](https://jobs.ashbyhq.com/ivo-inc/5022e1ca-6dde-467b-91b9-ed52ccdf4169) | San Francisco, CA |
@@ -201,4 +202,3 @@
 | Dec 18 22:47 | P2 | Opusclip | [Product Manager Intern](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939) | Mountain View |
 | Dec 18 22:55 | P2 | Paradigm | [Business Operations Associate](https://jobs.ashbyhq.com/paradigm/074f679b-70c9-405e-aca6-e34eb8e136b8) | San Francisco, CA |
 | Dec 18 22:29 | P2 | Crusoe | [Procurement / Strategic Sourcing Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) | Denver, CO - US |
-| Dec 18 22:18 | P3 | Seed | [Strategy & Operations Associate](https://job-boards.greenhouse.io/seed/jobs/8239177003) | Remote |
