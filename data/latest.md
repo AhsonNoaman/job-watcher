@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 01:51 | P2 | Thomson Reuters | [Revenue Operations Analyst](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606) |  |
 | Dec 23 01:30 | P3 | Roo | [Revenue Operations Analyst](https://job-boards.greenhouse.io/roo/jobs/5519107008) | Remote |
 | Dec 23 00:59 | P3 | Neurohire.Ai | [Risk and Investment Analyst](https://apply.workable.com/j/DA28DE4593) | Remote, United States (+1 more) |
 | Dec 23 00:59 | P3 | CCaventus Asset Management | [Summer Investment Analyst 2028](https://apply.workable.com/j/134D6A3454) | Dallas, TX, United States |
@@ -201,4 +202,3 @@
 | Dec 18 21:31 | P1 | Salesforce | [Summer 2027 Intern - Product & Program Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1) | 2 Locations |
 | Dec 18 21:30 | P3 | Agentmail | [Founding Strategy & Operations Associate](https://jobs.ashbyhq.com/agentmail/6dd66701-ba88-47a9-a497-b6f23585d26e) | San Francisco |
 | Dec 18 21:22 | P2 | Apex Clean Energy | [Project Management Summer Associate](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167965289) | Charlottesville, VA, United States |
-| Dec 18 21:09 | P2 | Rubrik Job Board | [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA |
