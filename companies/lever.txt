@@ -14,7 +14,6 @@ accesssoftek
 accurate
 acds
 achievers
-acselhealth
 actian
 actionlife
 activecampaign
@@ -553,7 +552,6 @@ explodingkittens
 extremenetworks
 extropic
 exygy
-f8-federal
 fabertechnologies
 factor
 fampay
