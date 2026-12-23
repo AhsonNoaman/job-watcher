@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 18:39 | P3 | Aretum | [Cyber Program Strategy and Governance Analyst](https://apply.workable.com/j/1252F8C3A8) | Arlington, VA, US |
 | Dec 23 18:20 | P3 | OceanX | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301298004) | New York City, NY |
 | Dec 23 18:20 | P2 | OceanX | [Office of the CEO Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | New York City, NY |
 | Dec 23 18:12 | P3 | DFO Referrals | [Partnerships Intern (NY)](https://job-boards.greenhouse.io/dforeferrals/jobs/6301299004) | New York City, NY |
@@ -201,4 +202,3 @@
 | Dec 19 21:45 | P3 | Doterra | [Project Coordinator, Business Strategy and Training (North America market)](https://doterra.wd1.myworkdayjobs.com/doterracareers/job/Pleasant-Grove-UT/Project-Coordinator_JR2710) | Pleasant Grove, UT |
 | Dec 19 16:05 | P2 | BlackRock | [Associate, Corporate Strategy & Planning](https://blackrock.wd1.myworkdayjobs.com/blackrock_professional/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1) | New York, NY |
 | Dec 19 13:50 | P3 | UMB | [Model Risk Analyst](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Model-Risk-Analyst_R-9488) | Kansas City MO |
-| Dec 19 13:50 | P3 | Carmax | [Business Operations Associate](https://carmax.wd1.myworkdayjobs.com/external/job/CO---Colorado-Springs/Business-Office-Associate_JR-120064-1) | CO - Colorado Springs |
