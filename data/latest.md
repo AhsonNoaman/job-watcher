@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 21:30 | P2 | OceanX | [Media Asset Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301915004) | New York City, NY |
+| Dec 23 21:30 | P2 | OceanX | [Marine Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301896004) | New York City, NY |
+| Dec 23 21:30 | P2 | DFO Referrals | [Media Asset Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) | New York City, NY |
+| Dec 23 21:30 | P2 | DFO Referrals | [Marine Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) | New York City, NY |
 | Dec 23 21:22 | P2 | Jbhunt | [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Danville-AR---East-8th-Street/Operations-Intern-Summer-2027_00648469) | 2 Locations |
 | Dec 23 21:00 | P3 | Philadelphia Phillies - Baseball Operations | [Data Operations Specialist, Baseball Strategy](https://job-boards.greenhouse.io/philliesbaseballoperations/jobs/8242708003) | Philadelphia, PA |
 | Dec 23 21:00 | P3 | Path Robotics | [Supply Chain Generalist - HYPR](https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002) | Columbus, Ohio |
@@ -198,7 +202,3 @@
 | Dec 21 16:14 | P2 | Roark Capital | [Associate Product Manager](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) | Atlanta, GA |
 | Dec 21 16:00 | P3 | Wix | [GTM Analyst, Enterprise](https://jobs.smartrecruiters.com/Wix2/744000167536744) | New York, , United States |
 | Dec 21 15:50 | P3 | Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) | Boca Raton, FL, US |
-| Dec 21 15:49 | P2 | The New York Times | [Program Operations Intern, Global Security](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) | New York, NY |
-| Dec 21 15:50 | P2 | Marsh | [Government Health Consulting Financial Intern](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) | Seattle, WA / Phoenix, AZ / Minneapolis, MN |
-| Dec 21 15:27 | P3 | KIN | [Revenue Operations Analyst, AI Agents](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Remote |
-| Dec 21 14:23 | P2 | SharkNinja | [Summer 2027: Product Development Intern, Ninja (May to August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA, United States |
