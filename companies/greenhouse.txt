@@ -694,7 +694,6 @@ bealeinfrastructure
 beam
 beamhealthcare
 beamtherapeutics
-beamup
 bearing
 bearingpoint
 beat81
