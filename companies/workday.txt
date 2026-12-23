@@ -3508,7 +3508,6 @@ keyera|wd10|keyera_careers
 keystonehumanservices|wd5|khs_careers
 kidsii|wd1|kidsii_career_site
 kimberlyclark|wd1|apac
-kimberlyclark|wd1|emea
 kimberlyclark|wd1|equest
 kimberlyclark|wd1|global
 kimberlyclark|wd1|lao
@@ -4809,7 +4808,6 @@ poshmark|wd5|poshmark_careers
 posti|wd3|aditro_external
 posti|wd3|external
 powdr|wd12|powdr_careers
-powerdesigninc|wd5|en-
 powerdesigninc|wd5|enus
 powerdesigninc|wd5|externaljobboards
 powerdesigninc|wd5|pdi
