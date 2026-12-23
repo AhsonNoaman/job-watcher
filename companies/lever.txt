@@ -675,7 +675,6 @@ gouconnect
 gr0
 grailbio
 grand
-grapesworldwide
 gravisrobotics
 graylog
 great-gray-group
@@ -985,7 +984,6 @@ metabase
 metasite
 metawealth
 metergysolutions
-metopera
 metr
 mhnchicago
 microventures
@@ -1539,7 +1537,6 @@ teamshares
 teamsnap
 techquarter
 teck-2
-tecton
 teikametrics
 teleo
 telesat
