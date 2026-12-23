@@ -2,6 +2,11 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Supply Chain Internship](https://apply.workable.com/j/2B006C7FB1) | New York, NY, US |
+| Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Retail Operations Internship](https://apply.workable.com/j/3A1F0C68BB) | New York, NY, US |
+| Dec 23 17:26 | P2 | Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851) | San Francisco |
+| Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Product Development Internship](https://apply.workable.com/j/5A398C1AC3) | New York, NY, US |
+| Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Marketing Operations Internship](https://apply.workable.com/j/3B13FC879C) | New York, NY, US |
 | Dec 23 16:52 | P3 | AERO | [2027 Space Domain Awareness Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183) | 2 Locations |
 | Dec 23 16:52 | P3 | AERO | [2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411) | 2 Locations |
 | Dec 23 16:24 | P3 | Firstpremier | [PREMIER Finance Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Finance-Internship_R-538-1) | Sioux Falls, SD |
@@ -197,8 +202,3 @@
 | Dec 19 12:42 | P3 | Americanredcross | [Business Operations Coordinator](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Abilene-TX/Business-Operations-Coordinator_RC92508) | 2 Locations |
 | Dec 19 11:34 | P2 | Generac | [Operations Strategy & Transformation Intern](https://generac.wd5.myworkdayjobs.com/external/job/Waukesha-WI---USA/Operations-Strategy---Transformation-Intern_JR19431) | Waukesha, WI - USA |
 | Dec 19 10:26 | P2 | Manningnapier | [Portfolio Operations Intern](https://manningnapier.wd1.myworkdayjobs.com/manning-napier/job/Fairport-NY/Portfolio-Operations-Intern_R254) | Fairport, NY |
-| Dec 19 05:54 | P3 | CSWG | [Mezzanine Generalist Nights](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/York-PA/Mezzanine-Generalist-Nights_R-269755-1) | York, PA |
-| Dec 19 04:47 | P3 | BIRD | [Project Risk Analyst - Industrial East](https://bird.wd3.myworkdayjobs.com/birdconstructioncareers/job/Mississauga-ON/Project-Risk-Analyst---Industrial-East_JR-10091) | Mississauga, ON |
-| Dec 19 03:37 | P2 | Revolution Medicines | [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Redwood City, CA |
-| Dec 19 02:30 | P3 | Sentient Industries | [Business Operations Associate](https://apply.workable.com/j/A0735A6D20) | Austin, TX, US |
-| Dec 19 01:28 | P1 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | Hybrid |
