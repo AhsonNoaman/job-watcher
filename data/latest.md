@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 16:24 | P3 | Firstpremier | [PREMIER Finance Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Finance-Internship_R-538-1) | Sioux Falls, SD |
+| Dec 23 16:23 | P3 | tarte cosmetics | [Summer 2027 Logistics Internship](https://apply.workable.com/j/5B8D74A0EA) | New York, NY, US |
+| Dec 23 16:22 | P2 | INNIO | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Waukesha, WI |
 | Dec 23 15:09 | P2 | Vanguard | [Investment Strategy Analyst](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Investment-Strategy-Analyst_184713-1) | 3 Locations |
 | Dec 23 14:59 | P3 | LIO | [Growth Strategist](https://jobs.ashbyhq.com/lio/415f4e69-93f6-4757-92dc-4c78b945ae5a) | New York Office |
 | Dec 23 13:09 | P3 | Jobgether | [Growth Strategist (Fractional)](https://jobs.lever.co/jobgether/c8413e27-2a5c-440b-832d-4714cc5ea696) | Florida |
@@ -199,6 +202,3 @@
 | Dec 19 01:28 | P1 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | Hybrid |
 | Dec 19 01:21 | P2 | Santander | [Digital Product Management & Transformation Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) | Miami, FL / NYC |
 | Dec 19 01:07 | P3 | WEG Electric Corp | [Logistics & Supply Chain Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741601) | Duluth, GA |
-| Dec 19 01:07 | P3 | Corteva | [Intern - Commercial Excellence - Centurion & Paarl](https://corteva.wd5.myworkdayjobs.com/corteva/job/Centurion-Gauteng-South-Africa/Intern---Commercial-Excellence---Centurion---Paarl_248529W) | 2 Locations |
-| Dec 19 01:07 | P3 | The Rose | [Part-Time Human Resource Generalist](https://recruiting.paylocity.com/recruiting/Jobs/Details/4741466) | Houston, TX |
-| Dec 19 01:05 | P3 | Jamcity | [HRIS Generalist](https://jobs.lever.co/jamcity/d514ca9e-a3bb-45fc-8de1-74c873cba180) | Culver City, CA |
