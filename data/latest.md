@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 19:46 | P3 | BDO Canada | [Business Analyst New Grad - Data & Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
+| Dec 23 19:46 | P2 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
+| Dec 23 19:46 | P2 | TE Connectivity | [Product Management Intern](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) | Middletown, PA |
 | Dec 23 19:36 | P3 | GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote |
 | Dec 23 19:33 | P2 | Crusoe | [FP&A Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) | San Francisco, CA - US |
 | Dec 23 18:39 | P3 | Aretum | [Cyber Program Strategy and Governance Analyst](https://apply.workable.com/j/1252F8C3A8) | Arlington, VA, US |
@@ -199,6 +202,3 @@
 | Dec 20 15:41 | P3 | iA Financial Group | [Investment Data Management and Governance Analyst Student Intern](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Montreal, QC, Canada / Québec City, QC, Canada |
 | Dec 20 01:07 | P3 | Amherst | [Investment Analyst (Boston, MA)](https://amherst.wd5.myworkdayjobs.com/amherst_jobs/job/Amherst-Campus/Investment-Analyst--Boston--MA-_JR7154) | Amherst Campus |
 | Dec 20 01:07 | P3 | WLFN | [Special Projects Coordinator](https://wlfn.bamboohr.com/careers/305) | Williams Lake, British Columbia |
-| Dec 20 01:07 | P3 | Hambletonhandyman | [Business Operations Analyst](https://hambletonhandyman.bamboohr.com/careers/95) | Manassas, Virginia |
-| Dec 20 01:07 | P2 | Legacy National Bank | [Credit Analyst Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4746082) | Springdale, AR |
-| Dec 19 21:45 | P3 | Doterra | [Project Coordinator, Business Strategy and Training (North America market)](https://doterra.wd1.myworkdayjobs.com/doterracareers/job/Pleasant-Grove-UT/Project-Coordinator_JR2710) | Pleasant Grove, UT |
