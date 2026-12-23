@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 21:39 | P2 | OceanX | [Business Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301919004) | New York City, NY |
+| Dec 23 21:39 | P2 | DFO Referrals | [Business Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301920004) | New York City, NY |
 | Dec 23 21:30 | P2 | OceanX | [Media Asset Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301915004) | New York City, NY |
 | Dec 23 21:30 | P2 | OceanX | [Marine Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301896004) | New York City, NY |
 | Dec 23 21:30 | P2 | DFO Referrals | [Media Asset Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) | New York City, NY |
@@ -200,5 +202,3 @@
 | Dec 21 16:58 | P2 | Royal Bank of Canada | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada |
 | Dec 21 16:58 | P2 | Paccar | [Pricing & Sales Analytics Intern](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) | Bellevue, WA |
 | Dec 21 16:14 | P2 | Roark Capital | [Associate Product Manager](https://job-boards.greenhouse.io/roarkcapitalgroup/jobs/5508840008) | Atlanta, GA |
-| Dec 21 16:00 | P3 | Wix | [GTM Analyst, Enterprise](https://jobs.smartrecruiters.com/Wix2/744000167536744) | New York, , United States |
-| Dec 21 15:50 | P3 | Celsius | [Finance Intern](https://apply.workable.com/j/B349429C38) | Boca Raton, FL, US |
