@@ -132,7 +132,6 @@ adcouncil
 addatainitiative
 addepar1
 adeedo
-adelphiresearch
 adfinternational
 adicettherapeuticsinc
 aditumbio
@@ -1491,7 +1490,6 @@ d2l
 d3
 dagger
 daggerwinggroup
-dagsterlabs
 daiyafoodsinc
 dalioeducation
 darkhorseemergency
@@ -1855,7 +1853,6 @@ enterpret
 enterrasolutions
 entersekt
 entradatherapeutics
-entreehealth
 enumerate
 enveritas
 environmentalscienceassociates
@@ -2047,7 +2044,6 @@ firstglobalmanagementservicesinc
 firsthand
 firstmind
 firstnationalbankofamerica
-firstprinciples
 firstsanfranciscopartners
 firststepsforkids
 firstwestern
@@ -2280,7 +2276,6 @@ getincl
 getitstraightorthodontics
 getnet
 getwellnetwork
-getwhys
 ghost
 gibsondunn
 giftogram
@@ -5337,7 +5332,6 @@ taxrise
 taxvalet
 tazewellpikeanimalclinic
 tbwachiatday
-tbwawh
 tdg
 tdinternational
 tds
@@ -5699,7 +5693,6 @@ unframe
 unisonhomeownershipinvestors
 unispace
 unispacelifesciences
-uniswapfoundation
 unitedcapital
 unitedfirm
 unitedmasterstranslation
