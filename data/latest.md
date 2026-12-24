@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 03:10 | P3 | Hadrian Automation | [Growth Strategy Associate](https://jobs.ashbyhq.com/hadrian-automation/47c759dd-f108-4f02-bc01-7786c323413d) | Los Angeles, CA |
 | Dec 24 03:01 | P3 | Hadrian Automation | [Growth Operations Analyst](https://jobs.ashbyhq.com/hadrian-automation/2e4519ce-f2c7-4f9c-8024-1e6116508aa0) | Los Angeles, CA |
 | Dec 24 02:43 | P3 | Vizcom | [Creative Generalist](https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b) | San Francisco / Remote in the U.S. |
 | Dec 24 02:33 | P2 | Consumers Credit Union | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL |
@@ -201,4 +202,3 @@
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Financial Services](https://jobs.ashbyhq.com/omnea/2d858657-b82d-4c54-a067-023ed1b76326) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate](https://jobs.ashbyhq.com/omnea/91e8807d-0cb1-4e5f-b9a0-576393af913c) | New York |
 | Dec 21 22:30 | P2 | CapTech Consulting | [User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168305709) | Richmond, VA, United States |
-| Dec 21 21:29 | P2 | Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas / Florida / Remote in UK / Remote in Mexico  |
