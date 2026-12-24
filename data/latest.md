@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 02:43 | P3 | Vizcom | [Creative Generalist](https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b) | San Francisco / Remote in the U.S. |
 | Dec 24 02:33 | P2 | Consumers Credit Union | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL |
 | Dec 24 01:17 | P3 | WYND | [Business Operations Coordinator](https://wynd.wd5.myworkdayjobs.com/external/job/Atlanta/Business-Operations-Coordinator_R-133727) | Atlanta |
 | Dec 24 00:59 | P3 | Chartermfg | [Supply Chain Intern](https://chartermfg.wd5.myworkdayjobs.com/charter_careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) | Charter Dura-Bar - Woodstock, IL |
@@ -201,4 +202,3 @@
 | Dec 21 22:30 | P2 | CapTech Consulting | [User Experience Associate Consultant (Graduating Dec. 2026 - Summer 2027)](https://jobs.smartrecruiters.com/CapTechConsulting/744000168305709) | Richmond, VA, United States |
 | Dec 21 21:29 | P2 | Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas / Florida / Remote in UK / Remote in Mexico  |
 | Dec 21 21:29 | P2 | T-Mobile | [Product Manager Intern - AI Consumer Services](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, WA |
-| Dec 21 21:17 | P3 | SEC | [Logistics Analyst – Transportation Innovation Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) | 3 MacArthur Place, Santa Ana, CA, USA |
