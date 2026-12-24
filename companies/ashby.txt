@@ -794,7 +794,6 @@ decimal
 decodahealth
 dedale-intelligence
 dedalus-labs
-deel
 deepgram
 deepjudge
 DeepL
