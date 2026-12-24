@@ -2,6 +2,13 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 00:59 | P3 | Chartermfg | [Supply Chain Intern](https://chartermfg.wd5.myworkdayjobs.com/charter_careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) | Charter Dura-Bar - Woodstock, IL |
+| Dec 24 00:59 | P3 | Aturapower | [Finance Internship - 12 months](https://aturapower.bamboohr.com/careers/227) | Oakville, Ontario |
+| Dec 24 00:59 | P3 | Free Arts for Abused Children of Arizona | [Program Coordinator (Expansion)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4718856) | Phoenix, AZ |
+| Dec 24 00:59 | P3 | Uline | [Supply Chain Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/uline_careers/job/Pleasant-Prairie-WI/Supply-Chain-Internship---Summer-2027_R268947) | 5 Locations |
+| Dec 24 00:59 | P3 | Marsdd | [Intern, Venture & Ecosystem - Summer 2027](https://marsdd.bamboohr.com/careers/140) | Toronto, Ontario |
+| Dec 24 00:59 | P2 | Fourinc | [Operations Intern](https://fourinc.bamboohr.com/careers/140) | Herndon, Virginia |
+| Dec 24 00:59 | P2 | Marsdd | [Intern, Growth Services - Summer 2027](https://marsdd.bamboohr.com/careers/139) | Toronto, Ontario |
 | Dec 24 00:14 | P3 | Vallourec | [Business Development Data & Analytics Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca) | Houston, TX |
 | Dec 24 00:14 | P3 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada |
 | Dec 24 00:14 | P1 | Adobe | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA |
@@ -195,10 +202,3 @@
 | Dec 21 21:17 | P3 | SEC | [Logistics Analyst – Transportation Innovation Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) | 3 MacArthur Place, Santa Ana, CA, USA |
 | Dec 21 21:20 | P3 | Oportun | [Program Strategy Specialist (R14408)](https://job-boards.greenhouse.io/oportun/jobs/4766368005) | Remote - MX |
 | Dec 21 20:54 | P3 | Graham Capital Management, L.P. | [Risk Analyst](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005?gh_jid=4766354005) | Norwalk, Connecticut, United States |
-| Dec 21 20:42 | P3 | Jbhunt | [Operations Internship](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Atlanta-GA---2727-Paces-Ferry-Rd-SE/Operations-Internship_00656571-1) | Atlanta, GA - 2727 Paces Ferry Rd SE |
-| Dec 21 20:29 | P2 | Aircapture | [Technical Program Management Intern](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | Berkeley, CA |
-| Dec 21 20:22 | P2 | Santander | [Risk Model Development Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Boston, MA |
-| Dec 21 20:22 | P2 | Santander | [Digital Product Management Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Boston, MA |
-| Dec 21 20:16 | P3 | Dr Reddy's Laboratories Limited | [Associate - Portfolio Strategy Planning, North America](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000168243191) | Princeton, NJ, United States |
-| Dec 21 19:51 | P3 | Forus | [Health Systems Deployment Strategist](https://jobs.ashbyhq.com/forus/b7aef078-ce6b-4ed1-968c-e6c9b8c75bab) | New York office |
-| Dec 21 19:29 | P2 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) |
