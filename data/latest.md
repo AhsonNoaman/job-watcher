@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 20:36 | P3 | Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Remote in USA |
+| Dec 24 20:36 | P3 | Sunoco | [IT Product Intern - Data and Analytics](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | Calgary, AB, Canada |
 | Dec 24 19:57 | P2 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | Los Angeles, CA, United States |
 | Dec 24 16:33 | P3 | Americanredcross | [Business Operations Specialist I](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Shreveport-LA/Business-Operations-Specialist-I_RC93326) | Shreveport, LA |
 | Dec 24 09:39 | P3 | Techo-Bloc | [Finance Intern – Credit & Collections](https://jobs.smartrecruiters.com/techo-bloc/744000168739689) | Saint-Hubert, QUEBEC, Canada |
@@ -200,5 +202,3 @@
 | Dec 22 01:21 | P3 | Divergent | [Summer 2027 Business Development (Aerospace & Defense) Intern](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | Washington, District of Columbia, United States |
 | Dec 22 00:51 | P2 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States |
 | Dec 22 00:49 | P3 | Acuity | [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Atlanta, GA |
-| Dec 22 00:49 | P3 | exacare ai | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada |
-| Dec 22 00:49 | P2 | Western Midstream | [Operations Intern](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Longmont, CO |
