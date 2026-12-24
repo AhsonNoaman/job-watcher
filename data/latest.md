@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 01:17 | P3 | WYND | [Business Operations Coordinator](https://wynd.wd5.myworkdayjobs.com/external/job/Atlanta/Business-Operations-Coordinator_R-133727) | Atlanta |
 | Dec 24 00:59 | P3 | Chartermfg | [Supply Chain Intern](https://chartermfg.wd5.myworkdayjobs.com/charter_careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) | Charter Dura-Bar - Woodstock, IL |
 | Dec 24 00:59 | P3 | Aturapower | [Finance Internship - 12 months](https://aturapower.bamboohr.com/careers/227) | Oakville, Ontario |
 | Dec 24 00:59 | P3 | Free Arts for Abused Children of Arizona | [Program Coordinator (Expansion)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4718856) | Phoenix, AZ |
@@ -201,4 +202,3 @@
 | Dec 21 21:29 | P2 | T-Mobile | [Product Manager Intern - AI Consumer Services](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Bellevue, WA |
 | Dec 21 21:17 | P3 | SEC | [Logistics Analyst – Transportation Innovation Intern](https://sec.wd3.myworkdayjobs.com/samsung_careers/job/3-MacArthur-Place-Santa-Ana-CA-USA/Logistics-Analyst---Transportation-Innovation-Intern_R122866) | 3 MacArthur Place, Santa Ana, CA, USA |
 | Dec 21 21:20 | P3 | Oportun | [Program Strategy Specialist (R14408)](https://job-boards.greenhouse.io/oportun/jobs/4766368005) | Remote - MX |
-| Dec 21 20:54 | P3 | Graham Capital Management, L.P. | [Risk Analyst](https://boards.greenhouse.io/grahamcapitalmanagement/jobs/4766354005?gh_jid=4766354005) | Norwalk, Connecticut, United States |
