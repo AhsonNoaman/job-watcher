@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 04:51 | P3 | Thrivent | [Growth Marketing Specialist](https://thrivent.wd5.myworkdayjobs.com/external/job/CO---Loveland/Growth-Marketing-Specialist_REQ-49148-2) | CO - Loveland |
 | Dec 24 03:56 | P3 | Harness | [Deployment Strategist](https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007) | U.S. (Remote) |
 | Dec 24 03:10 | P3 | Hadrian Automation | [Growth Strategy Associate](https://jobs.ashbyhq.com/hadrian-automation/47c759dd-f108-4f02-bc01-7786c323413d) | Los Angeles, CA |
 | Dec 24 03:01 | P3 | Hadrian Automation | [Growth Operations Analyst](https://jobs.ashbyhq.com/hadrian-automation/2e4519ce-f2c7-4f9c-8024-1e6116508aa0) | Los Angeles, CA |
@@ -201,4 +202,3 @@
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Retail](https://jobs.ashbyhq.com/omnea/6e6902e3-26a1-4d54-b562-639d8c0ef490) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Healthcare](https://jobs.ashbyhq.com/omnea/4ee9ca22-26ac-4374-a9dc-6eb81f6781ed) | New York |
 | Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Financial Services](https://jobs.ashbyhq.com/omnea/2d858657-b82d-4c54-a067-023ed1b76326) | New York |
-| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate](https://jobs.ashbyhq.com/omnea/91e8807d-0cb1-4e5f-b9a0-576393af913c) | New York |
