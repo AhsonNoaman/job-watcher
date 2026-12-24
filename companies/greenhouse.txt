@@ -764,7 +764,6 @@ billtrust1
 bilsilananotechnologies
 biofourmis
 biohub
-biolumina
 biomechanicsconsultingandresearchllc
 biomedrealty
 bioptimus8
@@ -1527,7 +1526,6 @@ daymarkhealth
 dbeaver
 dbeconorthamerica
 dcard
-ddbhealth
 ddome
 dealpath
 debutbiotech25
@@ -4386,7 +4384,6 @@ prolificacademicltd
 prometheusrealestategroup
 pronto
 proof
-propellercommunications
 propertymanagementassociates
 prophecysimpledatalabs
 prophero
@@ -4901,7 +4898,6 @@ seyond
 sezzle
 sezzleinternships
 sfaf
-sfox
 sfweb
 shakepay
 shakepayfr
@@ -5026,7 +5022,6 @@ smithrx
 smxtech
 snapmobileinc
 snorkelai
-snowcompanies
 snsone
 soci
 socialfinance

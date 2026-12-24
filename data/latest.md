@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 23 23:58 | P3 | Endor Labs | [Deal Desk & GTM Compensation Analyst](https://job-boards.greenhouse.io/endorlabs/jobs/4766964005) | Boston, MA |
 | Dec 23 23:13 | P2 | Thomson Reuters | [Business Operations & Planning Specialist](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Mexico-Mexico-City/Business-Operations---Planning-Specialist_JREQ203993) |  |
 | Dec 23 22:39 | P3 | ASU | [Business Operations Specialist](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Tempe/Business-Operations-Specialist_JR130663) | Campus: Tempe |
 | Dec 23 22:03 | P3 | Dexcom | [Finance Rotational Program 2027](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/San-Diego-California/Accountant-II_JR122506) | San Diego, California |
@@ -201,4 +202,3 @@
 | Dec 21 19:21 | P3 | Housecall Pro | [Forward Deployed Strategist, Business Operations](https://www.housecallpro.com/careers/open-positions/?gh_jid=6302377004) | United States |
 | Dec 21 19:17 | P2 | NC | [Statewide Apprenticeship Program Manager](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Statewide-Apprenticeship-Program-Manager_JR-131040) | Wake County, NC |
 | Dec 21 18:47 | P2 | Hearst | [Associate Product Manager - Digital Mobile & Streaming](https://job-boards.greenhouse.io/hearst/jobs/4561923009) | TBD |
-| Dec 21 18:26 | P3 | Highmarkhealth | [Strategy Analyst - Risk Adjustment Accuracy](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategy-Analyst---Risk-Adjustment-Accuracy_J292838) | 51 Locations |
