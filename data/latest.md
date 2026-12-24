@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 16:33 | P3 | Americanredcross | [Business Operations Specialist I](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Shreveport-LA/Business-Operations-Specialist-I_RC93326) | Shreveport, LA |
 | Dec 24 09:39 | P3 | Techo-Bloc | [Finance Intern – Credit & Collections](https://jobs.smartrecruiters.com/techo-bloc/744000168739689) | Saint-Hubert, QUEBEC, Canada |
 | Dec 24 09:23 | P3 | PRU | [PGIM - Investment Analyst Program, Portfolio Analysis Group](https://pru.wd5.myworkdayjobs.com/careers/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2) | Newark, NJ, USA |
 | Dec 24 04:59 | P2 | Skydio | [Technical Trainer, Generalist](https://jobs.ashbyhq.com/skydio/5d677dce-5b67-48de-bd83-b99d9c37d132) | San Mateo, California, United States |
@@ -201,4 +202,3 @@
 | Dec 22 00:49 | P3 | exacare ai | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada |
 | Dec 22 00:49 | P2 | Western Midstream | [Operations Intern](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Longmont, CO |
 | Dec 21 23:45 | P3 | Huntington | [Ventures Fintech Partnerships Intern](https://huntington.wd12.myworkdayjobs.com/hnbcareers/job/Columbus-OH/Ventures-Fintech-Partnerships-Intern_R0076598) | Columbus, OH |
-| Dec 21 22:55 | P3 | Omnea | [Founding Enterprise GTM Associate, Tech](https://jobs.ashbyhq.com/omnea/fd893654-c58b-43e2-8b73-f8b07a14d6a9) | New York |
