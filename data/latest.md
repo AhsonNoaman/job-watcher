@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 24 00:14 | P3 | Vallourec | [Business Development Data & Analytics Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca) | Houston, TX |
+| Dec 24 00:14 | P3 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada |
+| Dec 24 00:14 | P1 | Adobe | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA |
 | Dec 23 23:58 | P3 | Endor Labs | [Deal Desk & GTM Compensation Analyst](https://job-boards.greenhouse.io/endorlabs/jobs/4766964005) | Boston, MA |
 | Dec 23 23:13 | P2 | Thomson Reuters | [Business Operations & Planning Specialist](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Mexico-Mexico-City/Business-Operations---Planning-Specialist_JREQ203993) |  |
 | Dec 23 22:39 | P3 | ASU | [Business Operations Specialist](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Tempe/Business-Operations-Specialist_JR130663) | Campus: Tempe |
@@ -199,6 +202,3 @@
 | Dec 21 20:16 | P3 | Dr Reddy's Laboratories Limited | [Associate - Portfolio Strategy Planning, North America](https://jobs.smartrecruiters.com/DrReddysLaboratoriesLimited/744000168243191) | Princeton, NJ, United States |
 | Dec 21 19:51 | P3 | Forus | [Health Systems Deployment Strategist](https://jobs.ashbyhq.com/forus/b7aef078-ce6b-4ed1-968c-e6c9b8c75bab) | New York office |
 | Dec 21 19:29 | P2 | Tapestry | [2027 Intern, Business Operations: Finance & Operations](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | Mountain View, CA (HQ) |
-| Dec 21 19:21 | P3 | Housecall Pro | [Forward Deployed Strategist, Business Operations](https://www.housecallpro.com/careers/open-positions/?gh_jid=6302377004) | United States |
-| Dec 21 19:17 | P2 | NC | [Statewide Apprenticeship Program Manager](https://nc.wd108.myworkdayjobs.com/nc_careers/job/Wake-County-NC/Statewide-Apprenticeship-Program-Manager_JR-131040) | Wake County, NC |
-| Dec 21 18:47 | P2 | Hearst | [Associate Product Manager - Digital Mobile & Streaming](https://job-boards.greenhouse.io/hearst/jobs/4561923009) | TBD |
