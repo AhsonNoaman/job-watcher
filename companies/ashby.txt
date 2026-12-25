@@ -1768,7 +1768,6 @@ macroscope
 madcitywindows
 madhive
 magentic
-magic.dev
 magiceden
 magicpatterns
 magicschool
