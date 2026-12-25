@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 05:29 | P3 | Intuitive | [Brand and Content Strategy Intern](https://jobs.smartrecruiters.com/Intuitive/744000168325879) | Sunnyvale, CA, United States |
 | Dec 25 03:21 | P2 | Hilco Vision | [Associate Product Manager](https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad) | Mansfield, MA |
 | Dec 25 01:05 | P1 | Amazon | [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Vancouver, BC, Canada |
 | Dec 25 00:59 | P3 | Marsdd | [Intern, Finance & Operations - IAF (6-mth contract)](https://marsdd.bamboohr.com/careers/144) | Toronto, Ontario |
@@ -201,4 +202,3 @@
 | Dec 22 14:07 | P3 | Michels Corporation | [Risk Analyst](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5085902101) | Brownsville, WI Corporate Office  ; Fond du Lac, W |
 | Dec 22 07:38 | P2 | KBI | [Summer Intern - Wrangler Special Projects & Collabs Design](https://kbi.wd5.myworkdayjobs.com/kontoor/job/Greensboro-NC/Summer-Intern---Wrangler-Special-Projects---Collabs-Design_R-20261218-0007) | Greensboro, NC |
 | Dec 22 01:59 | P3 | Torchdental | [Strategic Growth Associate](https://jobs.lever.co/torchdental/630d3117-64a4-418f-b5cd-4f3b6c00feec) | Austin, Texas |
-| Dec 22 01:58 | P2 | Selfhelp | [DEI Program Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577) | NC-Durham-301 W Main |
