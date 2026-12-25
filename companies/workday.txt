@@ -1675,7 +1675,6 @@ delo|wd103|delo-jobs
 deluxe|wd5|usa_can
 demegroup|wd3|careers_external
 dennemeyer|wd3|dennemeyer_careers
-dennemeyer|wd3|dennemeyer_eudatajobs
 dentalcorp|wd3|dentalcorp
 dentsuaegis|wd3|dan_global
 denverhealth|wd1|dhha-main

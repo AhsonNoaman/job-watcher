@@ -2,6 +2,13 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 16:49 | P3 | Ipsos | [Research Analyst Co-op - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Toronto, ON, Canada |
+| Dec 25 16:49 | P2 | iA | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY |
+| Dec 25 16:49 | P1 | IBM | [Product Management Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426) | Yorktown Heights, NY |
+| Dec 25 16:49 | P1 | IBM | [Data Services Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | Toronto, ON, Canada |
+| Dec 25 16:49 | P1 | IBM | [Product Manager Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Austin, TX / San Jose, CA / Durham, NC / Lowell, M |
+| Dec 25 16:49 | P1 | IBM | [Digital Product and Delivery Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Toronto, ON, Canada |
+| Dec 25 16:49 | P1 | IBM | [Product Manager Co-op](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Austin, TX / San Jose, CA / Durham, NC / Lowell, M |
 | Dec 25 15:42 | P2 | LG Energy Solution Vertech | [Product Analyst Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) | Westborough, MA |
 | Dec 25 15:42 | P2 | LG Energy Solution Vertech | [Product Management Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Westborough, MA |
 | Dec 25 13:29 | P3 | BBH | [Investment Analyst](https://bbh.wd5.myworkdayjobs.com/bbh/job/New-York/Investment-Analyst_72220) | New York |
@@ -195,10 +202,3 @@
 | Dec 22 16:37 | P3 | PNC Financial Services | [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Cleveland, OH / Birmingham, AL / Dallas, TX / Pitt |
 | Dec 22 16:24 | P3 | DoorDash USA | [Associate,  DashMart - Growth & Retention S&O](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) | Chicago, IL; Los Angeles, CA; New York City, NY; S |
 | Dec 22 16:24 | P2 | Selfhelp | [CRL Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/DC-Washington/CRL-Community-Engagement-Strategy---Research-Intern_R-100608) | DC-Washington |
-| Dec 22 15:59 | P2 | RBC | [2027 CAE, Summer Model Risk Analyst (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Model-Risk-Analyst--4-months-_R-0000195800) | TORONTO, Ontario, Canada |
-| Dec 22 15:59 | P1 | RBC | [2027 Summer  - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673-1) | TORONTO, Ontario, Canada |
-| Dec 22 15:03 | P3 | Toshiba Global Commerce Solutions - External | [Strategy & Business Development Associate](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5331121007) | Durham, NC |
-| Dec 22 14:16 | P3 | Audax Private Equity | [2028 Private Equity Deal Summer Analyst - Dartmouth](https://job-boards.greenhouse.io/audaxprivateequity/jobs/4765177005) | Boston |
-| Dec 22 14:23 | P2 | RBC | [Finance Intern, Regulatory Reporting](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Finance-Intern--Regulatory-Reporting_R-0000194601-1) | PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ON |
-| Dec 22 14:23 | P1 | RBC | [2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560-1) | TORONTO, Ontario, Canada |
-| Dec 22 14:23 | P1 | RBC | [2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--4-Months_R-0000195811-1) | 3 Locations |
