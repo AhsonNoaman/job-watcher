@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 20:10 | P2 | BetaNXT | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | NYC |
+| Dec 25 20:10 | P2 | Autodesk | [Product Management Intern - Manufacturing](https://autodesk.eightfold.ai/careers/job/1443154162149) | Toronto, ON, Canada |
+| Dec 25 20:10 | P2 | Los Angeles Capital | [Global Trading Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | LA |
+| Dec 25 20:10 | P2 | First Solar | [Product Strategy & AI Intern](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166) | Perrysburg, OH |
 | Dec 25 17:56 | P3 | talentpluto | [Growth Associate](https://apply.workable.com/j/55884FF166) | New York, NY, US |
 | Dec 25 16:49 | P3 | Ipsos | [Research Analyst Co-op - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Toronto, ON, Canada |
 | Dec 25 16:49 | P2 | iA | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY |
@@ -198,7 +202,3 @@
 | Dec 22 19:44 | P3 | KoBold Metals | [Project Strategy Associate, Mingomba Mine](https://job-boards.greenhouse.io/koboldmetals/jobs/4766602005) | Remote |
 | Dec 22 19:32 | P2 | Selfhelp | [Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/WA-Pasco/Community-Engagement-Strategy---Research-Intern-_R-100581) | WA-Pasco |
 | Dec 22 18:54 | P3 | Robeaute | [MedTech Go-to-Market Specialist](https://apply.workable.com/j/80FCFC3169) | San Francisco, CA, US |
-| Dec 22 17:11 | P2 | ZOOX | [Strategic Operations Analyst](https://jobs.lever.co/zoox/8918884d-4ea5-45da-9634-84e57e4fa5b3) | Foster City, CA |
-| Dec 22 17:07 | P1 | RBC | [Summer 2027 – GRM, Financial Crimes Reporting Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | TORONTO, Ontario, Canada |
-| Dec 22 16:37 | P3 | PNC Financial Services | [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Cleveland, OH / Birmingham, AL / Dallas, TX / Pitt |
-| Dec 22 16:24 | P3 | DoorDash USA | [Associate,  DashMart - Growth & Retention S&O](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) | Chicago, IL; Los Angeles, CA; New York City, NY; S |

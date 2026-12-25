@@ -3690,7 +3690,6 @@ lmiaerospace|wd1|lmi_careers
 lmu|wd1|careers
 lnw|wd5|grovergamingexternalcareersite
 lnw|wd5|lightwonderexternalcareers
-lnw|wd5|lightwonderexternalcareershttp
 lnw|wd5|sciplayexternalcareerssite
 loewscorp|wd1|loewscorp
 loewshotels|wd5|loewshotels
