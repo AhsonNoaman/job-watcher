@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 01:05 | P1 | Amazon | [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Vancouver, BC, Canada |
 | Dec 25 00:59 | P3 | Marsdd | [Intern, Finance & Operations - IAF (6-mth contract)](https://marsdd.bamboohr.com/careers/144) | Toronto, Ontario |
 | Dec 25 00:59 | P3 | Fourinc | [Business Development Intern](https://fourinc.bamboohr.com/careers/141) | Herndon, Virginia |
 | Dec 25 00:59 | P2 | PURIS | [Corporate Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4747974) | Minneapolis, MN |
@@ -201,4 +202,3 @@
 | Dec 22 01:59 | P3 | Torchdental | [Strategic Growth Associate](https://jobs.lever.co/torchdental/630d3117-64a4-418f-b5cd-4f3b6c00feec) | Austin, Texas |
 | Dec 22 01:58 | P2 | Selfhelp | [DEI Program Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577) | NC-Durham-301 W Main |
 | Dec 22 01:58 | P2 | Selfhelp | [Community Engagement Strategy and Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Deland/Community-Engagement-Strategy-and-Research-Intern_R-100594) | FL-Deland |
-| Dec 22 01:50 | P3 | Comun | [Growth Operations Associate](https://jobs.ashbyhq.com/comun/f01c53b4-a490-441e-8ee9-ea12c4d996a6) | NYC Office |
