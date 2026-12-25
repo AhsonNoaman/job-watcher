@@ -4587,7 +4587,6 @@ pacs|wd108|pacs
 pacs|wd1|pacs
 pae|wd1|amentum_careers
 pae|wd1|pae_antarcticsupportcontract
-pae|wd1|pae_careers
 pae|wd1|pae_macfaddencareers
 pae|wd1|uk_careers
 paho|wd5|pahocareers
