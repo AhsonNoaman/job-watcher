@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 00:59 | P3 | Marsdd | [Intern, Finance & Operations - IAF (6-mth contract)](https://marsdd.bamboohr.com/careers/144) | Toronto, Ontario |
+| Dec 25 00:59 | P3 | Fourinc | [Business Development Intern](https://fourinc.bamboohr.com/careers/141) | Herndon, Virginia |
+| Dec 25 00:59 | P2 | PURIS | [Corporate Development Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4747974) | Minneapolis, MN |
+| Dec 25 00:59 | P2 | Servco | [2027 Summer Intern - Chief of Staff](https://servco.wd5.myworkdayjobs.com/servco_careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Chief-of-Staff_R4077) | Honolulu |
 | Dec 24 20:36 | P3 | Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Remote in USA |
 | Dec 24 20:36 | P3 | Sunoco | [IT Product Intern - Data and Analytics](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | Calgary, AB, Canada |
 | Dec 24 19:57 | P2 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | Los Angeles, CA, United States |
@@ -198,7 +202,3 @@
 | Dec 22 01:58 | P2 | Selfhelp | [DEI Program Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/NC-Durham-301-W-Main/DEI-Program-Management-Intern_R-100577) | NC-Durham-301 W Main |
 | Dec 22 01:58 | P2 | Selfhelp | [Community Engagement Strategy and Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/FL-Deland/Community-Engagement-Strategy-and-Research-Intern_R-100594) | FL-Deland |
 | Dec 22 01:50 | P3 | Comun | [Growth Operations Associate](https://jobs.ashbyhq.com/comun/f01c53b4-a490-441e-8ee9-ea12c4d996a6) | NYC Office |
-| Dec 22 01:24 | P3 | Cowboyspace | [Finance Manager Intern](https://jobs.ashbyhq.com/cowboyspace/06f14785-8e1d-48fe-b4ca-4885801bb90b) | Kent, Washington |
-| Dec 22 01:21 | P3 | Divergent | [Summer 2027 Business Development (Aerospace & Defense) Intern](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | Washington, District of Columbia, United States |
-| Dec 22 00:51 | P2 | Anduril Industries | [Growth Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5333947007?gh_jid=5333947007) | Costa Mesa, California, United States |
-| Dec 22 00:49 | P3 | Acuity | [Data & Business Analyst Intern](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Atlanta, GA |
