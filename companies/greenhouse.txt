@@ -1406,7 +1406,6 @@ courierhealth
 couriernewsroom
 coursehero
 coursemojo
-coursera
 courtyardinc
 covant
 covar
@@ -2030,7 +2029,6 @@ finfare-financial
 fingerprint
 finitestate
 finnapp
-finsterai
 finyard
 firaxis
 fireblocks
