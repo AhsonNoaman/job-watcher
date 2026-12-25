@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 15:42 | P2 | LG Energy Solution Vertech | [Product Analyst Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) | Westborough, MA |
+| Dec 25 15:42 | P2 | LG Energy Solution Vertech | [Product Management Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Westborough, MA |
 | Dec 25 13:29 | P3 | BBH | [Investment Analyst](https://bbh.wd5.myworkdayjobs.com/bbh/job/New-York/Investment-Analyst_72220) | New York |
 | Dec 25 11:34 | P2 | City of New York | [Project Management Graduate Intern](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624211) | New York, NY, United States |
 | Dec 25 05:29 | P3 | Intuitive | [Brand and Content Strategy Intern](https://jobs.smartrecruiters.com/Intuitive/744000168325879) | Sunnyvale, CA, United States |
@@ -200,5 +202,3 @@
 | Dec 22 14:23 | P2 | RBC | [Finance Intern, Regulatory Reporting](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/PERSIARAN-IRC-2-IOI-RESORT-CITY-IOI-CITY-TOWER-ONEPUTRAJAYA/Finance-Intern--Regulatory-Reporting_R-0000194601-1) | PERSIARAN IRC 2, IOI RESORT CITY IOI CITY TOWER ON |
 | Dec 22 14:23 | P1 | RBC | [2027 Summer - GRM, High Risk Client Management Analyst Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--High-Risk-Client-Management-Analyst-Intern--4-Months-_R-0000195560-1) | TORONTO, Ontario, Canada |
 | Dec 22 14:23 | P1 | RBC | [2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--4-Months_R-0000195811-1) | 3 Locations |
-| Dec 22 14:23 | P1 | RBC | [2027 Summer Student Opportunities Technology & Operations - Operations Associate, 8-12 Months](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Operations-Associate--8-12-Months_R-0000195857-1) | 2 Locations |
-| Dec 22 14:07 | P3 | Michels Corporation | [Risk Analyst](https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5085902101) | Brownsville, WI Corporate Office  ; Fond du Lac, W |
