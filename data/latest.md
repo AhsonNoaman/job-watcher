@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 17:56 | P3 | talentpluto | [Growth Associate](https://apply.workable.com/j/55884FF166) | New York, NY, US |
 | Dec 25 16:49 | P3 | Ipsos | [Research Analyst Co-op - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Toronto, ON, Canada |
 | Dec 25 16:49 | P2 | iA | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY |
 | Dec 25 16:49 | P1 | IBM | [Product Management Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426) | Yorktown Heights, NY |
@@ -201,4 +202,3 @@
 | Dec 22 17:07 | P1 | RBC | [Summer 2027 – GRM, Financial Crimes Reporting Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) | TORONTO, Ontario, Canada |
 | Dec 22 16:37 | P3 | PNC Financial Services | [Technology Undergraduate Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Cleveland, OH / Birmingham, AL / Dallas, TX / Pitt |
 | Dec 22 16:24 | P3 | DoorDash USA | [Associate,  DashMart - Growth & Retention S&O](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) | Chicago, IL; Los Angeles, CA; New York City, NY; S |
-| Dec 22 16:24 | P2 | Selfhelp | [CRL Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/DC-Washington/CRL-Community-Engagement-Strategy---Research-Intern_R-100608) | DC-Washington |
