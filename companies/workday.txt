@@ -3850,7 +3850,6 @@ mattressfirm|wd1|sleepexpertscareers
 maurices|wd5|us_retail_jobs
 mavenir|wd1|mavenir_careers
 maxar|wd1|maxar
-maxar|wd1|maxar-internship
 maxar|wd1|vantor
 maxine|wd3|maxis-career
 maxine|wd3|maxis-early-careers

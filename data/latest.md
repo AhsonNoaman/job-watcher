@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 25 21:17 | P2 | Randa Apparel & Accessories | [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) | Rosemont, IL |
 | Dec 25 20:10 | P2 | BetaNXT | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | NYC |
 | Dec 25 20:10 | P2 | Autodesk | [Product Management Intern - Manufacturing](https://autodesk.eightfold.ai/careers/job/1443154162149) | Toronto, ON, Canada |
 | Dec 25 20:10 | P2 | Los Angeles Capital | [Global Trading Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | LA |
@@ -201,4 +202,3 @@
 | Dec 22 20:02 | P2 | Genentech | [Bioanalytical Sciences Intern - RBIO Project Management & AI Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) | South SF |
 | Dec 22 19:44 | P3 | KoBold Metals | [Project Strategy Associate, Mingomba Mine](https://job-boards.greenhouse.io/koboldmetals/jobs/4766602005) | Remote |
 | Dec 22 19:32 | P2 | Selfhelp | [Community Engagement Strategy & Research Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/WA-Pasco/Community-Engagement-Strategy---Research-Intern-_R-100581) | WA-Pasco |
-| Dec 22 18:54 | P3 | Robeaute | [MedTech Go-to-Market Specialist](https://apply.workable.com/j/80FCFC3169) | San Francisco, CA, US |
