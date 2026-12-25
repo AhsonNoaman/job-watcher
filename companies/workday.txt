@@ -1231,7 +1231,6 @@ cff|wd1|explore-career-opportunities
 cfindustries|wd1|careers
 cfr|wd5|buc-careers
 cgb|wd5|cgb_careers
-cgg|wd103|careers
 cgg|wd103|deregtcareers
 cgg|wd103|sercelcareer
 cgg|wd103|viridiencareers
