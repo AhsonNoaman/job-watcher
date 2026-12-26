@@ -6076,7 +6076,6 @@ tysonfoods|wd5|cvt
 tysonfoods|wd5|tepi
 tysonfoods|wd5|tsn
 tysonfoods|wd5|tsn1
-tysonfoods|wd5|tsn2
 tysonfoods|wd5|tsn5
 tysonfoods|wd5|tyit
 uaa|wd12|ext

@@ -2,6 +2,13 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 26 11:55 | P3 | Hubbell | [Finance Intern - Analytics & Reporting](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors) | St. Louis, MO |
+| Dec 26 11:55 | P3 | Hubbell | [Finance Intern - Reporting & Automation](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors) | St. Louis, MO |
+| Dec 26 11:55 | P2 | Modine | [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) | Remote in USA |
+| Dec 26 11:55 | P2 | St. Louis CITY SC | [Product Management Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | St. Louis, MO |
+| Dec 26 11:55 | P2 | Chiesi | [Compliance Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors) | Cary, NC |
+| Dec 26 11:55 | P2 | Hubbell | [Operations Intern - SAP Data Analytics](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors) | St. Louis, MO |
+| Dec 26 11:55 | P2 | Hubbell | [Finance – Pricing Data Analytics Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors) | St. Louis, MO |
 | Dec 26 10:48 | P3 | SPX Technologies | [Business Development Analyst Intern](https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors) | Brentwood, MO / Burr Ridge, IL |
 | Dec 26 10:48 | P3 | Dallas Mavericks | [Business Analytics Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) | Dallas, TX |
 | Dec 25 23:33 | P3 | Pimco | [Investment Analyst Opportunistic Credit](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Associate--Private-Strategies_R105590) | Newport Beach, CA USA |
@@ -195,10 +202,3 @@
 | Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Cincinnati, OH](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398) | Cincinnati, OH |
 | Dec 22 20:57 | P3 | WYND | [Finance Intern](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-Corporate-Headquarters/Finance-Intern_R-133682) | Orlando Corporate Headquarters |
 | Dec 22 20:56 | P3 | Sila | [Finance Leadership Rotational Analyst](https://job-boards.greenhouse.io/silananotechnologies/jobs/8499020) | Alameda, CA |
-| Dec 22 21:04 | P3 | MEOW | [GTM Associate](https://jobs.ashbyhq.com/meow/24e08b09-f7fe-4271-863c-ecc3d73d9fba) | New York City |
-| Dec 22 20:57 | P2 | Vanguard | [Investment Strategy Analyst, Specialist](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Investment-Strategy-Analyst--Specialist_184711-1) | 3 Locations |
-| Dec 22 20:34 | P3 | Amp Americas | [Regulatory and Commercial Operations Analyst](https://job-boards.greenhouse.io/ampamericas/jobs/5518839008) | Chicago, IL |
-| Dec 22 20:26 | P3 | Movable Ink | [GTM Enablement Specialist](https://movableink.com/job-listing?gh_jid=8496278) | Movable Ink - Toronto, Canada |
-| Dec 22 20:06 | P3 | Acehardware | [Supply Chain Replenishment Planning Internship – Summer 2027, Full Time/Paid/12 Weeks](https://acehardware.wd1.myworkdayjobs.com/external/job/IL---Oak-Brook/Inventory-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-34900) | IL - Oak Brook |
-| Dec 22 20:02 | P3 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) | Saint-Hubert, Longueuil, QC, Canada |
-| Dec 22 20:02 | P2 | Marvell | [Accelerated Computing Solutions Analyst – Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165) | Santa Clara, CA |
