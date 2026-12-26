@@ -724,7 +724,6 @@ craftdocs
 creatify
 creatoriq
 credal
-creditgenie
 credo.ai
 creem
 critical-energy
@@ -1914,7 +1913,6 @@ monei
 monk
 montauk-capital
 montecarlodata
-montu-uk
 monumental
 moonactive
 Moonlake
