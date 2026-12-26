@@ -829,7 +829,6 @@ koalahealth
 kobie
 kochava
 kogan
-kogniz
 kolibrigames
 kontakt
 korrobio
@@ -1344,7 +1343,6 @@ rovio-2
 roy-cooper
 royalambulance
 rws
-rylo
 safe
 safran-ai
 saga-xyz
@@ -1409,7 +1407,6 @@ sitetracker
 skillcloudhcm
 skillerszone
 skio
-skipscooters
 skyboxlabs
 skydance
 skygrid
