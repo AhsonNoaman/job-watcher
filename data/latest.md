@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 26 10:48 | P3 | SPX Technologies | [Business Development Analyst Intern](https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors) | Brentwood, MO / Burr Ridge, IL |
+| Dec 26 10:48 | P3 | Dallas Mavericks | [Business Analytics Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) | Dallas, TX |
 | Dec 25 23:33 | P3 | Pimco | [Investment Analyst Opportunistic Credit](https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Associate--Private-Strategies_R105590) | Newport Beach, CA USA |
 | Dec 25 21:17 | P2 | Randa Apparel & Accessories | [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) | Rosemont, IL |
 | Dec 25 20:10 | P2 | BetaNXT | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | NYC |
@@ -200,5 +202,3 @@
 | Dec 22 20:06 | P3 | Acehardware | [Supply Chain Replenishment Planning Internship – Summer 2027, Full Time/Paid/12 Weeks](https://acehardware.wd1.myworkdayjobs.com/external/job/IL---Oak-Brook/Inventory-Internship---Summer-2027--Full-Time-Paid-12-Weeks_REQ-34900) | IL - Oak Brook |
 | Dec 22 20:02 | P3 | Techo-Bloc | [Data Management Intern - Operations](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) | Saint-Hubert, Longueuil, QC, Canada |
 | Dec 22 20:02 | P2 | Marvell | [Accelerated Computing Solutions Analyst – Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Accelerated-Computing-Solutions-Analyst---Early-Career_2601165) | Santa Clara, CA |
-| Dec 22 20:02 | P2 | Genentech | [Bioanalytical Sciences Intern - RBIO Project Management & AI Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) | South SF |
-| Dec 22 19:44 | P3 | KoBold Metals | [Project Strategy Associate, Mingomba Mine](https://job-boards.greenhouse.io/koboldmetals/jobs/4766602005) | Remote |
