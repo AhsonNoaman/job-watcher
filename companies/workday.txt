@@ -3774,7 +3774,6 @@ maine|wd5|executive
 maine|wd5|judicial
 mainsailhotels|wd5|mainsail_property_management
 maisonsdumonde|wd3|site_carriere
-mallinckrodt|wd5|mallinckrodtcareers
 mango|wd3|mango_work_your_passion
 mangroupplc|wd3|ahl_careers
 mangroupplc|wd3|man_group_careers
