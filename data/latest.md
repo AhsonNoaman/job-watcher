@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 26 13:03 | P2 | Schaeffler | [Pricing Co-op](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Fort Mill, SC |
+| Dec 26 13:03 | P2 | Boats Group | [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Miami, FL |
+| Dec 26 13:03 | P2 | New York Power Authority | [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | White Plains, NY |
 | Dec 26 11:55 | P3 | Hubbell | [Finance Intern - Analytics & Reporting](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors) | St. Louis, MO |
 | Dec 26 11:55 | P3 | Hubbell | [Finance Intern - Reporting & Automation](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors) | St. Louis, MO |
 | Dec 26 11:55 | P2 | Modine | [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) | Remote in USA |
@@ -199,6 +202,3 @@
 | Dec 22 21:10 | P3 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX |
 | Dec 22 21:10 | P3 | Vallourec | [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) | Houston, TX |
 | Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) | Chicago, IL |
-| Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Cincinnati, OH](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Cincinnati-OH/Project-Management-Summer-2027-Internship---Cincinnati--OH_REQ556398) | Cincinnati, OH |
-| Dec 22 20:57 | P3 | WYND | [Finance Intern](https://wynd.wd5.myworkdayjobs.com/external/job/Orlando-Corporate-Headquarters/Finance-Intern_R-133682) | Orlando Corporate Headquarters |
-| Dec 22 20:56 | P3 | Sila | [Finance Leadership Rotational Analyst](https://job-boards.greenhouse.io/silananotechnologies/jobs/8499020) | Alameda, CA |
