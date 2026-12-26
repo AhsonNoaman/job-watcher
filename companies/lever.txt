@@ -218,7 +218,6 @@ bluesight
 bogaardgroup
 bold-orange
 bolster
-boltjobs
 bonedry
 bonsaileadershipgroup
 bosonai
@@ -309,7 +308,6 @@ cheerz
 cherre
 chestnutcarbon
 chipping-concrete
-chironhealth
 chownow
 churchatthepark
 ciandt
@@ -432,7 +430,6 @@ desbytech
 despegar
 destinationknot
 deuna
-devcycle
 developintelligence
 dexcarehealth
 dexterity

@@ -1452,7 +1452,6 @@ ineffable
 inertia
 Inferact
 inference
-infinite
 infinite-machine
 infinitefield
 infinitus
