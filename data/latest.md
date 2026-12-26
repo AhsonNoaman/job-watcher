@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 26 16:26 | P3 | Elmington | [Data Analytics Intern - Business Intelligence](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) | Nashville, TN |
+| Dec 26 16:26 | P3 | Henkel | [Business Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) | Culver City, CA |
+| Dec 26 16:26 | P2 | Identity Digital | [Associate Product Manager](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply) | Denver, CO |
+| Dec 26 16:26 | P2 | Henkel | [Pricing and Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) | Rocky Hill, CT |
 | Dec 26 13:03 | P2 | Schaeffler | [Pricing Co-op](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Fort Mill, SC |
 | Dec 26 13:03 | P2 | Boats Group | [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Miami, FL |
 | Dec 26 13:03 | P2 | New York Power Authority | [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | White Plains, NY |
@@ -198,7 +202,3 @@
 | Dec 22 22:19 | P3 | Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, MA, US |
 | Dec 22 22:17 | P2 | Margaux | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York |
 | Dec 22 22:05 | P2 | Selfhelp | [Real Estate Project Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/CA-Oakland-1970-Broadway/Real-Estate-Project-Management-Intern_R-100619) | CA-Oakland-1970 Broadway |
-| Dec 22 21:47 | P3 | Alphabe Insight Inc | [Brand Growth Specialist](https://jobs.smartrecruiters.com/alphabeinsightinc/744000168622584) | Austin, TX, United States |
-| Dec 22 21:10 | P3 | Copart | [Strategic Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446) | Dallas, TX |
-| Dec 22 21:10 | P3 | Vallourec | [Supply Chain Planning & Business Intelligence Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) | Houston, TX |
-| Dec 22 21:12 | P2 | JLL | [Project Management Summer 2027 Internship - Chicago, IL](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Chicago-IL/Project-Management-Summer-2027-Internship---Chicago--IL_REQ555844) | Chicago, IL |
