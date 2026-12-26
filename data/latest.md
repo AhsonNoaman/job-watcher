@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 26 20:55 | P2 | American Society of Anesthesiologists | [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Schaumburg, IL |
 | Dec 26 16:26 | P3 | Elmington | [Data Analytics Intern - Business Intelligence](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) | Nashville, TN |
 | Dec 26 16:26 | P3 | Henkel | [Business Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) | Culver City, CA |
 | Dec 26 16:26 | P2 | Identity Digital | [Associate Product Manager](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply) | Denver, CO |
@@ -201,4 +202,3 @@
 | Dec 22 22:19 | P3 | POOLHOUSE | [Intern, Operations](https://apply.workable.com/j/9F9F324ED1) | Washington, DC, US |
 | Dec 22 22:19 | P3 | Biocytogen | [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) | Waltham, MA, US |
 | Dec 22 22:17 | P2 | Margaux | [Product Development Intern](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | New York, New York |
-| Dec 22 22:05 | P2 | Selfhelp | [Real Estate Project Management Intern](https://selfhelp.wd108.myworkdayjobs.com/self_help_careers/job/CA-Oakland-1970-Broadway/Real-Estate-Project-Management-Intern_R-100619) | CA-Oakland-1970 Broadway |

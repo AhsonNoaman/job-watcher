@@ -5497,7 +5497,6 @@ speedcast|wd1|speedcastcareers
 spellmanhv|wd1|spellmanhvcareers
 spe|wd1|sonypictures
 spe|wd1|sonypicturesentertainment
-spe|wd1|spe2
 spgi|wd5|am_careers
 spgi|wd5|kensho_careers
 spgi|wd5|osttra_careers
