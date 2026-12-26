@@ -245,7 +245,6 @@ britecore
 brooksrunning
 brotherhoodcrusade
 buckmason
-bumbleinc
 buoysoftware
 burga
 Burro
@@ -844,7 +843,6 @@ kubra
 kwanso
 kyivstar
 labelbox
-lacunatechnologies
 ladders
 lalamove
 laminarprojects
@@ -1243,7 +1241,6 @@ provi
 proxima
 proximafusion
 pryon
-psintegrated
 psivant
 pt78
 purchasingplatform
@@ -1391,7 +1388,6 @@ shakudo
 shieldai
 shopback-2
 shopreli
-showcaseidx
 showpo-2
 shyftlabs
 sideinc
