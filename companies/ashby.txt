@@ -2028,7 +2028,6 @@ noda-ai
 noialabs
 noise-labs
 nollahealth
-nomad
 nomic
 nomic.ai
 nomic.foundation
