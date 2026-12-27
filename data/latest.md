@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 27 01:21 | P2 | Kentucky Personnel Cabinet | [Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet) | Frankfort, KY |
 | Dec 27 00:59 | P3 | Tdwilliamson | [Strategic Planning Analyst](https://tdwilliamson.wd1.myworkdayjobs.com/tdwcareers/job/USA-OK-Tulsa/Strategic-Planning-Analyst_REQ-04074-1) | 3 Locations |
 | Dec 27 00:59 | P3 | RAND | [Associate International Relations Strategy Researcher](https://rand.wd5.myworkdayjobs.com/external_career_site/job/Washington-DC-DC-Metro-Area/Associate-International-Relations-Strategy-Researcher_R3720) | 3 Locations |
 | Dec 26 20:55 | P2 | American Society of Anesthesiologists | [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Schaumburg, IL |
@@ -201,4 +202,3 @@
 | Dec 22 23:38 | P3 | Carmax | [Auction Services Business Operations Associate (Part Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CA---Los-Angeles---Murrieta/Business-Office-Associate_JR-076490) | CA - Los Angeles - Murrieta |
 | Dec 22 23:37 | P2 | Hadrian Automation | [Strategy & Operations Intern](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210) | Los Angeles, CA |
 | Dec 22 23:21 | P3 | Labcorp | [Intern - Commercial Sales](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Intern---Commercial-Sales_2645174) | 2 Locations |
-| Dec 22 22:19 | P3 | POOLHOUSE | [Intern, Operations](https://apply.workable.com/j/9F9F324ED1) | Washington, DC, US |
