@@ -7,6 +7,7 @@ import re
 import sys
 import threading
 import time
+import types
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -275,6 +276,17 @@ def test_handle_tap_passes_it_on_and_takes_the_buttons_off():
     tg2 = FakeTG([])
     assert not bot.handle_tap(tg2, t, send=lambda x: False)
     assert [c[0] for c in tg2.calls] == ["answerCallbackQuery"], "a tap that did not go through keeps its buttons"
+
+
+def test_a_tap_that_cannot_go_anywhere_says_so(monkeypatch):
+    t, said = bot.parse_tap(cq(1, "tap:submit:gh:1:ab12cd34")["callback_query"], CHAT), []
+    tg = types.SimpleNamespace(chat=CHAT, call=lambda method, **p: said.append((method, p)))
+    for token, alert, words in (("", True, "only while it is applying"), ("x", False, "Tap again")):
+        monkeypatch.setenv("DISPATCH_TOKEN", token)
+        said.clear()
+        assert not bot.handle_tap(tg, t, send=lambda x: False)
+        [(method, p)] = said
+        assert method == "answerCallbackQuery" and words in p["text"] and p["show_alert"] is alert and len(p["text"]) <= 200, said
 
 
 def test_dispatch_tap_needs_the_repo_and_token(monkeypatch):

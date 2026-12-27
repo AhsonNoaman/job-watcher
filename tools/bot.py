@@ -57,6 +57,8 @@ STALE_SECONDS = 1800     # messages older than this (the loop was down) are conf
 POLL_SECONDS = 8         # long-poll length: the stop step waits for the current poll to end
 MAX_MESSAGES = 4         # one answer is at most this many Telegram messages
 CHUNK = 3800             # Telegram's limit is 4096 characters a message
+NOT_NOW = ("Your Mac takes taps only while it is applying, and it is not applying right now. You don't have to do anything: "
+           "the next run goes on by itself, or sends you a new card.")   # Telegram shows at most 200 characters
 
 ALIASES = {"p1": "p1", "p2": "p2", "recent": "recent", "list": "recent", "applied": "applied", "submitted": "applied",
            "todo": "todo", "stats": "stats", "status": "stats", "help": "help", "start": "help", "commands": "help"}
@@ -403,15 +405,19 @@ def dispatch_tap(t: dict) -> bool:
 
 
 def handle_tap(tg: "Telegram", t: dict, send=None) -> bool:
-    """Pass the tap on; on success take the card's buttons off so it cannot be tapped twice, and say so briefly."""
+    """Pass the tap on; on success take the card's buttons off so it cannot be tapped twice, and say so briefly. Without
+    DISPATCH_TOKEN only a run on the Mac can take a tap, and while one is on this bot does not read the chat: say that, in a
+    window that stays until it is closed, because tapping again cannot help."""
     ok = (send or dispatch_tap)(t)
     if ok:
         text = "Got it. It goes on your Mac's next run, if the form still matches this card." if t["action"] == "submit" else "Skipped."
         if t.get("message_id"):
             tg.call("editMessageReplyMarkup", chat_id=tg.chat, message_id=t["message_id"], reply_markup={"inline_keyboard": []})
-    else:
+    elif os.environ.get("DISPATCH_TOKEN", "").strip():
         text = "That tap did not go through. Tap again in a minute."
-    tg.call("answerCallbackQuery", callback_query_id=t["id"], text=text)
+    else:
+        text = NOT_NOW
+    tg.call("answerCallbackQuery", callback_query_id=t["id"], text=text, show_alert=text == NOT_NOW)
     return ok
 
 
