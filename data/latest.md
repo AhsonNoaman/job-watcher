@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 27 02:28 | P2 | CLEAR - Corporate | [Strategic Operations Intern](https://job-boards.greenhouse.io/clear/jobs/8506278) | New York, New York, United States |
+| Dec 27 02:28 | P2 | CLEAR - Corporate | [Revenue Operations Intern](https://job-boards.greenhouse.io/clear/jobs/8507392) | New York, New York, United States |
 | Dec 27 01:21 | P2 | Kentucky Personnel Cabinet | [Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet) | Frankfort, KY |
 | Dec 27 00:59 | P3 | Tdwilliamson | [Strategic Planning Analyst](https://tdwilliamson.wd1.myworkdayjobs.com/tdwcareers/job/USA-OK-Tulsa/Strategic-Planning-Analyst_REQ-04074-1) | 3 Locations |
 | Dec 27 00:59 | P3 | RAND | [Associate International Relations Strategy Researcher](https://rand.wd5.myworkdayjobs.com/external_career_site/job/Washington-DC-DC-Metro-Area/Associate-International-Relations-Strategy-Researcher_R3720) | 3 Locations |
@@ -200,5 +202,3 @@
 | Dec 23 00:32 | P2 | Crane Co. | [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) | Lynnwood, WA |
 | Dec 22 23:38 | P3 | Carmax | [Business Operations Associate - Full Time](https://carmax.wd1.myworkdayjobs.com/external/job/CA---San-Diego/Business-Operations-Associate---Full-Time_JR-177842) | CA - San Diego |
 | Dec 22 23:38 | P3 | Carmax | [Auction Services Business Operations Associate (Part Time)](https://carmax.wd1.myworkdayjobs.com/external/job/CA---Los-Angeles---Murrieta/Business-Office-Associate_JR-076490) | CA - Los Angeles - Murrieta |
-| Dec 22 23:37 | P2 | Hadrian Automation | [Strategy & Operations Intern](https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210) | Los Angeles, CA |
-| Dec 22 23:21 | P3 | Labcorp | [Intern - Commercial Sales](https://labcorp.wd1.myworkdayjobs.com/external/job/Albany-NY/Intern---Commercial-Sales_2645174) | 2 Locations |
