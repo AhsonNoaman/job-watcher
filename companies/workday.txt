@@ -1766,7 +1766,6 @@ dsstpublicschools|wd503|dsst_careers
 dsstpublicschools|wd5|dsst_careers
 dtna|wd5|dtna_affiliate
 dtna|wd5|dtna_external
-dtna|wd5|dtna_externalrobots
 dtn|wd1|dtn_careers
 duboischemicals|wd1|external
 duckcreek|wd1|duckcreek-linkedin
