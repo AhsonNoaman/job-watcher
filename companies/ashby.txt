@@ -808,7 +808,6 @@ delinea
 deliveroo
 delos-data
 Delphina
-delphos-labs
 delplayagroup
 demandbase
 demo.uipath.com
