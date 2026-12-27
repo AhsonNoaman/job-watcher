@@ -795,7 +795,6 @@ deepgram
 deepjudge
 DeepL
 deeploy
-deepnote
 deepsetai
 deepslate
 deeptune
