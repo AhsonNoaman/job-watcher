@@ -4329,7 +4329,6 @@ nphosting|wd5|nemrcareers
 nphosting|wd5|sccareers
 nreca|wd1|external
 nrel|wd5|nlr
-nrel|wd5|nrel
 nrf|wd3|external
 nrf|wd3|graduates
 nrpgroup|wd1|nrp
@@ -4897,7 +4896,6 @@ qantas|wd3|qantas_offline_applications
 qbe|wd3|qbe-careers
 qdusa|wd108|quantumdesigncareers
 qiagen|wd3|qiagen
-qtsdatacenters|wd5|job
 qtsdatacenters|wd5|qts
 quadient|wd3|beanworkscareers
 quadient|wd3|external_career_site

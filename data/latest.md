@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 18:57 | P3 | BDX | [Finance Intern](https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-GA---Covington-BMD/Finance-Intern_R-563104) | USA GA - Covington BMD |
+| Dec 28 18:55 | P3 | SupplyCore | [Human Resource Generalist](https://apply.workable.com/j/5B38B6FB37) | Rockford, IL, US |
 | Dec 28 17:34 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0) | United States (Remote) |
 | Dec 28 16:42 | P3 | Petermillarllc | [Spring 2027 Supply Chain Intern](https://petermillarllc.wd12.myworkdayjobs.com/pmi/job/Durham-NC/Spring-2027-Supply-Chain-Intern_JR100836) | Durham, NC |
 | Dec 28 16:40 | P3 | ICM | [Commercial Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) | Colwich, KS |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | BEMA3 Partners | [Business Operations Coordinator](https://apply.workable.com/j/C2E1DC9DD5) | Dallas, GA, United States |
 | Dec 23 00:59 | P3 | Banburycrossroads | [Elementary Generalist (Grade One)](https://banburycrossroads.bamboohr.com/careers/50) | Calgary, Alberta |
 | Dec 23 00:59 | P3 | Avint | [Growth Operations Specialist](https://apply.workable.com/j/FCF67C2D7E) | Herndon, VA, United States |
-| Dec 23 00:59 | P3 | Ascera | [Marketing Generalist](https://apply.workable.com/j/BB919260CE) | St. Petersburg, FL, United States |
-| Dec 23 00:59 | P3 | Aradigm | [Strategy & Operations, Special Projects](https://apply.workable.com/j/A83CE96E9C) | New York, NY, United States |
