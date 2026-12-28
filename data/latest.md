@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 21:21 | P2 | Ashby | [Sales Strategy & Operations Analyst](https://jobs.ashbyhq.com/ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d) | Remote - US / United Kingdom / Remote - Canada / I |
 | Dec 28 21:10 | P2 | Lactalis | [Category Management & Insights Intern](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) | Longueuil, QC, Canada |
 | Dec 28 21:10 | P2 | Lactalis | [Category Management and Data Analysis Intern - 8 months](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors) | Longueuil, QC, Canada |
 | Dec 28 20:10 | P2 | PrizePicks | [Revenue Operations Specialist](https://prizepicks.com/position?gh_jid=8243999003) | Atlanta, GA preferred, Remote |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Hire Digital | [Digital Growth Strategist (Freelance, Remote)](https://apply.workable.com/j/57B5499DDD) | Remote, NJ, United States (+4 more) |
 | Dec 23 00:59 | P3 | Healthix | [People & Workplace Operations Generalist](https://apply.workable.com/j/BE031DCB81) | New York, NY, United States |
 | Dec 23 00:59 | P3 | GearUp2Success | [Growth and Performance Specialist](https://apply.workable.com/j/A0110414AD) | Dallas, TX, United States (+1 more) |
-| Dec 23 00:59 | P3 | Foresight Works Ltd | [Deployment Strategist](https://apply.workable.com/j/140A0ED73C) | New York, NY, United States |
