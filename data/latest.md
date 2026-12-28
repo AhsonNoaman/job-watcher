@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 00:51 | P3 | Elkay | [Sales Leadership Rotational Program - Northeast USA](https://elkay.wd1.myworkdayjobs.com/elkay_external/job/FieldRemote/Sales-Leadership-Rotational-Program---Northeast-USA_REQ-019675) | Field/Remote |
+| Dec 28 00:51 | P3 | Elkay | [Indirect Procurement Intern](https://elkay.wd1.myworkdayjobs.com/elkay_external/job/Milwaukee-WI/Indirect-Procurement-Intern_REQ-020430) | Milwaukee, WI |
+| Dec 28 00:51 | P2 | Wellsky | [Associate Product Manager - Post-Acute EHR](https://wellsky.wd1.myworkdayjobs.com/wellskycareers/job/Overland-Park-KS/Associate-Solution-Manager---Revenue-Cycle-Management_JR5251) | Overland Park, KS |
 | Dec 27 23:51 | P3 | Beech-Nut Nutrition Company | [Category and Business Analytics Intern - Sales](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) | New Jersey / Amsterdam, NY |
 | Dec 27 04:22 | P2 | CLEAR - Corporate | [Product Intern, Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | New York, New York, United States |
 | Dec 27 04:22 | P2 | CLEAR - Corporate | [Product Intern, C1](https://job-boards.greenhouse.io/clear/jobs/8507034) | New York, New York, United States |
@@ -199,6 +202,3 @@
 | Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, Core Experience](https://apply.workable.com/j/E65A168CB6) | San Francisco, CA, United States |
 | Dec 23 00:59 | P2 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | Remote, United States |
 | Dec 23 00:59 | P2 | Tarte Cosmetics | [Spring 2027 Product Development Internship](https://apply.workable.com/j/EE4FD02D52) | New York, NY, United States |
-| Dec 23 00:59 | P2 | Proper Cloth | [Spring 2027 Product Styling Internship](https://apply.workable.com/j/349ACA9460) | New York, NY, United States |
-| Dec 23 00:59 | P2 | Path Construction | [Project Management Internship - Construction (Summer 2027)](https://apply.workable.com/j/A141E8F2D9) | Phoenix, AZ, United States |
-| Dec 23 00:59 | P2 | Consigli Construction | [Field Operations Intern (Summer 2027)](https://apply.workable.com/j/002ECC8464) | Hamilton, NY, United States |
