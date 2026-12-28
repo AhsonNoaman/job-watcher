@@ -6410,7 +6410,6 @@ volarisgroup|wd3|core
 volarisgroup|wd3|criterions
 volarisgroup|wd3|crosscap
 volarisgroup|wd3|cultura
-volarisgroup|wd3|culturana
 volarisgroup|wd3|dragintra
 volarisgroup|wd3|envisionware
 volarisgroup|wd3|equivant
