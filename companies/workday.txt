@@ -4112,7 +4112,6 @@ myhcm|wd3|dgcuk
 myhcm|wd3|digioutsource
 myhcm|wd3|digital_gaming_corporation_usa
 myhcm|wd3|headsquare
-myhcm|wd3|osiris
 myhcm|wd3|ragingriver
 myhrabc|wd5|distribution
 myhrabc|wd5|global
@@ -5074,7 +5073,6 @@ rlservices|wd105|external_careers
 rmit|wd3|job_on_campus
 rmit|wd3|rmit_careers
 rmit|wd3|rmit_jobs
-rmit|wd3|rmit_training_careers
 rmit|wd3|rmit_up_careers
 robeco|wd3|robecoexternalcareers
 roberthalf|wd1|protivitiapac
