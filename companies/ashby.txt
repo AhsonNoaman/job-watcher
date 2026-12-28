@@ -2580,7 +2580,6 @@ revin
 revv-hq
 rewind
 rewst
-Rezi
 rho
 rhoda-ai
 Rhythms
