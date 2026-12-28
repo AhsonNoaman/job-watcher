@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 17:34 | P2 | Clera | [Operations Intern](https://jobs.ashbyhq.com/Clera/b45df272-e51b-44c6-a301-832c74aa46b0) | United States (Remote) |
 | Dec 28 16:42 | P3 | Petermillarllc | [Spring 2027 Supply Chain Intern](https://petermillarllc.wd12.myworkdayjobs.com/pmi/job/Durham-NC/Spring-2027-Supply-Chain-Intern_JR100836) | Durham, NC |
 | Dec 28 16:40 | P3 | ICM | [Commercial Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) | Colwich, KS |
 | Dec 28 16:40 | P3 | The Opportunity Network | [Graduate Intern - Partnerships Data and Evaluation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3) | Remote in USA |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Avint | [Growth Operations Specialist](https://apply.workable.com/j/FCF67C2D7E) | Herndon, VA, United States |
 | Dec 23 00:59 | P3 | Ascera | [Marketing Generalist](https://apply.workable.com/j/BB919260CE) | St. Petersburg, FL, United States |
 | Dec 23 00:59 | P3 | Aradigm | [Strategy & Operations, Special Projects](https://apply.workable.com/j/A83CE96E9C) | New York, NY, United States |
-| Dec 23 00:59 | P3 | Aquaria | [Operations, Strategy & Special Projects](https://apply.workable.com/j/5422B2E131) | Remote, United States |
