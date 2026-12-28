@@ -2,6 +2,10 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 11:02 | P3 | Bank of Montreal | [Business Analyst Co-op Intern - Summer 2027, 4 Months](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | Toronto, ON, Canada |
+| Dec 28 11:02 | P2 | Bank of Montreal | [Product and Strategy Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Toronto, ON, Canada |
+| Dec 28 11:02 | P2 | Bank of Montreal | [Cloud Business & Strategy Analytics Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-2) | Toronto, ON, Canada |
+| Dec 28 11:02 | P2 | Bank of Montreal | [Product Associate Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145) | Toronto, ON, Canada |
 | Dec 28 09:08 | P3 | CSWG | [IS Internship - Business Applications](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/Keene-NH/IS-Internship---Business-Applications_R-268961) | Keene, NH |
 | Dec 28 09:08 | P2 | CSWG | [National Project Management Office (NPMO) Intern- Summer 2027](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/Keene-NH/National-Project-Management-Office--NPMO--Intern--Summer-2027_R-269081) | Keene, NH |
 | Dec 28 08:58 | P3 | Dedale Intelligence | [[Toronto] Investment & Strategy Analyst, Commercial Due Diligence](https://jobs.ashbyhq.com/dedale-intelligence/387d4fb3-eb91-4a76-b3db-5d065554ace4) | Toronto |
@@ -198,7 +202,3 @@
 | Dec 23 00:59 | P3 | 900 Stewart Avenue Careers | [Digital Marketing Generalist (Paid Social & AI Video)](https://apply.workable.com/j/2D3C3857F2) | Garden City, NY, United States |
 | Dec 23 00:59 | P3 | Tarte Cosmetics | [Spring 2027 Retail Operations Internship](https://apply.workable.com/j/CE3C85E123) | New York, NY, United States |
 | Dec 23 00:59 | P3 | Kaufman Rossin | [Business Development Intern - Spring 2027](https://apply.workable.com/j/A56A297344) | Miami, FL, United States |
-| Dec 23 00:59 | P2 | Draftkings | [Revenue Operations Associate](https://draftkings.wd1.myworkdayjobs.com/draftkings/job/Plovdiv-BG/Revenue-Operations-Associate_JR15556-3) | Plovdiv, BG |
-| Dec 23 00:59 | P2 | YFC | [Capital Markets Lending Intern](https://yfc.bamboohr.com/careers/71) | Turlock, California |
-| Dec 23 00:59 | P2 | Thebrandguild | [Growth Fellow](https://thebrandguild.bamboohr.com/careers/280) | New York, New York |
-| Dec 23 00:59 | P2 | Super Soccer Stars | [Sports Business Operations Intern](https://apply.workable.com/j/47426562C8) | West Hempstead, NY, United States |
