@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 20:03 | P2 | AriensCo | [Product Management Intern](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) | Brillion, WI |
+| Dec 28 20:03 | P2 | Apex Tool Group | [Product Management Intern](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Hunt Valley, Cockeysville, MD |
 | Dec 28 19:50 | P2 | JLL | [Consulting Summer 2027 Internship – Pleasanton, CA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Consulting-Summer-2027-Internship---Pleasanton--CA_REQ554692-1) | San Francisco, CA |
 | Dec 28 19:36 | P2 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO |
 | Dec 28 19:14 | P3 | Eightsleep | [Business Operations Associate (NY or SF)](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c) | New York City / San Francisco |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Distalmotion SA | [Commercial Operations Analyst (Central Or Eastern time zone)](https://apply.workable.com/j/5A16E8EE4A) | Remote, NC, United States (+3 more) |
 | Dec 23 00:59 | P3 | Dentons | [Global Client Assurance & Third Party Risk Analyst](https://apply.workable.com/j/560D8FBB45) | San José, San José Province, CR (+2 more) |
 | Dec 23 00:59 | P3 | Collinsongroup | [IT Risk Analyst](https://collinsongroup.wd103.myworkdayjobs.com/the_collinson_group_external/job/London/IT-Risk-Analyst_JR000655) | 2 Locations |
-| Dec 23 00:59 | P3 | BRC Group Inc. | [Marketing Generalist](https://apply.workable.com/j/88F582585F) | Georgetown, ON, Canada (+1 more) |
-| Dec 23 00:59 | P3 | Beneng | [People and Growth Specialist](https://beneng.bamboohr.com/careers/48) | Roseville, California |
