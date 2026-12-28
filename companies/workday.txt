@@ -823,7 +823,6 @@ belron|wd3|obrien_au
 belron|wd3|safelite_careers
 belron|wd3|spain_carglass_careers
 benchmarkeducation|wd501|ext
-benchmark|wd1|benchmark_careers
 benchmark|wd1|pgh_careers
 benchmark|wd1|riseuptown
 benchmark|wd1|skamania
