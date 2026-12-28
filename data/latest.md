@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 19:50 | P2 | JLL | [Consulting Summer 2027 Internship – Pleasanton, CA](https://jll.wd1.myworkdayjobs.com/jllcareers/job/San-Francisco-CA/Consulting-Summer-2027-Internship---Pleasanton--CA_REQ554692-1) | San Francisco, CA |
 | Dec 28 19:36 | P2 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO |
 | Dec 28 19:14 | P3 | Eightsleep | [Business Operations Associate (NY or SF)](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c) | New York City / San Francisco |
 | Dec 28 18:57 | P3 | BDX | [Finance Intern](https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-GA---Covington-BMD/Finance-Intern_R-563104) | USA GA - Covington BMD |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Collinsongroup | [IT Risk Analyst](https://collinsongroup.wd103.myworkdayjobs.com/the_collinson_group_external/job/London/IT-Risk-Analyst_JR000655) | 2 Locations |
 | Dec 23 00:59 | P3 | BRC Group Inc. | [Marketing Generalist](https://apply.workable.com/j/88F582585F) | Georgetown, ON, Canada (+1 more) |
 | Dec 23 00:59 | P3 | Beneng | [People and Growth Specialist](https://beneng.bamboohr.com/careers/48) | Roseville, California |
-| Dec 23 00:59 | P3 | BEMA3 Partners | [Business Operations Coordinator](https://apply.workable.com/j/C2E1DC9DD5) | Dallas, GA, United States |
