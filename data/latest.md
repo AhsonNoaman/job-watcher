@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 04:34 | P2 | super{set} Hive Community | [Podcast Operations & Audience Growth Intern](https://job-boards.greenhouse.io/superset/jobs/5520363008) | San Francisco, CA |
 | Dec 28 00:56 | P2 | Tacony | [Associate Product Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94) | Fenton, MO |
 | Dec 28 00:56 | P2 | Petmate | [Associate Product Manager - Consumer Goods](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) | Arlington, TX |
 | Dec 28 00:56 | P2 | Milwaukee Bucks | [Business Strategy & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) | Milwaukee, WI |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P2 | Falcomm | [Operations Intern](https://apply.workable.com/j/156AD9A12B) | Atlanta, GA, United States |
 | Dec 23 00:59 | P2 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Portland, OR, United States (+5 more) |
 | Dec 23 00:59 | P2 | Clean Power Alliance | [Marketing Operations Intern](https://apply.workable.com/j/C7FFF71FEA) | Los Angeles, CA, United States |
-| Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, New Products](https://apply.workable.com/j/758B8CE1EB) | San Francisco, CA, United States |
