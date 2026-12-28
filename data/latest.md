@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 16:01 | P2 | JLL | [IFM Project Management Summer 2027 Internship - New York, NY](https://jll.wd1.myworkdayjobs.com/jllcareers/job/New-York-NY/IFM-Project-Management-Summer-2027-Internship---New-York--NY_REQ555041) | New York, NY |
 | Dec 28 13:55 | P3 | Acehardware | [Logistics Planning Internship - Summer 2027, Full Time (Paid/12 Weeks)](https://acehardware.wd1.myworkdayjobs.com/external/job/IL---Oak-Brook/Logistics-Planning-Internship---Summer-2027--Full-Time--Paid-12-Weeks-_REQ-35445) | IL - Oak Brook |
 | Dec 28 11:02 | P3 | Bank of Montreal | [Business Analyst Co-op Intern - Summer 2027, 4 Months](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1) | Toronto, ON, Canada |
 | Dec 28 11:02 | P2 | Bank of Montreal | [Product and Strategy Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Toronto, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | American Income Life | [Entry Level Growth Management](https://apply.workable.com/j/34014F1E64) | Dallas, Texas, United States (+5 more) |
 | Dec 23 00:59 | P3 | Adverity | [Forward Deployed Strategist](https://apply.workable.com/j/32EC12688A) | New York, NY, United States |
 | Dec 23 00:59 | P3 | 900 Stewart Avenue Careers | [Digital Marketing Generalist (Paid Social & AI Video)](https://apply.workable.com/j/2D3C3857F2) | Garden City, NY, United States |
-| Dec 23 00:59 | P3 | Tarte Cosmetics | [Spring 2027 Retail Operations Internship](https://apply.workable.com/j/CE3C85E123) | New York, NY, United States |
