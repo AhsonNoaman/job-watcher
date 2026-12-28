@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 21:10 | P2 | Lactalis | [Category Management & Insights Intern](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) | Longueuil, QC, Canada |
+| Dec 28 21:10 | P2 | Lactalis | [Category Management and Data Analysis Intern - 8 months](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois)-Queb-J4G-2V2/1468422433/?ats=successfactors) | Longueuil, QC, Canada |
 | Dec 28 20:10 | P2 | PrizePicks | [Revenue Operations Specialist](https://prizepicks.com/position?gh_jid=8243999003) | Atlanta, GA preferred, Remote |
 | Dec 28 20:03 | P2 | AriensCo | [Product Management Intern](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) | Brillion, WI |
 | Dec 28 20:03 | P2 | Apex Tool Group | [Product Management Intern](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Hunt Valley, Cockeysville, MD |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Healthix | [People & Workplace Operations Generalist](https://apply.workable.com/j/BE031DCB81) | New York, NY, United States |
 | Dec 23 00:59 | P3 | GearUp2Success | [Growth and Performance Specialist](https://apply.workable.com/j/A0110414AD) | Dallas, TX, United States (+1 more) |
 | Dec 23 00:59 | P3 | Foresight Works Ltd | [Deployment Strategist](https://apply.workable.com/j/140A0ED73C) | New York, NY, United States |
-| Dec 23 00:59 | P3 | Distalmotion SA | [Commercial Operations Analyst (Central Or Eastern time zone)](https://apply.workable.com/j/5A16E8EE4A) | Remote, NC, United States (+3 more) |
-| Dec 23 00:59 | P3 | Dentons | [Global Client Assurance & Third Party Risk Analyst](https://apply.workable.com/j/560D8FBB45) | San José, San José Province, CR (+2 more) |
