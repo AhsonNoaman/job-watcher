@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 08:58 | P3 | Dedale Intelligence | [[Toronto] Investment & Strategy Analyst, Commercial Due Diligence](https://jobs.ashbyhq.com/dedale-intelligence/387d4fb3-eb91-4a76-b3db-5d065554ace4) | Toronto |
 | Dec 28 08:25 | P3 | Jobgether | [Operational Risk Analyst (Group Benefits and Retirement)](https://jobs.lever.co/jobgether/1e00324d-cc51-48bc-864e-8a4cfc15313d) | Pennsylvania |
 | Dec 28 04:34 | P2 | super{set} Hive Community | [Podcast Operations & Audience Growth Intern](https://job-boards.greenhouse.io/superset/jobs/5520363008) | San Francisco, CA |
 | Dec 28 00:56 | P2 | Tacony | [Associate Product Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94) | Fenton, MO |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P2 | Super Soccer Stars | [Sports Business Operations Intern](https://apply.workable.com/j/47426562C8) | West Hempstead, NY, United States |
 | Dec 23 00:59 | P2 | Move For Hunger | [Internship: Business Operations Team (rolling application window)](https://apply.workable.com/j/7C8D8AB69A) | Neptune City, NJ, United States |
 | Dec 23 00:59 | P2 | Falcomm | [Operations Intern](https://apply.workable.com/j/156AD9A12B) | Atlanta, GA, United States |
-| Dec 23 00:59 | P2 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Portland, OR, United States (+5 more) |
