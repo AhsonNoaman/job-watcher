@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 09:08 | P3 | CSWG | [IS Internship - Business Applications](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/Keene-NH/IS-Internship---Business-Applications_R-268961) | Keene, NH |
+| Dec 28 09:08 | P2 | CSWG | [National Project Management Office (NPMO) Intern- Summer 2027](https://cswg.wd1.myworkdayjobs.com/cs_careers/job/Keene-NH/National-Project-Management-Office--NPMO--Intern--Summer-2027_R-269081) | Keene, NH |
 | Dec 28 08:58 | P3 | Dedale Intelligence | [[Toronto] Investment & Strategy Analyst, Commercial Due Diligence](https://jobs.ashbyhq.com/dedale-intelligence/387d4fb3-eb91-4a76-b3db-5d065554ace4) | Toronto |
 | Dec 28 08:25 | P3 | Jobgether | [Operational Risk Analyst (Group Benefits and Retirement)](https://jobs.lever.co/jobgether/1e00324d-cc51-48bc-864e-8a4cfc15313d) | Pennsylvania |
 | Dec 28 04:34 | P2 | super{set} Hive Community | [Podcast Operations & Audience Growth Intern](https://job-boards.greenhouse.io/superset/jobs/5520363008) | San Francisco, CA |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P2 | YFC | [Capital Markets Lending Intern](https://yfc.bamboohr.com/careers/71) | Turlock, California |
 | Dec 23 00:59 | P2 | Thebrandguild | [Growth Fellow](https://thebrandguild.bamboohr.com/careers/280) | New York, New York |
 | Dec 23 00:59 | P2 | Super Soccer Stars | [Sports Business Operations Intern](https://apply.workable.com/j/47426562C8) | West Hempstead, NY, United States |
-| Dec 23 00:59 | P2 | Move For Hunger | [Internship: Business Operations Team (rolling application window)](https://apply.workable.com/j/7C8D8AB69A) | Neptune City, NJ, United States |
-| Dec 23 00:59 | P2 | Falcomm | [Operations Intern](https://apply.workable.com/j/156AD9A12B) | Atlanta, GA, United States |
