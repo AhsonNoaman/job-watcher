@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 19:36 | P2 | Trace3 | [Program Management Intern](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | Colorado Springs, CO |
 | Dec 28 19:14 | P3 | Eightsleep | [Business Operations Associate (NY or SF)](https://jobs.ashbyhq.com/eightsleep/2f5a8b12-155a-4208-9787-051782b8c79c) | New York City / San Francisco |
 | Dec 28 18:57 | P3 | BDX | [Finance Intern](https://bdx.wd1.myworkdayjobs.com/external_career_site_usa/job/USA-GA---Covington-BMD/Finance-Intern_R-563104) | USA GA - Covington BMD |
 | Dec 28 18:55 | P3 | SupplyCore | [Human Resource Generalist](https://apply.workable.com/j/5B38B6FB37) | Rockford, IL, US |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | BRC Group Inc. | [Marketing Generalist](https://apply.workable.com/j/88F582585F) | Georgetown, ON, Canada (+1 more) |
 | Dec 23 00:59 | P3 | Beneng | [People and Growth Specialist](https://beneng.bamboohr.com/careers/48) | Roseville, California |
 | Dec 23 00:59 | P3 | BEMA3 Partners | [Business Operations Coordinator](https://apply.workable.com/j/C2E1DC9DD5) | Dallas, GA, United States |
-| Dec 23 00:59 | P3 | Banburycrossroads | [Elementary Generalist (Grade One)](https://banburycrossroads.bamboohr.com/careers/50) | Calgary, Alberta |
