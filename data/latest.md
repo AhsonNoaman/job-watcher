@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 28 00:56 | P2 | Tacony | [Associate Product Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94) | Fenton, MO |
+| Dec 28 00:56 | P2 | Petmate | [Associate Product Manager - Consumer Goods](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) | Arlington, TX |
+| Dec 28 00:56 | P2 | Milwaukee Bucks | [Business Strategy & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) | Milwaukee, WI |
 | Dec 28 00:51 | P3 | Elkay | [Sales Leadership Rotational Program - Northeast USA](https://elkay.wd1.myworkdayjobs.com/elkay_external/job/FieldRemote/Sales-Leadership-Rotational-Program---Northeast-USA_REQ-019675) | Field/Remote |
 | Dec 28 00:51 | P3 | Elkay | [Indirect Procurement Intern](https://elkay.wd1.myworkdayjobs.com/elkay_external/job/Milwaukee-WI/Indirect-Procurement-Intern_REQ-020430) | Milwaukee, WI |
 | Dec 28 00:51 | P2 | Wellsky | [Associate Product Manager - Post-Acute EHR](https://wellsky.wd1.myworkdayjobs.com/wellskycareers/job/Overland-Park-KS/Associate-Solution-Manager---Revenue-Cycle-Management_JR5251) | Overland Park, KS |
@@ -199,6 +202,3 @@
 | Dec 23 00:59 | P2 | EC Electric | [Assistant Project Manager Internship](https://apply.workable.com/j/46CB37C0AD) | Portland, OR, United States (+5 more) |
 | Dec 23 00:59 | P2 | Clean Power Alliance | [Marketing Operations Intern](https://apply.workable.com/j/C7FFF71FEA) | Los Angeles, CA, United States |
 | Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, New Products](https://apply.workable.com/j/758B8CE1EB) | San Francisco, CA, United States |
-| Dec 23 00:59 | P2 | Best Friend Finance | [Associate Product Manager, Core Experience](https://apply.workable.com/j/E65A168CB6) | San Francisco, CA, United States |
-| Dec 23 00:59 | P2 | AlphaX | [Apprenticeship Program Manager - New Jersey](https://apply.workable.com/j/0009616164) | Remote, United States |
-| Dec 23 00:59 | P2 | Tarte Cosmetics | [Spring 2027 Product Development Internship](https://apply.workable.com/j/EE4FD02D52) | New York, NY, United States |
