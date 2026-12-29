@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 23:12 | P3 | Cowboyspace | [Supply Chain Intern](https://jobs.ashbyhq.com/cowboyspace/25fc1ea3-4811-4a81-9c31-57b2ed2652d3) | Kent, Washington |
 | Dec 29 22:56 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294030) | McAllen, TX, United States |
 | Dec 29 22:56 | P3 | The Wonderful Company | [2026 & 2027 GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294309) | McAllen, TX, United States |
 | Dec 29 21:18 | P3 | AlphaSense | [Associate Product Manager - Broker & Market Research](https://job-boards.greenhouse.io/alphasense/jobs/8985493002) | New York, New York, United States |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | DAYBREAKER | [Partnerships Intern (EA & Account Management)](https://apply.workable.com/j/7B85FDDE83) | Brooklyn, NY, United States |
 | Dec 23 00:59 | P3 | Workana | [Business Operations Analyst](https://apply.workable.com/j/49BB1E63DE) | Remote, CR (+5 more) |
 | Dec 23 00:59 | P3 | Weekday AI | [Generalist (Canada)](https://apply.workable.com/j/60CCCB206F) | Remote, Canada |
-| Dec 23 00:59 | P3 | Weekday AI | [Business Operations Specialist, AI Expert](https://apply.workable.com/j/2B2FF1A4A9) | Remote, United States |
