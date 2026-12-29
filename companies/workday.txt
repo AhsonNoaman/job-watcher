@@ -1046,7 +1046,6 @@ bydeluxe|wd5|deluxe_external
 byuhi|wd1|byu_h
 byuhi|wd1|byu_h_s
 byu|wd1|byu-careers
-byu|wd1|efy-employment
 byu|wd1|faculty-careers
 bzam|wd1|bzamcareers
 caa|wd1|campus

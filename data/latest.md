@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 16:30 | P3 | OMERS | [Data Analyst Intern - Capital Market Finance](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | Toronto, ON, Canada |
+| Dec 29 16:30 | P2 | OMERS | [Investment Data Operations Analyst Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | Toronto, ON, Canada |
 | Dec 29 16:21 | P2 | ACDS | [Part-Time AI Operations Intern](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) | Lowell, AR |
 | Dec 29 16:00 | P1 | Salesforce | [Summer 2027 Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1) | 2 Locations |
 | Dec 29 15:05 | P3 | phData | [Forward Deployed Strategist](https://www.phdata.io/jobs?gh_jid=8506584) | US - Remote |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Pavago | [Content & Growth Marketing Specialist](https://apply.workable.com/j/CB0ADD3269) | Remote, PK |
 | Dec 23 00:59 | P3 | Pavago | [Business Operations Coordinator](https://apply.workable.com/j/A7BF3600E3) | Remote, BZ |
 | Dec 23 00:59 | P3 | PASHA Financial | [Associate (Portfolio Strategy and Investments)](https://apply.workable.com/j/901E555234) | Baku, AZ |
-| Dec 23 00:59 | P3 | Parallelz | [Founder's Office: Strategy & AI Operations](https://apply.workable.com/j/5735EE935C) | Toronto, ON, Canada |
-| Dec 23 00:59 | P3 | Panthera Grid Partners, LLC | [Strategy & Planning Analyst](https://apply.workable.com/j/B5C4BC2DF8) | Houston, TX, United States |
