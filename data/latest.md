@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 00:34 | P2 | Expeditors | [Business Operations Intern](https://jobs.smartrecruiters.com/expeditors/744000169182789) | Hawthorne, CA, United States |
 | Dec 29 00:33 | P3 | Sentryinsurance | [IT Product Analyst (Hybrid Work Model)](https://sentryinsurance.wd1.myworkdayjobs.com/sentrycareers/job/Nashville-Office/IT-Product-Analyst--Hybrid-Work-Model-_JR-143510-1) | 3 Locations |
 | Dec 29 00:33 | P3 | DOW | [2026-2027 Canada Operations Co-op – SPRING POSTING](https://dow.wd1.myworkdayjobs.com/externalcareers/job/Fort-Saskatchewan-AB-CAN/XMLNAME-2026-2027-Canada-Operations-Co-op---SPRING-POSTING_R2070488) | 2 Locations |
 | Dec 29 00:32 | P2 | Oath | [Marketing & Growth Intern](https://apply.workable.com/j/6D9F1D1DB3) | New York, NY, US |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Innovative Rocket Technologies Inc. | [Investor Relations & Corporate Strategy Associate](https://apply.workable.com/j/7AC5D7D99C) | Hauppauge, NY, United States |
 | Dec 23 00:59 | P3 | Huzzle | [Technical SEO Specialist (Growth Marketing & UX Focus)](https://apply.workable.com/j/C64CAF9B4B) | Remote, GE (+5 more) |
 | Dec 23 00:59 | P3 | Hire Digital | [Growth Strategist (Freelance, Remote)](https://apply.workable.com/j/42DD4E17BE) | Vancouver, BC, Canada (+5 more) |
-| Dec 23 00:59 | P3 | Hire Digital | [Freelance Growth Marketing Strategist](https://apply.workable.com/j/8A19340134) | Westport, CT, United States |
