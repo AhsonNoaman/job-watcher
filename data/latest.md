@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 16:00 | P1 | Salesforce | [Summer 2027 Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1) | 2 Locations |
 | Dec 29 15:05 | P3 | phData | [Forward Deployed Strategist](https://www.phdata.io/jobs?gh_jid=8506584) | US - Remote |
 | Dec 29 09:43 | P2 | SPGI | [2027 Summer Intern - Product (IMPACT)](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-1) | US - TX - HOUSTON |
 | Dec 29 05:04 | P3 | Kramp | [Product Analyst (business analyst) - Supply Chain & Operations](https://kramp.wd502.myworkdayjobs.com/krampcareers/job/Varsseveld-NL/Product-Analyst--business-analyst----Supply-Chain---Operations_REQ0015599) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Parallelz | [Founder's Office: Strategy & AI Operations](https://apply.workable.com/j/5735EE935C) | Toronto, ON, Canada |
 | Dec 23 00:59 | P3 | Panthera Grid Partners, LLC | [Strategy & Planning Analyst](https://apply.workable.com/j/B5C4BC2DF8) | Houston, TX, United States |
 | Dec 23 00:59 | P3 | OneIMS Group | [Sandler-Trained Growth Strategist](https://apply.workable.com/j/DCF2ADEE60) | San Pedro Sula, HN |
-| Dec 23 00:59 | P3 | Oceans | [Business Operations Specialist](https://apply.workable.com/j/DC95637FF6) | Remote, LK |
