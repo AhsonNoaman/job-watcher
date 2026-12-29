@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 22:56 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294030) | McAllen, TX, United States |
+| Dec 29 22:56 | P3 | The Wonderful Company | [2026 & 2027 GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294309) | McAllen, TX, United States |
 | Dec 29 21:18 | P3 | AlphaSense | [Associate Product Manager - Broker & Market Research](https://job-boards.greenhouse.io/alphasense/jobs/8985493002) | New York, New York, United States |
 | Dec 29 21:14 | P1 | Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | 3 Locations |
 | Dec 29 21:04 | P2 | Quickenloans | [Counterparty Risk Management Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Counterparty-Risk-Management-Intern---Summer-2027_R-085691) | Detroit, MI |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Workana | [Business Operations Analyst](https://apply.workable.com/j/49BB1E63DE) | Remote, CR (+5 more) |
 | Dec 23 00:59 | P3 | Weekday AI | [Generalist (Canada)](https://apply.workable.com/j/60CCCB206F) | Remote, Canada |
 | Dec 23 00:59 | P3 | Weekday AI | [Business Operations Specialist, AI Expert](https://apply.workable.com/j/2B2FF1A4A9) | Remote, United States |
-| Dec 23 00:59 | P3 | Valsoft Corporation | [Partnership & Growth Associate](https://apply.workable.com/j/73A76CFD11) | Remote, BC, Canada (+2 more) |
-| Dec 23 00:59 | P3 | StradIT | [Risk Analyst](https://apply.workable.com/j/C197DDA894) | Tampa, FL, United States |
