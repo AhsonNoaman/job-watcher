@@ -4545,7 +4545,6 @@ ovationhealthcare|wd5|ovationhealthcare
 ovative|wd12|ovative
 overlakemedicalcenter|wd5|overlake_external_career_site
 overstock|wd5|bedbathandbeyond_careers
-overstock|wd5|overstock_careers
 ovintiv|wd3|ovintivcareers
 owensborohealth|wd1|owensborohealth
 owensborohealth|wd1|student
