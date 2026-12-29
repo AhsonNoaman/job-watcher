@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 02:48 | P3 | Albanymed | [Administrative Coordinator - Project Specialist System Payer Strategy and Contracting](https://albanymed.wd5.myworkdayjobs.com/albany_med/job/1275-Broadway-Albany-NY-12204/Administrative-Coordinator-Project-Specialist---System-and-Payer-Contracting_72644-1) | 1275 Broadway Albany, NY 12204 |
+| Dec 29 02:46 | P3 | General Atomics | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) | Tyngsborough, MA |
+| Dec 29 02:46 | P2 | Progress Rail | [Product Management Intern - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | La Grange, IL |
 | Dec 29 00:50 | P3 | New Energy Nexus | [Growth Associate](https://apply.workable.com/j/CFD9CA7A87) | Remote, Federal Territory of Kuala Lumpu (+5 more) |
 | Dec 29 00:50 | P2 | WSC | [Environmental Project Management Intern](https://wsc.wd1.myworkdayjobs.com/eoc/job/San-Luis-Obispo-California/Environmental-Project-Management-Intern_JR125762) | San Luis Obispo, California |
 | Dec 29 00:34 | P2 | Expeditors | [Business Operations Intern](https://jobs.smartrecruiters.com/expeditors/744000169182789) | Hawthorne, CA, United States |
@@ -199,6 +202,3 @@
 | Dec 23 00:59 | P3 | NoGigiddy | [Growth Marketing Specialist](https://apply.workable.com/j/15A5BF0A72) | Bakersfield, CA, United States (+5 more) |
 | Dec 23 00:59 | P3 | Mindex | [Business Operations Analyst - Onsite](https://apply.workable.com/j/560E41D30D) | West Palm Beach, FL, United States |
 | Dec 23 00:59 | P3 | Lovingly | [For the Generalist Who has been told to Pick a Lane](https://apply.workable.com/j/075ADF9303) | Hopewell Junction, NY, United States |
-| Dec 23 00:59 | P3 | Lawyer.com | [Growth Marketing Specialist / Email Marketing, Campaigns & Strategy](https://apply.workable.com/j/74A0F63A1F) | Basking Ridge, NJ, United States |
-| Dec 23 00:59 | P3 | LAGO | [Growth Marketing Specialist / Talent Marketplace](https://apply.workable.com/j/8D023BACA9) | Remote, MK (+5 more) |
-| Dec 23 00:59 | P3 | Innovative Rocket Technologies Inc. | [Investor Relations & Corporate Strategy Associate](https://apply.workable.com/j/7AC5D7D99C) | Hauppauge, NY, United States |
