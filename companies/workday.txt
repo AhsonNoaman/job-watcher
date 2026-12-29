@@ -5214,7 +5214,6 @@ sanger|wd3|wellcomesangerinstitute
 sanimax|wd3|sanimaxext
 sanmanuel|wd1|san_manuel
 sanmanuel|wd1|smghanevada
-sanofi|wd3|opellacareers
 sanofi|wd3|sanoficareers
 sanofi|wd3|studentprograms
 sanoma|wd3|sanoma_learning
