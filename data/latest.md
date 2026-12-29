@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 16:21 | P2 | ACDS | [Part-Time AI Operations Intern](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) | Lowell, AR |
 | Dec 29 16:00 | P1 | Salesforce | [Summer 2027 Intern - Product Management](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1) | 2 Locations |
 | Dec 29 15:05 | P3 | phData | [Forward Deployed Strategist](https://www.phdata.io/jobs?gh_jid=8506584) | US - Remote |
 | Dec 29 09:43 | P2 | SPGI | [2027 Summer Intern - Product (IMPACT)](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-1) | US - TX - HOUSTON |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | PASHA Financial | [Associate (Portfolio Strategy and Investments)](https://apply.workable.com/j/901E555234) | Baku, AZ |
 | Dec 23 00:59 | P3 | Parallelz | [Founder's Office: Strategy & AI Operations](https://apply.workable.com/j/5735EE935C) | Toronto, ON, Canada |
 | Dec 23 00:59 | P3 | Panthera Grid Partners, LLC | [Strategy & Planning Analyst](https://apply.workable.com/j/B5C4BC2DF8) | Houston, TX, United States |
-| Dec 23 00:59 | P3 | OneIMS Group | [Sandler-Trained Growth Strategist](https://apply.workable.com/j/DCF2ADEE60) | San Pedro Sula, HN |
