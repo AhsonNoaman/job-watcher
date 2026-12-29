@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 17:38 | P3 | Washington Nationals | [Junior Analyst - Game Strategy](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) | Washington, DC |
+| Dec 29 17:38 | P2 | Bank of Montreal | [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Toronto, ON, Canada |
 | Dec 29 16:46 | P3 | Waverly Advisors, LLC | [Private Market Operations Associate](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4571402009) | Atlanta, GA |
 | Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - New York](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572) | US - NY NYC - 55 WATER ST |
 | Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - Houston](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574) | US - TX - HOUSTON |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Rockstar | [Business Operations Coordinator](https://apply.workable.com/j/35EE864A38) | Remote, United States |
 | Dec 23 00:59 | P3 | Rendever | [Implementation Support Specialist - Special Projects](https://apply.workable.com/j/487713BC75) | Remote, MA, United States (+4 more) |
 | Dec 23 00:59 | P3 | Raydar | [Forward Deployed Strategist](https://apply.workable.com/j/9E0B7DFA6B) | San Francisco, CA, United States |
-| Dec 23 00:59 | P3 | Raydar | [Associate Deployment Strategist](https://apply.workable.com/j/D55E77ED50) | New York, NY, United States |
-| Dec 23 00:59 | P3 | Perry Homes | [Insurance & Risk Analyst](https://apply.workable.com/j/1534520870) | Houston, TX, United States |
