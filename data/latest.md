@@ -2,6 +2,9 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - New York](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572) | US - NY NYC - 55 WATER ST |
+| Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - Houston](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574) | US - TX - HOUSTON |
+| Dec 29 16:34 | P2 | SPGI | [2027 Summer Intern - Consulting (IMPACT) - Houston](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566) | US - TX - HOUSTON |
 | Dec 29 16:30 | P3 | OMERS | [Data Analyst Intern - Capital Market Finance](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | Toronto, ON, Canada |
 | Dec 29 16:30 | P2 | OMERS | [Investment Data Operations Analyst Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | Toronto, ON, Canada |
 | Dec 29 16:21 | P2 | ACDS | [Part-Time AI Operations Intern](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) | Lowell, AR |
@@ -199,6 +202,3 @@
 | Dec 23 00:59 | P3 | Raydar | [Associate Deployment Strategist](https://apply.workable.com/j/D55E77ED50) | New York, NY, United States |
 | Dec 23 00:59 | P3 | Perry Homes | [Insurance & Risk Analyst](https://apply.workable.com/j/1534520870) | Houston, TX, United States |
 | Dec 23 00:59 | P3 | Pavago | [Risk Analyst](https://apply.workable.com/j/FE0BFAE8C5) | Remote, United States |
-| Dec 23 00:59 | P3 | Pavago | [Content & Growth Marketing Specialist](https://apply.workable.com/j/CB0ADD3269) | Remote, PK |
-| Dec 23 00:59 | P3 | Pavago | [Business Operations Coordinator](https://apply.workable.com/j/A7BF3600E3) | Remote, BZ |
-| Dec 23 00:59 | P3 | PASHA Financial | [Associate (Portfolio Strategy and Investments)](https://apply.workable.com/j/901E555234) | Baku, AZ |
