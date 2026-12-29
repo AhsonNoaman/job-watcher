@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 20:48 | P3 | Cardless | [Business Operations Associate, Office of the CEO](https://jobs.ashbyhq.com/cardless/37244b00-9779-4636-971a-8a2236dbc267) | San Francisco |
 | Dec 29 17:58 | P3 | Smartleaf | [Systems Administrator Generalist](https://jobs.ashbyhq.com/smartleaf/9f48c940-97f3-4446-aae6-6f5ad3e4e25f) | Boston |
 | Dec 29 17:38 | P3 | Washington Nationals | [Junior Analyst - Game Strategy](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) | Washington, DC |
 | Dec 29 17:38 | P2 | Bank of Montreal | [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Toronto, ON, Canada |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Rockstar | [Product Operations Analyst](https://apply.workable.com/j/5706153822) | San Francisco, CA, United States |
 | Dec 23 00:59 | P3 | Rockstar | [GTM Associate](https://apply.workable.com/j/927F3377D7) | New York, NY, United States |
 | Dec 23 00:59 | P3 | Rockstar | [Business Operations Coordinator](https://apply.workable.com/j/35EE864A38) | Remote, United States |
-| Dec 23 00:59 | P3 | Rendever | [Implementation Support Specialist - Special Projects](https://apply.workable.com/j/487713BC75) | Remote, MA, United States (+4 more) |
