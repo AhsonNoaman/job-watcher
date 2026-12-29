@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 21:18 | P3 | AlphaSense | [Associate Product Manager - Broker & Market Research](https://job-boards.greenhouse.io/alphasense/jobs/8985493002) | New York, New York, United States |
+| Dec 29 21:14 | P1 | Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | 3 Locations |
 | Dec 29 21:04 | P2 | Quickenloans | [Counterparty Risk Management Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Counterparty-Risk-Management-Intern---Summer-2027_R-085691) | Detroit, MI |
 | Dec 29 20:48 | P3 | Cardless | [Business Operations Associate, Office of the CEO](https://jobs.ashbyhq.com/cardless/37244b00-9779-4636-971a-8a2236dbc267) | San Francisco |
 | Dec 29 17:58 | P3 | Smartleaf | [Systems Administrator Generalist](https://jobs.ashbyhq.com/smartleaf/9f48c940-97f3-4446-aae6-6f5ad3e4e25f) | Boston |
@@ -200,5 +202,3 @@
 | Dec 23 00:59 | P3 | Weekday AI | [Business Operations Specialist, AI Expert](https://apply.workable.com/j/2B2FF1A4A9) | Remote, United States |
 | Dec 23 00:59 | P3 | Valsoft Corporation | [Partnership & Growth Associate](https://apply.workable.com/j/73A76CFD11) | Remote, BC, Canada (+2 more) |
 | Dec 23 00:59 | P3 | StradIT | [Risk Analyst](https://apply.workable.com/j/C197DDA894) | Tampa, FL, United States |
-| Dec 23 00:59 | P3 | Rockstar | [Product Operations Analyst](https://apply.workable.com/j/5706153822) | San Francisco, CA, United States |
-| Dec 23 00:59 | P3 | Rockstar | [GTM Associate](https://apply.workable.com/j/927F3377D7) | New York, NY, United States |
