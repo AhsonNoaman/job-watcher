@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 16:46 | P3 | Waverly Advisors, LLC | [Private Market Operations Associate](https://job-boards.greenhouse.io/waverlyadvisorsllc/jobs/4571402009) | Atlanta, GA |
 | Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - New York](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572) | US - NY NYC - 55 WATER ST |
 | Dec 29 16:34 | P3 | SPGI | [S&P Global Energy Summer Intern - (Commercial and CX team) - Houston](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574) | US - TX - HOUSTON |
 | Dec 29 16:34 | P2 | SPGI | [2027 Summer Intern - Consulting (IMPACT) - Houston](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566) | US - TX - HOUSTON |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | Raydar | [Forward Deployed Strategist](https://apply.workable.com/j/9E0B7DFA6B) | San Francisco, CA, United States |
 | Dec 23 00:59 | P3 | Raydar | [Associate Deployment Strategist](https://apply.workable.com/j/D55E77ED50) | New York, NY, United States |
 | Dec 23 00:59 | P3 | Perry Homes | [Insurance & Risk Analyst](https://apply.workable.com/j/1534520870) | Houston, TX, United States |
-| Dec 23 00:59 | P3 | Pavago | [Risk Analyst](https://apply.workable.com/j/FE0BFAE8C5) | Remote, United States |
