@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 29 09:43 | P2 | SPGI | [2027 Summer Intern - Product (IMPACT)](https://spgi.wd5.myworkdayjobs.com/spgi_internal/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-1) | US - TX - HOUSTON |
 | Dec 29 05:04 | P3 | Kramp | [Product Analyst (business analyst) - Supply Chain & Operations](https://kramp.wd502.myworkdayjobs.com/krampcareers/job/Varsseveld-NL/Product-Analyst--business-analyst----Supply-Chain---Operations_REQ0015599) | 2 Locations |
 | Dec 29 02:48 | P3 | Albanymed | [Administrative Coordinator - Project Specialist System Payer Strategy and Contracting](https://albanymed.wd5.myworkdayjobs.com/albany_med/job/1275-Broadway-Albany-NY-12204/Administrative-Coordinator-Project-Specialist---System-and-Payer-Contracting_72644-1) | 1275 Broadway Albany, NY 12204 |
 | Dec 29 02:46 | P3 | General Atomics | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) | Tyngsborough, MA |
@@ -201,4 +202,3 @@
 | Dec 23 00:59 | P3 | OneIMS Group | [Sandler-Trained Growth Strategist](https://apply.workable.com/j/DCF2ADEE60) | San Pedro Sula, HN |
 | Dec 23 00:59 | P3 | Oceans | [Business Operations Specialist](https://apply.workable.com/j/DC95637FF6) | Remote, LK |
 | Dec 23 00:59 | P3 | NoGigiddy | [Growth Marketing Specialist](https://apply.workable.com/j/15A5BF0A72) | Bakersfield, CA, United States (+5 more) |
-| Dec 23 00:59 | P3 | Mindex | [Business Operations Analyst - Onsite](https://apply.workable.com/j/560E41D30D) | West Palm Beach, FL, United States |
