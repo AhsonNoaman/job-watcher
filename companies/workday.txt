@@ -5371,7 +5371,6 @@ silvercross|wd5|silvercrosscareers
 simcorp|wd3|simcorp_jobs
 simcorp|wd3|simcorp_private
 simedarby|wd3|simecareersite
-simedarby|wd3|simedarbycareersite
 simedarby|wd3|simemotorsaustraliacareersite
 simmonsbank|wd5|simmonscareers
 simmons|wd1|simmons-careers
