@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 18:26 | P3 | Roche | [2027 Summer Intern - Public Affairs & Access: Issue Advocacy & Alliances](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/Washington-DC/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Issue-Advocacy---Alliances_202612-131326) | Washington DC |
+| Dec 30 18:26 | P2 | Roche | [2027 Summer Intern - Public Affairs & Access: Contract Strategy Implementation](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Contract-Strategy-Implementation_202612-131953-1) | South San Francisco |
 | Dec 30 17:57 | P3 | Fullscript | [Practice Growth Specialist](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d) | Ottawa, ON / Toronto, ON / Vancouver, BC / Calgary |
 | Dec 30 17:54 | P2 | UMB | [Capital Markets Sales Intern](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Capital-Markets-Sales-Intern_R-9927) | Kansas City MO |
 | Dec 30 17:49 | P2 | Muon Space | [Product Management Intern-Information Systems (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | San Jose, CA |
@@ -200,5 +202,3 @@
 | Dec 23 20:22 | P3 | Standardsubsea | [Growth Associate](https://jobs.ashbyhq.com/standardsubsea/6cf89138-4bb8-4349-9d58-c8bfb1640ab0) | El Segundo, CA |
 | Dec 23 20:22 | P3 | Standardsubsea | [Growth Analyst](https://jobs.ashbyhq.com/standardsubsea/a1d1504c-34b3-4348-af2e-9b8e1fc32c40) | El Segundo, CA |
 | Dec 23 19:46 | P3 | BDO Canada | [Business Analyst New Grad - Data & Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
-| Dec 23 19:46 | P2 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
-| Dec 23 19:46 | P2 | TE Connectivity | [Product Management Intern](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) | Middletown, PA |
