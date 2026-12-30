@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 20:40 | P3 | Lansing Board of Water & Light | [Data Analyst 1 - Strategic Planning](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591) | Lansing, MI |
+| Dec 30 20:42 | P2 | Granite | [Strategy and Corporate Development Intern](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Corporate-Development--M-A--Intern_R0000008547) | Watsonville, California |
 | Dec 30 18:57 | P1 | Rocket Lab Corporation | [Spacecraft Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) | Littleton, CO |
 | Dec 30 18:40 | P3 | Accenture Federal Services | [Business Operations Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4739189006?gh_jid=4739189006) | Hill AFB, UT |
 | Dec 30 18:35 | P3 | Commure | [Associate, Autocoding Growth Operations](https://jobs.ashbyhq.com/Commure/10e8f6ef-1c57-48ff-8c60-329d29933fc1) | Mountain View, CA |
@@ -200,5 +202,3 @@
 | Dec 23 21:30 | P2 | DFO Referrals | [Media Asset Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) | New York City, NY |
 | Dec 23 21:30 | P2 | DFO Referrals | [Marine Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) | New York City, NY |
 | Dec 23 21:22 | P2 | Jbhunt | [Operations Intern Summer 2027](https://jbhunt.wd501.myworkdayjobs.com/careers/job/Danville-AR---East-8th-Street/Operations-Intern-Summer-2027_00648469) | 2 Locations |
-| Dec 23 21:00 | P3 | Philadelphia Phillies - Baseball Operations | [Data Operations Specialist, Baseball Strategy](https://job-boards.greenhouse.io/philliesbaseballoperations/jobs/8242708003) | Philadelphia, PA |
-| Dec 23 21:00 | P3 | Path Robotics | [Supply Chain Generalist - HYPR](https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002) | Columbus, Ohio |
