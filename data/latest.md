@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 04:49 | P3 | Fernstone | [Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/04aec27e-888e-47e5-b23f-a1b3da541b02) | New York City |
 | Dec 30 00:50 | P3 | Zekelman | [Intern, Finance and Analytics](https://zekelman.wd12.myworkdayjobs.com/careers/job/Cambridge-OH/Intern--Finance-and-Analytics_JR002784) | Cambridge, OH |
 | Dec 30 00:50 | P3 | Zekelman | [Intern, Business Intelligence](https://zekelman.wd12.myworkdayjobs.com/careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) | 2 Locations |
 | Dec 30 00:50 | P3 | Marmon | [Finance Systems & Accounts Payable Automation Intern](https://marmon.wd501.myworkdayjobs.com/marmon_internships/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372-2) | Saddle Brook, NJ |
@@ -201,4 +202,3 @@
 | Dec 23 16:52 | P3 | AERO | [2027 Space Domain Awareness Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183) | 2 Locations |
 | Dec 23 16:52 | P3 | AERO | [2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411) | 2 Locations |
 | Dec 23 16:24 | P3 | Firstpremier | [PREMIER Finance Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Finance-Internship_R-538-1) | Sioux Falls, SD |
-| Dec 23 16:23 | P3 | tarte cosmetics | [Summer 2027 Logistics Internship](https://apply.workable.com/j/5B8D74A0EA) | New York, NY, US |
