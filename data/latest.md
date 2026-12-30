@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 21:47 | P3 | Lvs1 | [Product Analyst](https://jobs.lever.co/lvs1/d0d90e66-882a-43c0-a7a6-643b21c9a4e3) | Calgary / Toronto / Vancouver / Edmonton |
 | Dec 30 21:34 | P2 | DFO Referrals | [Global Real Estate Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6307979004) | Westport, CT |
 | Dec 30 20:40 | P3 | Lansing Board of Water & Light | [Data Analyst 1 - Strategic Planning](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591) | Lansing, MI |
 | Dec 30 20:42 | P2 | Granite | [Strategy and Corporate Development Intern](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Corporate-Development--M-A--Intern_R0000008547) | Watsonville, California |
@@ -201,4 +202,3 @@
 | Dec 23 21:30 | P2 | OceanX | [Media Asset Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301915004) | New York City, NY |
 | Dec 23 21:30 | P2 | OceanX | [Marine Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301896004) | New York City, NY |
 | Dec 23 21:30 | P2 | DFO Referrals | [Media Asset Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301916004) | New York City, NY |
-| Dec 23 21:30 | P2 | DFO Referrals | [Marine Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301897004) | New York City, NY |
