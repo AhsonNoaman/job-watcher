@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 17:17 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/D7818EB5A2) | San Francisco, CA, US |
+| Dec 30 17:16 | P3 | Bank of Montreal | [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | Toronto, ON, Canada |
 | Dec 30 16:47 | P3 | Carmax | [Business Operations Associate, Auction Services](https://carmax.wd1.myworkdayjobs.com/external/job/TX---San-Marcos/Business-Operations-Associate--Auction-Services_JR-178683-1) | TX - San Marcos |
 | Dec 30 16:41 | P2 | AEG Worldwide | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002) | Los Angeles, CA |
 | Dec 30 16:33 | P2 | AXS | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/axs/jobs/8971826002) | Los Angeles, CA |
@@ -200,5 +202,3 @@
 | Dec 23 19:36 | P3 | GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote |
 | Dec 23 19:33 | P2 | Crusoe | [FP&A Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) | San Francisco, CA - US |
 | Dec 23 18:39 | P3 | Aretum | [Cyber Program Strategy and Governance Analyst](https://apply.workable.com/j/1252F8C3A8) | Arlington, VA, US |
-| Dec 23 18:20 | P3 | OceanX | [Partnerships Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301298004) | New York City, NY |
-| Dec 23 18:20 | P2 | OceanX | [Office of the CEO Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | New York City, NY |
