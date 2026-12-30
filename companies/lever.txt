@@ -612,7 +612,6 @@ gagezero
 galatea-associates
 galepartners
 galvanick
-gate
 gatorbio
 gauntlet
 gausslabs

@@ -2,6 +2,31 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 00:50 | P3 | Zekelman | [Intern, Finance and Analytics](https://zekelman.wd12.myworkdayjobs.com/careers/job/Cambridge-OH/Intern--Finance-and-Analytics_JR002784) | Cambridge, OH |
+| Dec 30 00:50 | P3 | Zekelman | [Intern, Business Intelligence](https://zekelman.wd12.myworkdayjobs.com/careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) | 2 Locations |
+| Dec 30 00:50 | P3 | Marmon | [Finance Systems & Accounts Payable Automation Intern](https://marmon.wd501.myworkdayjobs.com/marmon_internships/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372-2) | Saddle Brook, NJ |
+| Dec 30 00:50 | P3 | Andersen | [Supply Chain Intern](https://andersen.wd12.myworkdayjobs.com/andersen_external_career_site/job/Bayport-MN/Supply-Chain-Intern_R-8114) | Bayport, MN |
+| Dec 30 00:50 | P3 | Tapestry | [Allocator, Coachtopia, Special Projects/Small Departments](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/New-York-New-York-USA-Corporate-Headquarters/Allocator--Coachtopia--Special-Projects-Small-Departments_JR7450) | New York, New York, USA (Corporate Headquarters) |
+| Dec 30 00:50 | P3 | Syneoshealth | [Product Operation - Technical Analyst](https://syneoshealth.wd12.myworkdayjobs.com/syneos_health_external_site/job/IND-Hyderabad-Hybrid/Product-Operation---Technical-Analyst_25111312-1) | 4 Locations |
+| Dec 30 00:50 | P3 | MSK | [Associate, Investment Strategy](https://msk.wd108.myworkdayjobs.com/mskcc_careers_primary/job/New-York-NY/Associate--Investment-Strategy_99830) | New York, NY |
+| Dec 30 00:50 | P3 | Kissusa | [Associate, Product Sourcing & Strategic Planning](https://kissusa.wd12.myworkdayjobs.com/kiss_careers_external/job/USA-NY-Port-Washington-HQ/Associate--Product-Development---Management_R4337) | USA, NY, Port Washington, HQ |
+| Dec 30 00:50 | P3 | Independencepetgroup | [Insurance Product Analyst](https://independencepetgroup.wd12.myworkdayjobs.com/careers/job/Remote-USA/Product-Analyst_JR102380-1) | Remote USA |
+| Dec 30 00:50 | P3 | Bizzell Group | [Business Development and Strategic Affairs Associate](https://recruiting.paylocity.com/recruiting/Jobs/Details/4759686) | Hyattsville, MD |
+| Dec 30 00:50 | P3 | Augeo Affinity Marketing | [Revenue Operations Specialist](https://recruiting.paylocity.com/recruiting/Jobs/Details/4759047) | St. Paul, MN |
+| Dec 30 00:50 | P3 | Acushnetgolf | [KJUS / People and Business Operations Specialist](https://acushnetgolf.wd12.myworkdayjobs.com/acu/job/Boulder-Colorado-United-States-of-America/KJUS---People-and-Business-Operations-Specialist_Req102031) | Boulder, Colorado, United States of America |
+| Dec 30 00:50 | P3 | Tapestry | [Summer Finance Internship](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Finance-Internship_JR20962) | New York, New York, USA (Corporate Headquarters) |
+| Dec 30 00:50 | P3 | Rehlko | [Supply Chain, Purchasing & Procurement Intern 2027](https://rehlko.wd12.myworkdayjobs.com/reh/job/SheboyganWI/XMLNAME-2026-Rehlko-Sales-Intern_R02000) | 2 Locations |
+| Dec 30 00:50 | P3 | Rehlko | [Supply Chain Intern 2027](https://rehlko.wd12.myworkdayjobs.com/reh/job/SheboyganWI/Supply-Chain-Intern-2027_R05222) | Sheboygan,WI |
+| Dec 30 00:50 | P2 | Walbecgroup | [Project Manager Internship](https://walbecgroup.wd501.myworkdayjobs.com/walbecgroupfield/job/Waukesha-WI/Project-Manager-Internship_JR100675) | 4 Locations |
+| Dec 30 00:50 | P2 | Tapestry | [Design Apprentice, Special Projects](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/New-York-New-York-USA-Corporate-Headquarters/Design-Apprentice--Special-Projects_JR22292) | New York, New York, USA (Corporate Headquarters) |
+| Dec 30 00:50 | P2 | Monolithicpower | [Corporate Development & Venture Capital (Intern)](https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/Shanghai---China/Corporate-Development---Venture-Capital--Intern-_R-1024) | 2 Locations |
+| Dec 30 00:50 | P2 | Copart | [Associate Product Manager](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Associate-Product-Manager_JR112795) | Dallas, TX - Headquarters |
+| Dec 30 00:50 | P2 | Tapestry | [Summer Global Supply Chain and Product Development Operations Internship](https://tapestry.wd108.myworkdayjobs.com/tapestry_careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Global-Supply-Chain-and-Product-Development-Operations-Internship_JR20963) | New York, New York, USA (Corporate Headquarters) |
+| Dec 30 00:50 | P2 | Risepoint | [Marketing & Operations Strategy Co-Op](https://risepoint.wd503.myworkdayjobs.com/risepoint/job/US---Remote/Marketing---Operations-Strategy-Co-Op_JR101333) | US - Remote |
+| Dec 30 00:50 | P2 | Rehlko | [Marketing Intern 2027 (Product & Digital Marketing)](https://rehlko.wd12.myworkdayjobs.com/reh/job/Milwaukee-WI/XMLNAME-2026-Rehlko-Marketing-Intern_R01998) | Milwaukee, WI |
+| Dec 30 00:50 | P2 | Salesforce | [Deployment Strategist - Spanish Speaker](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Spain---Madrid/Deployment-Strategist---Spanish-Speaker_JR366417) | 2 Locations |
+| Dec 30 00:50 | P2 | Salesforce | [Deployment Strategist - Public Sector, Nonprofit & Education](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Virginia---Mclean/Deployment-Strategist---Public-Sector--Nonprofit---Education_JR352189) | 15 Locations |
+| Dec 30 00:50 | P2 | Salesforce | [Deployment Strategist](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/Argentina---Buenos-Aires/Deployment-Strategist--Strategic-Builder----Colombia_JR350190-1) | 2 Locations |
 | Dec 29 23:12 | P3 | Cowboyspace | [Supply Chain Intern](https://jobs.ashbyhq.com/cowboyspace/25fc1ea3-4811-4a81-9c31-57b2ed2652d3) | Kent, Washington |
 | Dec 29 22:56 | P3 | The Wonderful Company | [Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294030) | McAllen, TX, United States |
 | Dec 29 22:56 | P3 | The Wonderful Company | [2026 & 2027 GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294309) | McAllen, TX, United States |
@@ -177,28 +202,3 @@
 | Dec 23 16:52 | P3 | AERO | [2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411) | 2 Locations |
 | Dec 23 16:24 | P3 | Firstpremier | [PREMIER Finance Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Finance-Internship_R-538-1) | Sioux Falls, SD |
 | Dec 23 16:23 | P3 | tarte cosmetics | [Summer 2027 Logistics Internship](https://apply.workable.com/j/5B8D74A0EA) | New York, NY, US |
-| Dec 23 16:22 | P2 | INNIO | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Waukesha, WI |
-| Dec 23 15:09 | P2 | Vanguard | [Investment Strategy Analyst](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Investment-Strategy-Analyst_184713-1) | 3 Locations |
-| Dec 23 14:59 | P3 | LIO | [Growth Strategist](https://jobs.ashbyhq.com/lio/415f4e69-93f6-4757-92dc-4c78b945ae5a) | New York Office |
-| Dec 23 13:09 | P3 | Jobgether | [Growth Strategist (Fractional)](https://jobs.lever.co/jobgether/c8413e27-2a5c-440b-832d-4714cc5ea696) | Florida |
-| Dec 23 11:52 | P3 | ASU | [Business Operations Specialist, Research Advancement](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Downtown-Phoenix/Business-Operations-Specialist--Research-Advancement_JR126892) | Campus: Downtown Phoenix |
-| Dec 23 10:36 | P3 | Qdrant.Tech | [GTM Operations Specialist](https://jobs.ashbyhq.com/qdrant.tech/76e08a5d-222f-4ace-af9c-7ea9212b973d) | Remote - United States |
-| Dec 23 09:37 | P2 | Olemiss | [Program Manager, Student Leadership Programs](https://olemiss.wd12.myworkdayjobs.com/external__staff/job/University-MS/Program-Manager--Student-Leadership-Programs_JR103673) | University, MS |
-| Dec 23 08:51 | P2 | AppLovin | [Creator Operations Intern](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) | San Francisco, CA |
-| Dec 23 08:28 | P3 | Equifax | [Business Strategy Analyst](https://equifax.wd5.myworkdayjobs.com/external/job/USA-Missouri---St-Louis---Clayton/Business-Strategy-Analyst_J00180851) | USA-Missouri - St. Louis - Clayton |
-| Dec 23 06:13 | P2 | Bison | [Associate Product Manager](https://bison.wd3.myworkdayjobs.com/bisonnon-drivingcareers/job/Winnipeg-MB/Associate-Product-Manager_R7808) | Winnipeg, MB |
-| Dec 23 05:14 | P3 | Ivo Inc | [Deployment Strategist](https://jobs.ashbyhq.com/ivo-inc/5022e1ca-6dde-467b-91b9-ed52ccdf4169) | San Francisco, CA |
-| Dec 23 02:50 | P3 | Clark | [Human Resource Generalist](https://clark.wd503.myworkdayjobs.com/clarkexternal/job/Reno-NV/Human-Resource-Generalist_R5026083) | Reno, NV |
-| Dec 23 02:50 | P2 | Valleyhealthlink | [Outcomes Intern, Quality Strategy and Coordination - Part Time First Shift](https://valleyhealthlink.wd115.myworkdayjobs.com/valleyhealthcareers/job/Winchester-VA/Outcomes-Intern--Quality-Strategy-and-Coordination---Part-Time-First-Shift_JR110207) | Winchester, VA |
-| Dec 23 01:51 | P2 | Thomson Reuters | [Revenue Operations Analyst](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Brazil-So-Paulo-So-Paulo/Revenue-Operations-Analyst_JREQ206606) |  |
-| Dec 23 01:30 | P3 | Roo | [Revenue Operations Analyst](https://job-boards.greenhouse.io/roo/jobs/5519107008) | Remote |
-| Dec 23 00:59 | P3 | Neurohire.Ai | [Risk and Investment Analyst](https://apply.workable.com/j/DA28DE4593) | Remote, United States (+1 more) |
-| Dec 23 00:59 | P3 | CCaventus Asset Management | [Summer Investment Analyst 2028](https://apply.workable.com/j/134D6A3454) | Dallas, TX, United States |
-| Dec 23 00:59 | P3 | Capital Factory | [Venture Associate](https://apply.workable.com/j/BD171C8EDF) | St. Petersburg, FL, United States |
-| Dec 23 00:59 | P3 | PURIS | [Supply Chain & Procurement Systems Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4748240) | Minneapolis, MN |
-| Dec 23 00:59 | P3 | Kids in the Game | [Operations Internship](https://apply.workable.com/j/584A10E095) | New York, NY, United States |
-| Dec 23 00:59 | P3 | Enfinity Global | [Corporate Finance Intern](https://apply.workable.com/j/3E1C73D782) | Miami, FL, United States |
-| Dec 23 00:59 | P3 | DAYBREAKER | [Partnerships Intern (Operations & Activation)](https://apply.workable.com/j/D52379845E) | Brooklyn, NY, United States |
-| Dec 23 00:59 | P3 | DAYBREAKER | [Partnerships Intern (EA & Account Management)](https://apply.workable.com/j/7B85FDDE83) | Brooklyn, NY, United States |
-| Dec 23 00:59 | P3 | Workana | [Business Operations Analyst](https://apply.workable.com/j/49BB1E63DE) | Remote, CR (+5 more) |
-| Dec 23 00:59 | P3 | Weekday AI | [Generalist (Canada)](https://apply.workable.com/j/60CCCB206F) | Remote, Canada |
