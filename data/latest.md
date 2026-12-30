@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 18:40 | P3 | Accenture Federal Services | [Business Operations Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4739189006?gh_jid=4739189006) | Hill AFB, UT |
 | Dec 30 18:35 | P3 | Commure | [Associate, Autocoding Growth Operations](https://jobs.ashbyhq.com/Commure/10e8f6ef-1c57-48ff-8c60-329d29933fc1) | Mountain View, CA |
 | Dec 30 18:26 | P3 | Roche | [2027 Summer Intern - Public Affairs & Access: Issue Advocacy & Alliances](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/Washington-DC/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Issue-Advocacy---Alliances_202612-131326) | Washington DC |
 | Dec 30 18:26 | P2 | Roche | [2027 Summer Intern - Public Affairs & Access: Contract Strategy Implementation](https://roche.wd3.myworkdayjobs.com/rog-a2o-gene/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Contract-Strategy-Implementation_202612-131953-1) | South San Francisco |
@@ -201,4 +202,3 @@
 | Dec 23 21:00 | P3 | Philadelphia Phillies - Baseball Operations | [Data Operations Specialist, Baseball Strategy](https://job-boards.greenhouse.io/philliesbaseballoperations/jobs/8242708003) | Philadelphia, PA |
 | Dec 23 21:00 | P3 | Path Robotics | [Supply Chain Generalist - HYPR](https://boards.greenhouse.io/pathrobotics/jobs/8999337002?gh_jid=8999337002) | Columbus, Ohio |
 | Dec 23 20:22 | P3 | Standardsubsea | [Growth Associate](https://jobs.ashbyhq.com/standardsubsea/6cf89138-4bb8-4349-9d58-c8bfb1640ab0) | El Segundo, CA |
-| Dec 23 20:22 | P3 | Standardsubsea | [Growth Analyst](https://jobs.ashbyhq.com/standardsubsea/a1d1504c-34b3-4348-af2e-9b8e1fc32c40) | El Segundo, CA |
