@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 11:38 | P3 | DC Water | [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) | Washington, DC |
+| Dec 30 11:38 | P2 | DC Water | [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) | Washington, DC |
 | Dec 30 10:32 | P3 | Broadridge | [Product Analyst (Hybrid - Newark, NJ)](https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Product-Analyst--Hybrid---Newark--NJ-_JR1088619) | Newark, NJ |
 | Dec 30 08:10 | P3 | Harperinsure | [Special Projects, Office of the Chief of Staff](https://jobs.ashbyhq.com/harperinsure/500e1d28-b26e-46e9-b003-07f734a6b093) | San Francisco |
 | Dec 30 08:10 | P3 | Harperinsure | [Business Operations Associate](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00) | San Francisco |
@@ -200,5 +202,3 @@
 | Dec 23 18:12 | P2 | DFO Referrals | [Office of the CEO Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301925004) | New York City, NY |
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Supply Chain Internship](https://apply.workable.com/j/2B006C7FB1) | New York, NY, US |
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Retail Operations Internship](https://apply.workable.com/j/3A1F0C68BB) | New York, NY, US |
-| Dec 23 17:26 | P2 | Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851) | San Francisco |
-| Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Product Development Internship](https://apply.workable.com/j/5A398C1AC3) | New York, NY, US |
