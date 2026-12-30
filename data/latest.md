@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 10:32 | P3 | Broadridge | [Product Analyst (Hybrid - Newark, NJ)](https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Product-Analyst--Hybrid---Newark--NJ-_JR1088619) | Newark, NJ |
 | Dec 30 08:10 | P3 | Harperinsure | [Special Projects, Office of the Chief of Staff](https://jobs.ashbyhq.com/harperinsure/500e1d28-b26e-46e9-b003-07f734a6b093) | San Francisco |
 | Dec 30 08:10 | P3 | Harperinsure | [Business Operations Associate](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00) | San Francisco |
 | Dec 30 06:03 | P2 | Equinix | [Operations Intern](https://equinix.wd1.myworkdayjobs.com/external/job/Stockholm/Operations-Intern_JR-165519) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Retail Operations Internship](https://apply.workable.com/j/3A1F0C68BB) | New York, NY, US |
 | Dec 23 17:26 | P2 | Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851) | San Francisco |
 | Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Product Development Internship](https://apply.workable.com/j/5A398C1AC3) | New York, NY, US |
-| Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Marketing Operations Internship](https://apply.workable.com/j/3B13FC879C) | New York, NY, US |
