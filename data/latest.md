@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 17:57 | P3 | Fullscript | [Practice Growth Specialist](https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d) | Ottawa, ON / Toronto, ON / Vancouver, BC / Calgary |
+| Dec 30 17:54 | P2 | UMB | [Capital Markets Sales Intern](https://umb.wd1.myworkdayjobs.com/umbexternal/job/Kansas-City-MO/Capital-Markets-Sales-Intern_R-9927) | Kansas City MO |
 | Dec 30 17:49 | P2 | Muon Space | [Product Management Intern-Information Systems (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | San Jose, CA |
 | Dec 30 17:17 | P3 | talentpluto | [Deployment Strategist](https://apply.workable.com/j/D7818EB5A2) | San Francisco, CA, US |
 | Dec 30 17:16 | P3 | Bank of Montreal | [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | Toronto, ON, Canada |
@@ -200,5 +202,3 @@
 | Dec 23 19:46 | P3 | BDO Canada | [Business Analyst New Grad - Data & Analytics](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
 | Dec 23 19:46 | P2 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | Toronto, ON, Canada / Calgary, AB, Canada / Oakvil |
 | Dec 23 19:46 | P2 | TE Connectivity | [Product Management Intern](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) | Middletown, PA |
-| Dec 23 19:36 | P3 | GuidePoint Security | [Product Marketing Intern - GPSU](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | Remote |
-| Dec 23 19:33 | P2 | Crusoe | [FP&A Intern, Summer 2027](https://jobs.ashbyhq.com/Crusoe/ace18f53-5eb1-4701-8d94-08d0bdd6bc80) | San Francisco, CA - US |
