@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 16:33 | P2 | AXS | [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/axs/jobs/8971826002) | Los Angeles, CA |
 | Dec 30 15:08 | P3 | Axon | [Commercial Operations Analyst - Quoting](https://job-boards.greenhouse.io/axon/jobs/8230035003) | Seattle, Washington, United States |
 | Dec 30 11:38 | P3 | DC Water | [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) | Washington, DC |
 | Dec 30 11:38 | P2 | DC Water | [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) | Washington, DC |
@@ -201,4 +202,3 @@
 | Dec 23 18:20 | P2 | OceanX | [Office of the CEO Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | New York City, NY |
 | Dec 23 18:12 | P3 | DFO Referrals | [Partnerships Intern (NY)](https://job-boards.greenhouse.io/dforeferrals/jobs/6301299004) | New York City, NY |
 | Dec 23 18:12 | P2 | DFO Referrals | [Office of the CEO Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301925004) | New York City, NY |
-| Dec 23 17:31 | P3 | tarte cosmetics | [Summer 2027 Supply Chain Internship](https://apply.workable.com/j/2B006C7FB1) | New York, NY, US |
