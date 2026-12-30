@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 21:59 | P2 | Dalio Family Office | [Philanthropies Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) | Westport, CT |
+| Dec 30 21:59 | P2 | DFO Referrals | [Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) | Westport, CT |
 | Dec 30 21:55 | P2 | Dalio Family Office | [Global Real Estate Operations Intern](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004) | Westport, CT |
 | Dec 30 21:55 | P2 | Dalio Family Office | [Global Strategic Planning Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308074004) | Westport, CT |
 | Dec 30 21:51 | P2 | DFO Referrals | [Global Strategic Planning Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6308076004) | Westport, CT |
@@ -200,5 +202,3 @@
 | Dec 23 22:00 | P3 | Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) | Frederick, MD |
 | Dec 23 22:03 | P2 | BDO | [Co-op or Intern, Management Consulting - May 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Management-Consulting---May-2027_JR7562) | 2 Locations |
 | Dec 23 22:00 | P2 | Attain Sports | [Summer 2027 Stadium Operations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519817008) | Frederick, MD |
-| Dec 23 21:39 | P2 | OceanX | [Business Operations Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301919004) | New York City, NY |
-| Dec 23 21:39 | P2 | DFO Referrals | [Business Operations Intern](https://job-boards.greenhouse.io/dforeferrals/jobs/6301920004) | New York City, NY |
