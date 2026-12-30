@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 30 08:10 | P3 | Harperinsure | [Special Projects, Office of the Chief of Staff](https://jobs.ashbyhq.com/harperinsure/500e1d28-b26e-46e9-b003-07f734a6b093) | San Francisco |
+| Dec 30 08:10 | P3 | Harperinsure | [Business Operations Associate](https://jobs.ashbyhq.com/harperinsure/0dc365e2-751a-4d9e-897b-c47f8d399c00) | San Francisco |
 | Dec 30 06:03 | P2 | Equinix | [Operations Intern](https://equinix.wd1.myworkdayjobs.com/external/job/Stockholm/Operations-Intern_JR-165519) | 2 Locations |
 | Dec 30 04:49 | P3 | Fernstone | [Growth & Operations Analyst](https://jobs.ashbyhq.com/fernstone/04aec27e-888e-47e5-b23f-a1b3da541b02) | New York City |
 | Dec 30 00:50 | P3 | Zekelman | [Intern, Finance and Analytics](https://zekelman.wd12.myworkdayjobs.com/careers/job/Cambridge-OH/Intern--Finance-and-Analytics_JR002784) | Cambridge, OH |
@@ -200,5 +202,3 @@
 | Dec 23 17:26 | P2 | Clera | [Growth & Marketing Intern / New Graduate](https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851) | San Francisco |
 | Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Product Development Internship](https://apply.workable.com/j/5A398C1AC3) | New York, NY, US |
 | Dec 23 17:31 | P2 | tarte cosmetics | [Summer 2027 Marketing Operations Internship](https://apply.workable.com/j/3B13FC879C) | New York, NY, US |
-| Dec 23 16:52 | P3 | AERO | [2027 Space Domain Awareness Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183) | 2 Locations |
-| Dec 23 16:52 | P3 | AERO | [2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Decision-Analytics---Acquisition-Research-Undergraduate-Intern_R017411) | 2 Locations |
