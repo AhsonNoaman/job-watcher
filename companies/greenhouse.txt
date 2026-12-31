@@ -2840,7 +2840,6 @@ jamfilled
 jampp
 janes
 janestreet
-jaris
 jaydor
 jazzx-ai
 jcdecaux
@@ -4056,7 +4055,6 @@ palmettocleantech
 palomahealthuk
 palomapartners
 palosverdes
-pandadoc
 pangeamoneytransfer
 panicbutton
 pansophiclearning

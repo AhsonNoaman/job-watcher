@@ -2,6 +2,18 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 31 00:43 | P3 | Firstpremier | [PREMIER IT Networking Operations Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1) | Sioux Falls, SD |
+| Dec 31 00:43 | P3 | PROCLEARED LLC | [Business Operations and Program Management Support Analyst – Mid](https://recruiting.paylocity.com/recruiting/Jobs/Details/4522433) | Arnold, MO |
+| Dec 31 00:43 | P3 | Livenation | [Vibee - Business Operations Coordinator](https://livenation.wd503.myworkdayjobs.com/insomniacexternalsite/job/Las-Vegas-NV-USA/Vibee---Business-Operations-Coordinator_JR-92530) | Las Vegas, NV, USA |
+| Dec 31 00:43 | P3 | Avidcore | [Business Operations Specialist (Washington, DC)](https://avidcore.bamboohr.com/careers/117) | Washington, District of Columbia |
+| Dec 31 00:43 | P3 | Avidcore | [Business Operations Specialist (Kansas City, MO)](https://avidcore.bamboohr.com/careers/120) | Kansas City, Missouri |
+| Dec 31 00:43 | P3 | Avidcore | [Business Operations Specialist (Chicago, IL)](https://avidcore.bamboohr.com/careers/119) | Chicago, Illinois |
+| Dec 31 00:43 | P3 | Avidcore | [Business Operations Specialist (Atlanta, GA)](https://avidcore.bamboohr.com/careers/118) | Atlanta, Georgia |
+| Dec 31 00:43 | P3 | Albany ENT & Allergy Services P C | [Otolaryngologist: Generalist and Sub-specialty opportunities](https://recruiting.paylocity.com/recruiting/Jobs/Details/4067453) | Albany, NY |
+| Dec 31 00:43 | P3 | IOWA | [Supply Chain Management Intern - Summer 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4544307) | Walcott, IA |
+| Dec 31 00:43 | P2 | Westwood Professional Services Inc | [Program Management Intern](https://recruiting.paylocity.com/recruiting/Jobs/Details/4460979) | Lafayette, LA |
+| Dec 31 00:43 | P2 | Firstpremier | [PREMIER Digital Innovation & Strategy Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Digital-Innovation---Strategy-Internship_R-551-1) | Sioux Falls, SD |
+| Dec 31 00:43 | P2 | IOWA | [AI Generalist Internship Summer 2027](https://recruiting.paylocity.com/recruiting/Jobs/Details/4582006) | Walcott, IA |
 | Dec 31 00:05 | P3 | Earlywarning | [Business Operations & Initiatives Specialist](https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/New-York-City/Business-Operations---Initiatives-Specialist_REQ20261072) | New York City |
 | Dec 30 21:59 | P2 | Dalio Family Office | [Philanthropies Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) | Westport, CT |
 | Dec 30 21:59 | P2 | DFO Referrals | [Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) | Westport, CT |
@@ -190,15 +202,3 @@
 | Dec 24 00:59 | P3 | Free Arts for Abused Children of Arizona | [Program Coordinator (Expansion)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4718856) | Phoenix, AZ |
 | Dec 24 00:59 | P3 | Uline | [Supply Chain Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/uline_careers/job/Pleasant-Prairie-WI/Supply-Chain-Internship---Summer-2027_R268947) | 5 Locations |
 | Dec 24 00:59 | P3 | Marsdd | [Intern, Venture & Ecosystem - Summer 2027](https://marsdd.bamboohr.com/careers/140) | Toronto, Ontario |
-| Dec 24 00:59 | P2 | Fourinc | [Operations Intern](https://fourinc.bamboohr.com/careers/140) | Herndon, Virginia |
-| Dec 24 00:59 | P2 | Marsdd | [Intern, Growth Services - Summer 2027](https://marsdd.bamboohr.com/careers/139) | Toronto, Ontario |
-| Dec 24 00:14 | P3 | Vallourec | [Business Development Data & Analytics Intern](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca) | Houston, TX |
-| Dec 24 00:14 | P3 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada |
-| Dec 24 00:14 | P1 | Adobe | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA |
-| Dec 23 23:58 | P3 | Endor Labs | [Deal Desk & GTM Compensation Analyst](https://job-boards.greenhouse.io/endorlabs/jobs/4766964005) | Boston, MA |
-| Dec 23 23:13 | P2 | Thomson Reuters | [Business Operations & Planning Specialist](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Mexico-Mexico-City/Business-Operations---Planning-Specialist_JREQ203993) |  |
-| Dec 23 22:39 | P3 | ASU | [Business Operations Specialist](https://asu.wd1.myworkdayjobs.com/asustaffcareers/job/Campus-Tempe/Business-Operations-Specialist_JR130663) | Campus: Tempe |
-| Dec 23 22:03 | P3 | Dexcom | [Finance Rotational Program 2027](https://dexcom.wd1.myworkdayjobs.com/dexcom/job/San-Diego-California/Accountant-II_JR122506) | San Diego, California |
-| Dec 23 22:03 | P3 | BDO | [Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Business-Analyst--BizApps--New-Grad----May-2027-or-September-2027_JR7561) | 2 Locations |
-| Dec 23 22:00 | P3 | Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) | Frederick, MD |
-| Dec 23 22:03 | P2 | BDO | [Co-op or Intern, Management Consulting - May 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Management-Consulting---May-2027_JR7562) | 2 Locations |

@@ -1762,7 +1762,6 @@ madcitywindows
 madhive
 magentic
 magiceden
-magicpatterns
 magicschool
 magnitude.ai
 mai
