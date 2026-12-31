@@ -3787,7 +3787,6 @@ nuancelabs
 nubank
 nucleus
 nuharborsecurity
-nuitee
 numa
 numab
 numagroupgmbh
@@ -5567,7 +5566,6 @@ trase
 traveledgenetwork
 travix
 trcanada
-treasuryprime
 treehousefab
 treelinebiosciences
 trellahealth
