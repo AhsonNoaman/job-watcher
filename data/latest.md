@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 31 14:42 | P2 | Thomson Reuters | [Business Operations Analyst: Systems and Inventory Control Specialist](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Business-Operations-Analyst--Systems-and-Inventory-Control-Specialist_JREQ207181) |  |
 | Dec 31 09:27 | P3 | Jobgether | [Product Operations Analyst](https://jobs.lever.co/jobgether/350d276b-8d92-4e21-abf1-49deaf4f96b3) | US |
 | Dec 31 01:14 | P2 | WK Kellogg Co | [Temporary Student Support - Retail Strategy](https://jobs.wkkellogg.com/us/en/job/18406) | Battle Creek, MI |
 | Dec 31 01:14 | P2 | TE Connectivity | [Product Manager Intern](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) | Middletown, PA |
@@ -201,4 +202,3 @@
 | Dec 24 02:33 | P2 | Consumers Credit Union | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL |
 | Dec 24 01:17 | P3 | WYND | [Business Operations Coordinator](https://wynd.wd5.myworkdayjobs.com/external/job/Atlanta/Business-Operations-Coordinator_R-133727) | Atlanta |
 | Dec 24 00:59 | P3 | Chartermfg | [Supply Chain Intern](https://chartermfg.wd5.myworkdayjobs.com/charter_careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) | Charter Dura-Bar - Woodstock, IL |
-| Dec 24 00:59 | P3 | Aturapower | [Finance Internship - 12 months](https://aturapower.bamboohr.com/careers/227) | Oakville, Ontario |
