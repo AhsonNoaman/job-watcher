@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 31 00:05 | P3 | Earlywarning | [Business Operations & Initiatives Specialist](https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/New-York-City/Business-Operations---Initiatives-Specialist_REQ20261072) | New York City |
 | Dec 30 21:59 | P2 | Dalio Family Office | [Philanthropies Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) | Westport, CT |
 | Dec 30 21:59 | P2 | DFO Referrals | [Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) | Westport, CT |
 | Dec 30 21:55 | P2 | Dalio Family Office | [Global Real Estate Operations Intern](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004) | Westport, CT |
@@ -201,4 +202,3 @@
 | Dec 23 22:03 | P3 | BDO | [Business Analyst, BizApps (New Grad) - May 2027 or September 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Business-Analyst--BizApps--New-Grad----May-2027-or-September-2027_JR7561) | 2 Locations |
 | Dec 23 22:00 | P3 | Attain Sports | [Summer 2027 Partnership Activations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519801008) | Frederick, MD |
 | Dec 23 22:03 | P2 | BDO | [Co-op or Intern, Management Consulting - May 2027](https://bdo.wd3.myworkdayjobs.com/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Management-Consulting---May-2027_JR7562) | 2 Locations |
-| Dec 23 22:00 | P2 | Attain Sports | [Summer 2027 Stadium Operations Intern - Frederick Keys](https://job-boards.greenhouse.io/attainsports/jobs/5519817008) | Frederick, MD |

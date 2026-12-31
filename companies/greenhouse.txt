@@ -442,7 +442,6 @@ arcodb
 arcoeducacao
 arcotech
 arctouch
-ardentmc
 arenaclub
 arenaim
 arevonenergyimpltest
