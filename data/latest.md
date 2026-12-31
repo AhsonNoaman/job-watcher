@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 31 21:29 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/85148F4BEC) | IA, US |
+| Dec 31 21:29 | P3 | Evolv Technologies Inc. | [Business Development Intern (Summer 27)](https://apply.workable.com/j/70DFB93111) | Waltham, MA, US |
 | Dec 31 20:24 | P3 | ICF | [Go-To-Market Specialist](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Go-To-Market-Specialist_R2604102) | Reston, VA |
 | Dec 31 16:12 | P2 | RBC | [Summer 2027 - CLAO, Procurement Intern Analyst - Technology (4 Months)](https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/Summer-2027---CLAO--Procurement-Intern-Analyst---Technology--4-Months-_R-0000196179) | TORONTO, Ontario, Canada |
 | Dec 31 14:42 | P2 | Thomson Reuters | [Business Operations Analyst: Systems and Inventory Control Specialist](https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/United-States-of-America-Eagan-Minnesota/Business-Operations-Analyst--Systems-and-Inventory-Control-Specialist_JREQ207181) |  |
@@ -200,5 +202,3 @@
 | Dec 24 03:56 | P3 | Harness | [Deployment Strategist](https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007) | U.S. (Remote) |
 | Dec 24 03:10 | P3 | Hadrian Automation | [Growth Strategy Associate](https://jobs.ashbyhq.com/hadrian-automation/47c759dd-f108-4f02-bc01-7786c323413d) | Los Angeles, CA |
 | Dec 24 03:01 | P3 | Hadrian Automation | [Growth Operations Analyst](https://jobs.ashbyhq.com/hadrian-automation/2e4519ce-f2c7-4f9c-8024-1e6116508aa0) | Los Angeles, CA |
-| Dec 24 02:43 | P3 | Vizcom | [Creative Generalist](https://jobs.ashbyhq.com/vizcom/f8d81022-b76c-44a3-904d-94c2758e475b) | San Francisco / Remote in the U.S. |
-| Dec 24 02:33 | P2 | Consumers Credit Union | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL |
