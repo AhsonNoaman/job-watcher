@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Dec 31 01:14 | P2 | WK Kellogg Co | [Temporary Student Support - Retail Strategy](https://jobs.wkkellogg.com/us/en/job/18406) | Battle Creek, MI |
+| Dec 31 01:14 | P2 | TE Connectivity | [Product Manager Intern](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) | Middletown, PA |
 | Dec 31 00:43 | P3 | Firstpremier | [PREMIER IT Networking Operations Internship](https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Networking-Operations-Internship_R-555-1) | Sioux Falls, SD |
 | Dec 31 00:43 | P3 | PROCLEARED LLC | [Business Operations and Program Management Support Analyst – Mid](https://recruiting.paylocity.com/recruiting/Jobs/Details/4522433) | Arnold, MO |
 | Dec 31 00:43 | P3 | Livenation | [Vibee - Business Operations Coordinator](https://livenation.wd503.myworkdayjobs.com/insomniacexternalsite/job/Las-Vegas-NV-USA/Vibee---Business-Operations-Coordinator_JR-92530) | Las Vegas, NV, USA |
@@ -200,5 +202,3 @@
 | Dec 24 00:59 | P3 | Chartermfg | [Supply Chain Intern](https://chartermfg.wd5.myworkdayjobs.com/charter_careers/job/Charter-Dura-Bar---Woodstock-IL/Supply-Chain-Intern_R08258) | Charter Dura-Bar - Woodstock, IL |
 | Dec 24 00:59 | P3 | Aturapower | [Finance Internship - 12 months](https://aturapower.bamboohr.com/careers/227) | Oakville, Ontario |
 | Dec 24 00:59 | P3 | Free Arts for Abused Children of Arizona | [Program Coordinator (Expansion)](https://recruiting.paylocity.com/recruiting/Jobs/Details/4718856) | Phoenix, AZ |
-| Dec 24 00:59 | P3 | Uline | [Supply Chain Internship - Summer 2027](https://uline.wd1.myworkdayjobs.com/uline_careers/job/Pleasant-Prairie-WI/Supply-Chain-Internship---Summer-2027_R268947) | 5 Locations |
-| Dec 24 00:59 | P3 | Marsdd | [Intern, Venture & Ecosystem - Summer 2027](https://marsdd.bamboohr.com/careers/140) | Toronto, Ontario |
