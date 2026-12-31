@@ -6448,7 +6448,6 @@ vrtx|wd501|vertex_industrial_placement_student
 vrtx|wd501|vertex_mba_ai
 vsg|wd1|vsg
 vsp|wd1|doctorcareers
-vsp|wd1|vspglobalcareers
 vsp|wd1|vspvisioncareers
 vst|wd5|equest
 vst|wd5|vistra_careers
