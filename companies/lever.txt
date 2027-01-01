@@ -190,7 +190,6 @@ bighealth
 binance
 bioagilytix
 biobus.org
-biodigital
 biointellisense
 bis
 bisnow
@@ -1061,7 +1060,6 @@ obol-tech
 observablehq
 obsglobal
 oci
-ockam
 octoenergy
 odaseva
 oddin
@@ -1356,7 +1354,6 @@ scottlogic
 sdhrconsulting
 seaportglobal
 securecodewarrior
-seedify-fund
 seerinteractive
 sentibio
 sep
