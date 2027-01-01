@@ -263,7 +263,6 @@ assembly
 assorthealth
 assured
 astera
-asteriAI
 astra
 astro-mechanica
 astrocade
@@ -665,7 +664,6 @@ compass-surgical-partners
 complete
 complir
 composio
-composite
 compound
 compoundcontentstudio
 compscience
@@ -3148,7 +3146,6 @@ togal-ai
 toku
 tolmo
 tomo
-tomo.ai
 toms
 tonal
 TonicAI
