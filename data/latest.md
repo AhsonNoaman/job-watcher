@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 23:37 | P3 | EliseAI | [Associate Deployment Strategist, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/c9e3d1e9-5233-4e53-b7ee-9240cb60ff2a) | Toronto |
 | Jan 01 22:38 | P2 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4) | San Francisco |
 | Jan 01 18:38 | P3 | EliseAI | [Growth Strategy Analyst, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/f7a11e7e-689b-441b-8b7d-7130d51f296a) | New York City |
 | Jan 01 18:38 | P3 | EliseAI | [Deployment Strategist, Ecosystem Partnerships](https://jobs.ashbyhq.com/EliseAI/81595c91-8a0f-4d12-b986-785c81cffd0a) | New York City |
@@ -201,4 +202,3 @@
 | Dec 25 00:59 | P2 | Servco | [2027 Summer Intern - Chief of Staff](https://servco.wd5.myworkdayjobs.com/servco_careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Chief-of-Staff_R4077) | Honolulu |
 | Dec 24 20:36 | P3 | Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Remote in USA |
 | Dec 24 20:36 | P3 | Sunoco | [IT Product Intern - Data and Analytics](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | Calgary, AB, Canada |
-| Dec 24 19:57 | P2 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | Los Angeles, CA, United States |
