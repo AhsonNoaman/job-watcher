@@ -356,7 +356,6 @@ compstak
 computercare
 concurrency
 connexiatelerad
-connext-network
 contentsquare
 continuumglobal
 controlup
@@ -958,7 +957,6 @@ merklescience
 merlinlabs
 metabase
 metasite
-metawealth
 metergysolutions
 metr
 mhnchicago
@@ -1507,7 +1505,6 @@ teck-2
 teikametrics
 teleo
 telesat
-teller
 tendo
 teramind
 terawattinfrastructure

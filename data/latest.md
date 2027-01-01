@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 00:50 | P3 | Abglobal | [Investment Management Operations Summer Intern](https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Investment-Management-Operations-Summer-Intern_R0019775) | Nashville, Tennessee |
 | Dec 31 21:29 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/85148F4BEC) | IA, US |
 | Dec 31 21:29 | P3 | Evolv Technologies Inc. | [Business Development Intern (Summer 27)](https://apply.workable.com/j/70DFB93111) | Waltham, MA, US |
 | Dec 31 20:24 | P3 | ICF | [Go-To-Market Specialist](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Go-To-Market-Specialist_R2604102) | Reston, VA |
@@ -201,4 +202,3 @@
 | Dec 24 04:51 | P3 | Thrivent | [Growth Marketing Specialist](https://thrivent.wd5.myworkdayjobs.com/external/job/CO---Loveland/Growth-Marketing-Specialist_REQ-49148-2) | CO - Loveland |
 | Dec 24 03:56 | P3 | Harness | [Deployment Strategist](https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007) | U.S. (Remote) |
 | Dec 24 03:10 | P3 | Hadrian Automation | [Growth Strategy Associate](https://jobs.ashbyhq.com/hadrian-automation/47c759dd-f108-4f02-bc01-7786c323413d) | Los Angeles, CA |
-| Dec 24 03:01 | P3 | Hadrian Automation | [Growth Operations Analyst](https://jobs.ashbyhq.com/hadrian-automation/2e4519ce-f2c7-4f9c-8024-1e6116508aa0) | Los Angeles, CA |
