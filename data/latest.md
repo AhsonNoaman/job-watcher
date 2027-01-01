@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 17:47 | P3 | EliseAI | [Deployment Strategist, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2) | New York City / Boston / Toronto |
 | Jan 01 16:31 | P2 | AXOS | [Risk & Compliance Intern](https://axos.wd5.myworkdayjobs.com/axos/job/HQ---San-Diego-CA/Risk---Compliance-Intern_JR5636) | HQ - San Diego, CA |
 | Jan 01 13:10 | P2 | The Church of Jesus Christ of Latter-day Saints | [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) | Riverton, UT |
 | Jan 01 12:02 | P2 | ASTM International | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) | Remote in USA |
@@ -201,4 +202,3 @@
 | Dec 24 16:33 | P3 | Americanredcross | [Business Operations Specialist I](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Shreveport-LA/Business-Operations-Specialist-I_RC93326) | Shreveport, LA |
 | Dec 24 09:39 | P3 | Techo-Bloc | [Finance Intern – Credit & Collections](https://jobs.smartrecruiters.com/techo-bloc/744000168739689) | Saint-Hubert, QUEBEC, Canada |
 | Dec 24 09:23 | P3 | PRU | [PGIM - Investment Analyst Program, Portfolio Analysis Group](https://pru.wd5.myworkdayjobs.com/careers/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2) | Newark, NJ, USA |
-| Dec 24 04:59 | P2 | Skydio | [Technical Trainer, Generalist](https://jobs.ashbyhq.com/skydio/5d677dce-5b67-48de-bd83-b99d9c37d132) | San Mateo, California, United States |
