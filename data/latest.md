@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 22:38 | P2 | EliseAI | [Associate Product Manager / Housing](https://jobs.ashbyhq.com/EliseAI/06e6947f-5336-40ed-bd61-fd1d035171e4) | San Francisco |
 | Jan 01 18:38 | P3 | EliseAI | [Growth Strategy Analyst, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/f7a11e7e-689b-441b-8b7d-7130d51f296a) | New York City |
 | Jan 01 18:38 | P3 | EliseAI | [Deployment Strategist, Ecosystem Partnerships](https://jobs.ashbyhq.com/EliseAI/81595c91-8a0f-4d12-b986-785c81cffd0a) | New York City |
 | Jan 01 17:47 | P3 | EliseAI | [Deployment Strategist, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2) | New York City / Boston / Toronto |
@@ -201,4 +202,3 @@
 | Dec 24 20:36 | P3 | Gainwell Technologies | [Early Career Business Analyst](https://jobs.gainwelltechnologies.com/job/Any-city-Early-Career-Business-Analyst-NY-99999/1455777800/?ats=successfactors) | Remote in USA |
 | Dec 24 20:36 | P3 | Sunoco | [IT Product Intern - Data and Analytics](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | Calgary, AB, Canada |
 | Dec 24 19:57 | P2 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | Los Angeles, CA, United States |
-| Dec 24 16:33 | P3 | Americanredcross | [Business Operations Specialist I](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Shreveport-LA/Business-Operations-Specialist-I_RC93326) | Shreveport, LA |
