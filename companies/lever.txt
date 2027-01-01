@@ -399,7 +399,6 @@ cxnpl
 cxtsoftware
 cyara
 cyberonesecurity
-cybourn
 cyderes
 cygn
 cyngn
@@ -1408,7 +1407,6 @@ skyralio
 skyslope
 skywarditsolutions
 skyways
-slangai
 slate
 smarsh
 smart-working-solutions
