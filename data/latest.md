@@ -2,6 +2,8 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 18:38 | P3 | EliseAI | [Growth Strategy Analyst, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/f7a11e7e-689b-441b-8b7d-7130d51f296a) | New York City |
+| Jan 01 18:38 | P3 | EliseAI | [Deployment Strategist, Ecosystem Partnerships](https://jobs.ashbyhq.com/EliseAI/81595c91-8a0f-4d12-b986-785c81cffd0a) | New York City |
 | Jan 01 17:47 | P3 | EliseAI | [Deployment Strategist, Future Platforms / Housing](https://jobs.ashbyhq.com/EliseAI/cae8e17c-feaf-4ebc-94b0-32d4e4eb69e2) | New York City / Boston / Toronto |
 | Jan 01 16:31 | P2 | AXOS | [Risk & Compliance Intern](https://axos.wd5.myworkdayjobs.com/axos/job/HQ---San-Diego-CA/Risk---Compliance-Intern_JR5636) | HQ - San Diego, CA |
 | Jan 01 13:10 | P2 | The Church of Jesus Christ of Latter-day Saints | [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) | Riverton, UT |
@@ -200,5 +202,3 @@
 | Dec 24 20:36 | P3 | Sunoco | [IT Product Intern - Data and Analytics](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | Calgary, AB, Canada |
 | Dec 24 19:57 | P2 | The Wonderful Company | [Wonderful CSR Internship, Strategy](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069) | Los Angeles, CA, United States |
 | Dec 24 16:33 | P3 | Americanredcross | [Business Operations Specialist I](https://americanredcross.wd1.myworkdayjobs.com/american_red_cross_careers/job/Shreveport-LA/Business-Operations-Specialist-I_RC93326) | Shreveport, LA |
-| Dec 24 09:39 | P3 | Techo-Bloc | [Finance Intern – Credit & Collections](https://jobs.smartrecruiters.com/techo-bloc/744000168739689) | Saint-Hubert, QUEBEC, Canada |
-| Dec 24 09:23 | P3 | PRU | [PGIM - Investment Analyst Program, Portfolio Analysis Group](https://pru.wd5.myworkdayjobs.com/careers/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2) | Newark, NJ, USA |
