@@ -3730,7 +3730,6 @@ luminegrp|wd3|ubersmith
 luminegrp|wd3|vas-x
 luminegrp|wd3|velocix
 luminegrp|wd3|vidispine
-luminegrp|wd3|wds
 luminegrp|wd3|wideorbit
 luminegrp|wd3|wiztivi
 lumio|wd1|lumio
