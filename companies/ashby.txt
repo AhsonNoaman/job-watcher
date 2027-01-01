@@ -3069,7 +3069,6 @@ temporal
 tenderly
 tenex
 tenexlabs
-tenjin
 tennr
 tenor
 tensec
