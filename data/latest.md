@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 01 13:10 | P2 | The Church of Jesus Christ of Latter-day Saints | [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) | Riverton, UT |
 | Jan 01 12:02 | P2 | ASTM International | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) | Remote in USA |
 | Jan 01 00:50 | P3 | Abglobal | [Investment Management Operations Summer Intern](https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Investment-Management-Operations-Summer-Intern_R0019775) | Nashville, Tennessee |
 | Dec 31 21:29 | P3 | Clients Blackbox, Inc. | [Growth Marketing Strategist](https://apply.workable.com/j/85148F4BEC) | IA, US |
@@ -201,4 +202,3 @@
 | Dec 24 09:23 | P3 | PRU | [PGIM - Investment Analyst Program, Portfolio Analysis Group](https://pru.wd5.myworkdayjobs.com/careers/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2) | Newark, NJ, USA |
 | Dec 24 04:59 | P2 | Skydio | [Technical Trainer, Generalist](https://jobs.ashbyhq.com/skydio/5d677dce-5b67-48de-bd83-b99d9c37d132) | San Mateo, California, United States |
 | Dec 24 04:51 | P3 | Thrivent | [Growth Marketing Specialist](https://thrivent.wd5.myworkdayjobs.com/external/job/CO---Loveland/Growth-Marketing-Specialist_REQ-49148-2) | CO - Loveland |
-| Dec 24 03:56 | P3 | Harness | [Deployment Strategist](https://www.harness.io/company/jobs/apply?gh_jid=5324666007&gh_jid=5324666007) | U.S. (Remote) |
