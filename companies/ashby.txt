@@ -844,7 +844,6 @@ docplanner
 doctolib
 doctoralia-brasil
 doctronic
-doe
 doinstruct
 doji
 dons-garage-doors
