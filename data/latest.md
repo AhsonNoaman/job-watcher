@@ -2,6 +2,7 @@
 
 | Found (UTC) | P | Company | Role | Location |
 |---|---|---|---|---|
+| Jan 02 12:31 | P2 | WoodmenLife | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050) | Omaha, NE |
 | Jan 02 00:41 | P3 | Sagardholdings | [Investment Associate - Venture Capital Funds](https://sagardholdings.wd10.myworkdayjobs.com/sagardcareers/job/Greenwich---CT---United-States/Investment-Associate---Venture-Capital-Funds_JR100137) | 3 Locations |
 | Jan 02 00:41 | P3 | Sagardholdings | [Analyst/Associate Venture Creation / Analyste ou un Associé, Création de ventures](https://sagardholdings.wd10.myworkdayjobs.com/sagardcareers/job/Montreal---QC---Canada/Analyst-Associate-Venture-Creation---Analyste-ou-un-Associ--Cration-de-ventures_JR100088) | Montreal - QC - Canada |
 | Jan 02 00:41 | P3 | CIR | [Investment Analyst](https://cir.wd108.myworkdayjobs.com/cir_external_career_site/job/Phoenix-AZ/Investment-Analyst_R-2025-315) | 2 Locations |
@@ -201,4 +202,3 @@
 | Dec 29 22:56 | P3 | The Wonderful Company | [2026 & 2027 GRADS: Farming Rotational Associate (Edinburg, TX)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000169294309) | McAllen, TX, United States |
 | Dec 29 21:18 | P3 | AlphaSense | [Associate Product Manager - Broker & Market Research](https://job-boards.greenhouse.io/alphasense/jobs/8985493002) | New York, New York, United States |
 | Dec 29 21:14 | P1 | Salesforce | [Summer 2027 Intern - Product Management, Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | 3 Locations |
-| Dec 29 21:04 | P2 | Quickenloans | [Counterparty Risk Management Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Counterparty-Risk-Management-Intern---Summer-2027_R-085691) | Detroit, MI |
