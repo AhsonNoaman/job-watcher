@@ -1623,7 +1623,6 @@ lanai
 lancedb
 langchain
 langdock
-langfuse
 lap
 lapel
 lapitopa.com
